@@ -7105,11 +7105,27 @@
     "tags_fa": [
       "سوخاری",
       "مرغ",
-      "استریپس"
+      "استریپس",
+      "چیکن استریپس",
+      "فیله مرغ نواری سوخاری",
+      "نوارهای مرغ ترد",
+      "پودر سوخاری پولکی",
+      "روکش طلایی برشته",
+      "سس دیپ کرمی نارنجی",
+      "بشقاب سفید سرو"
     ],
     "file": "images/burgers-fried/fried-strips-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken strips",
+      "breaded chicken tenders",
+      "crispy chicken strips",
+      "craggy breadcrumb coating",
+      "golden fried coating",
+      "creamy orange dipping sauce",
+      "white serving plate"
+    ]
   },
   {
     "id": "fried-schnitzel-plate",
@@ -7118,11 +7134,34 @@
     "tags_fa": [
       "سوخاری",
       "مرغ",
-      "شنیسل مرغ"
+      "شنیسل مرغ",
+      "فیله مرغ تخت و کوبیده‌شده",
+      "مرغ سوخاری نازک",
+      "روکش سوخاری ترد",
+      "پودر سوخاری",
+      "سیب‌زمینی سرخ‌کرده خلالی",
+      "سالاد کاهو",
+      "گوجه گیلاسی",
+      "خیار",
+      "هویج خلالی",
+      "بشقاب غذای کامل"
     ],
     "file": "images/burgers-fried/fried-schnitzel-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken schnitzel",
+      "flattened chicken breast",
+      "thin breaded chicken cutlet",
+      "crispy breading",
+      "breadcrumbs",
+      "French fries",
+      "lettuce salad",
+      "cherry tomatoes",
+      "cucumber",
+      "carrot julienne",
+      "complete plated meal"
+    ]
   },
   {
     "id": "sandwich-kalbas-baguette",
@@ -7157,11 +7196,33 @@
     "tags_fa": [
       "ساندویچ",
       "هات‌داگ",
-      "سوسیس"
+      "سوسیس",
+      "ساندویچ هات‌داگ",
+      "هات‌داگ در نان باگت",
+      "سوسیس هات‌داگ",
+      "نان باگت برشته",
+      "سس خردل زرد",
+      "سس کچاپ",
+      "خیارشور خردشده",
+      "ریلش خیارشور",
+      "پیاز خردشده",
+      "ساندویچ سوسیس"
     ],
     "file": "images/sandwiches/sandwich-hotdog-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "hot dog sandwich",
+      "hot dog in baguette",
+      "hot dog sausage",
+      "toasted baguette",
+      "yellow mustard",
+      "ketchup",
+      "chopped pickles",
+      "pickle relish",
+      "chopped onion",
+      "sausage sandwich"
+    ]
   },
   {
     "id": "sandwich-bandari-baguette",
@@ -7170,11 +7231,31 @@
     "tags_fa": [
       "ساندویچ",
       "بندری",
-      "سوسیس"
+      "سوسیس",
+      "ساندویچ سوسیس بندری",
+      "سوسیس بندری",
+      "سوسیس حلقه‌ای",
+      "پیاز تفت‌داده",
+      "سس گوجه‌فرنگی",
+      "فلفل و ادویه",
+      "مخلوط سوسیس و پیاز",
+      "نان باگت",
+      "ساندویچ گرم ایرانی"
     ],
     "file": "images/sandwiches/sandwich-bandari-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Bandari sausage sandwich",
+      "Persian spicy sausage",
+      "sliced sausage rounds",
+      "sauteed onions",
+      "tomato sauce",
+      "pepper and spices",
+      "sausage and onion mixture",
+      "baguette bread",
+      "hot Iranian sandwich"
+    ]
   },
   {
     "id": "sandwich-falafel-baguette",
@@ -7182,11 +7263,33 @@
     "category_fa": "ساندویچ",
     "tags_fa": [
       "ساندویچ",
-      "فلافل"
+      "فلافل",
+      "ساندویچ فلافل",
+      "فلافل سرخ‌شده",
+      "توپک‌های فلافل",
+      "نان باگت",
+      "کاهو سبز",
+      "گوجه‌فرنگی حلقه‌ای",
+      "کلم قرمز خلالی",
+      "سس ارده",
+      "سس سفید",
+      "ساندویچ گیاهی"
     ],
     "file": "images/sandwiches/sandwich-falafel-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "falafel sandwich",
+      "fried falafel",
+      "falafel balls",
+      "baguette bread",
+      "green lettuce",
+      "tomato slices",
+      "shredded red cabbage",
+      "tahini sauce",
+      "white sauce",
+      "vegetarian sandwich"
+    ]
   },
   {
     "id": "sandwich-olivieh-baguette",
@@ -7194,11 +7297,31 @@
     "category_fa": "ساندویچ",
     "tags_fa": [
       "ساندویچ",
-      "الویه"
+      "الویه",
+      "ساندویچ سالاد الویه",
+      "سالاد الویه ایرانی",
+      "سیب‌زمینی پخته خردشده",
+      "سس مایونز",
+      "نخودفرنگی سبز",
+      "هویج نگینی",
+      "تکه‌های خیارشور",
+      "نان باگت",
+      "ساندویچ سرد"
     ],
     "file": "images/sandwiches/sandwich-olivieh-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian Olivier salad sandwich",
+      "Olivier potato salad",
+      "diced cooked potatoes",
+      "mayonnaise dressing",
+      "green peas",
+      "diced carrots",
+      "pickle pieces",
+      "baguette bread",
+      "cold sandwich"
+    ]
   },
   {
     "id": "sandwich-roast-beef-baguette",
@@ -7206,11 +7329,29 @@
     "category_fa": "ساندویچ",
     "tags_fa": [
       "ساندویچ",
-      "رست‌بیف"
+      "رست‌بیف",
+      "ساندویچ رست‌بیف",
+      "گوشت گوساله رست‌شده",
+      "ورقه‌های نازک گوشت",
+      "نان باگت",
+      "روکولا یا آروگولا",
+      "سبزی برگ‌دار تازه",
+      "سس ساندویچ",
+      "ساندویچ گوشت سرد"
     ],
     "file": "images/sandwiches/sandwich-roast-beef-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "roast beef sandwich",
+      "roasted beef",
+      "thinly sliced beef",
+      "baguette bread",
+      "arugula",
+      "fresh leafy greens",
+      "sandwich spread",
+      "cold beef sandwich"
+    ]
   },
   {
     "id": "sandwich-chicken-grill-baguette",
@@ -7218,11 +7359,29 @@
     "category_fa": "ساندویچ",
     "tags_fa": [
       "ساندویچ",
-      "مرغ"
+      "مرغ",
+      "ساندویچ مرغ گریل",
+      "تکه‌های مرغ گریل‌شده",
+      "فیله مرغ ورقه‌ای",
+      "رد گریل روی مرغ",
+      "نان باگت",
+      "کاهو سبز",
+      "سس سفید یا مایونز",
+      "ساندویچ مرغ گرم"
     ],
     "file": "images/sandwiches/sandwich-chicken-grill-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "grilled chicken sandwich",
+      "grilled chicken pieces",
+      "sliced chicken fillet",
+      "grill marks on chicken",
+      "baguette bread",
+      "green lettuce",
+      "white sauce or mayonnaise",
+      "hot chicken sandwich"
+    ]
   },
   {
     "id": "sandwich-doner-beef-baguette",
