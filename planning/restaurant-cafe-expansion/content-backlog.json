@@ -96,7 +96,10 @@
         "cuisine",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "بادمجان دودی، گوجه، تخم مرغ، غذای گیلانی",
       "priority": "P1"
@@ -124,7 +127,10 @@
         "cuisine",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "غذای گیلانی، پاچ باقلا، شوید، تخم مرغ",
       "priority": "P1"
@@ -154,7 +160,10 @@
         "food",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "خورش شمالی، گردو، سبزی محلی، رب انار",
       "priority": "P1"
@@ -182,7 +191,10 @@
         "cuisine",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "غذای محلی گیلان، سبزی، تخم مرغ، سیر",
       "priority": "P1"
@@ -212,7 +224,10 @@
         "meat",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "کباب شمالی، رب انار، گردو، گوشت کبابی",
       "priority": "P1"
@@ -241,7 +256,10 @@
         "cuisine",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "غذای شیرازی، کوفته ریزه، سبزی، برنج",
       "priority": "P1"
@@ -271,7 +289,10 @@
         "dish",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "برنج زعفرانی، خلال پرتقال، خلال بادام، مرغ",
       "priority": "P1"
@@ -300,7 +321,10 @@
         "cuisine",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "غذای قزوینی، برنج مجلسی، خلال پسته، زرشک",
       "priority": "P1"
@@ -330,7 +354,10 @@
         "food",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "غذای جنوبی، برنج، لوبیا چشم بلبلی، سبزی",
       "priority": "P1"
@@ -360,7 +387,10 @@
         "stew",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "خورش جنوبی، ماهی، تمر هندی، سبزی",
       "priority": "P1"
@@ -388,7 +418,10 @@
         "meatball",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "کوفته محلی، لپه، گوشت، آلو",
       "priority": "P1"
@@ -417,7 +450,10 @@
         "appetizer",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "پیش غذای ایرانی، بادمجان، کشک، نعنا داغ",
       "priority": "P1"
@@ -447,7 +483,10 @@
         "dip",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "پیش غذای لبنانی، نخود، ارده، روغن زیتون",
       "priority": "P1"
@@ -476,7 +515,10 @@
         "appetizer",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "دیپ بادمجان، ارده، لیمو، مزه لبنانی",
       "priority": "P1"
@@ -504,7 +546,10 @@
         "dip",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "بادمجان کبابی، ارده، لیمو، مزه",
       "priority": "P1"
@@ -534,7 +579,10 @@
         "sandwich",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "ساندویچ خاورمیانه، نخود، سبزیجات، نان پیتا",
       "priority": "P1"
@@ -564,7 +612,10 @@
         "food",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "غذای عربی، مرغ مزه دار، سس سیر، پیتا",
       "priority": "P1"
@@ -594,7 +645,10 @@
         "wrap",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "ساندویچ عربی، گوشت، ترشی، سس",
       "priority": "P1"
@@ -624,7 +678,10 @@
         "platter",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "غذای اردنی، برنج، گوشت بره، ماست جمید",
       "priority": "P1"
@@ -654,7 +711,10 @@
         "snack",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "غذای لبنانی، بلغور، گوشت، مغز کاج",
       "priority": "P1"
@@ -684,7 +744,10 @@
         "food",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "غذای شامی، نخود، نان برشته، ماست",
       "priority": "P1"
@@ -713,7 +776,10 @@
         "flatbread",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "نان لبنانی، زعتر، روغن زیتون، صبحانه",
       "priority": "P1"
@@ -741,7 +807,10 @@
         "curry",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "کاری هندی، مرغ، سس گوجه خامه ای، ادویه",
       "priority": "P1"
@@ -769,7 +838,10 @@
         "cuisine",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "مرغ تنوری، سس ماسالا، غذای هندی",
       "priority": "P1"
@@ -799,7 +871,10 @@
         "rice",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "برنج ادویه ای، مرغ، زعفران، غذای هندی",
       "priority": "P1"
@@ -827,7 +902,10 @@
         "curry",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "غذای گیاهی هندی، اسفناج، پنیر پنیر",
       "priority": "P1"
@@ -855,7 +933,10 @@
         "lentils",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "عدس سیاه، لوبیا، سس کره ای، غذای هندی",
       "priority": "P1"
@@ -885,7 +966,10 @@
         "food",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "اسنک هندی، سمبوسه، نخود، ماست و چاشنی",
       "priority": "P1"
@@ -913,7 +997,10 @@
         "pasta",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "پاستای شکم پر، پنیر ریکوتا، سس کره",
       "priority": "P1"
@@ -942,7 +1029,10 @@
         "food",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "نیوکی سیب زمینی، سس گوجه، ریحان",
       "priority": "P1"
@@ -971,7 +1061,10 @@
         "pasta",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "ریحان، پارمزان، دانه کاج، پاستای ایتالیایی",
       "priority": "P1"
@@ -1000,7 +1093,10 @@
         "starter",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "نان تست، گوجه تازه، ریحان، پیش غذای ایتالیایی",
       "priority": "P1"
@@ -1028,7 +1124,10 @@
         "salad",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "موزارلا، گوجه، ریحان، سالاد ایتالیایی",
       "priority": "P1"
@@ -1058,7 +1157,10 @@
         "dish",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "بادمجان لایه ای، پنیر، سس گوجه، غذای ایتالیایی",
       "priority": "P1"
@@ -1087,7 +1189,10 @@
         "cuisine",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "بادمجان، گوشت، بشامل، غذای یونانی",
       "priority": "P1"
@@ -1116,7 +1221,10 @@
         "food",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "سیخ مرغ یونانی، پیتا، تزاتزیکی",
       "priority": "P1"
@@ -1146,7 +1254,10 @@
         "pastry",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "تارت شور، تخم مرغ، اسفناج، پنیر",
       "priority": "P1"
@@ -1174,7 +1285,10 @@
         "brunch",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "صبحانه کافه، تخم مرغ، اسفناج، نان تست",
       "priority": "P1"
@@ -1202,7 +1316,10 @@
         "dish",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "صبحانه، تخم مرغ، اسفناج، سبزیجات",
       "priority": "P1"
@@ -1231,7 +1348,10 @@
         "breakfast",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "صبحانه سالم، نان تست، آووکادو، تخم مرغ",
       "priority": "P1"
@@ -1260,7 +1380,10 @@
         "sandwich",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "ساندویچ کافه، تن ماهی، پنیر، نان تست",
       "priority": "P1"
@@ -1289,7 +1412,10 @@
         "lunch",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "ساندویچ سرد، بوقلمون، پنیر، کرنبری",
       "priority": "P1"
@@ -1319,7 +1445,10 @@
         "breakfast",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "ماست، گرانولا، میوه تازه، صبحانه سبک",
       "priority": "P1"
@@ -1347,7 +1476,10 @@
         "teahouse",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "چایخانه سنتی، سماور، استکان، سینی",
       "priority": "P1"
@@ -1376,7 +1508,10 @@
         "service",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "چای سیاه ایرانی، استکان کمر باریک، قند",
       "priority": "P1"
@@ -1405,7 +1540,10 @@
         "beverage",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "چایخانه، قوری شیشه ای، دمنوش، گیاهان معطر",
       "priority": "P1"
@@ -1434,7 +1572,10 @@
         "tea",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "چای ایرانی، زعفران، نبات، پذیرایی",
       "priority": "P1"
@@ -1465,7 +1606,10 @@
         "food",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "نان سنگک، پنیر، سبزی، گردو، چای",
       "priority": "P1"
@@ -1495,7 +1639,10 @@
         "meal",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "آبگوشت، ظرف سنگی، نان، سبزی خوردن",
       "priority": "P1"
@@ -1526,7 +1673,10 @@
         "drink",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "نوشیدنی گازدار، مرکبات، یوزو، یخ",
       "priority": "P1"
@@ -1556,7 +1706,10 @@
         "refresher",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "انار، رزماری، آب گازدار، نوشیدنی بدون الکل",
       "priority": "P1"
@@ -1586,7 +1739,10 @@
         "cooler",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "خیار، الدرفلاور، لیمو، نوشیدنی خنک",
       "priority": "P1"
@@ -1614,7 +1770,10 @@
         "soda",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "پشن فروت، آب گازدار، یخ، نوشیدنی میوه ای",
       "priority": "P1"
@@ -1643,7 +1802,10 @@
         "soda",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "زنجبیل، لیمو، آب گازدار، بدون الکل",
       "priority": "P1"
@@ -1673,7 +1835,10 @@
         "drink",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "نوشیدنی مکزیکی، هندوانه، لیمو، آب",
       "priority": "P1"
@@ -1702,7 +1867,10 @@
         "drink",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "نوشیدنی هندی، ماست، انبه، هل",
       "priority": "P1"
@@ -1731,7 +1899,10 @@
         "drink",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "نوشیدنی ماستی هندی، زیره، نمک، نعنا",
       "priority": "P1"
@@ -1762,7 +1933,10 @@
         "platter",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "سینی بزرگ، کباب، برنج، مخلفات، سرو اشتراکی",
       "priority": "P1"
@@ -1793,7 +1967,10 @@
         "spread",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "ماهی، میگو، صدف خوراکی، لیمو، سرو گروهی",
       "priority": "P1"
@@ -1823,7 +2000,10 @@
         "appetizers",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "حمص، متبل، زیتون، نان پیتا، پیش غذای اشتراکی",
       "priority": "P1"
@@ -1853,7 +2033,10 @@
         "set",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "قهوه تخصصی، کیک، سرو دونفره، کافه",
       "priority": "P1"
@@ -1882,7 +2065,10 @@
         "takeaway",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "ظرف بیرون بر، غذای کامل، مخلفات، بسته بندی",
       "priority": "P1"
@@ -1911,7 +2097,10 @@
         "food",
         "menu item",
         "restaurant menu",
-        "food photography"
+        "food photography",
+        "food menu",
+        "dish photography",
+        "menu catalog"
       ],
       "visual_brief": "فینگرفود، پذیرایی مراسم، سینی مهمانی",
       "priority": "P1"
