@@ -25090,7 +25090,15 @@
     ],
     "file": "images/kebab-chelowkebab/kebab-tabeii-pan.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian pan kebab",
+      "skillet ground meat kebab",
+      "minced meat with tomato",
+      "chopped onion garnish",
+      "flatbread on the side",
+      "one pan kebab"
+    ]
   },
   {
     "id": "khoresh-ghormeh-sabzi-takeaway",
@@ -25103,7 +25111,15 @@
     ],
     "file": "images/persian-rice-stews/khoresh-ghormeh-sabzi-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "ghormeh sabzi stew",
+      "Persian herb stew",
+      "kidney beans",
+      "meat chunks",
+      "dried lime stew",
+      "Persian rice takeaway box"
+    ]
   },
   {
     "id": "khoresh-gheymeh-takeaway",
@@ -25116,7 +25132,15 @@
     ],
     "file": "images/persian-rice-stews/khoresh-gheymeh-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian gheimeh stew",
+      "split pea stew",
+      "beef chunks",
+      "fried potato topping",
+      "tomato based stew",
+      "rice and stew takeaway"
+    ]
   },
   {
     "id": "khoresh-gheymeh-bademjan-takeaway",
@@ -25129,7 +25153,15 @@
     ],
     "file": "images/persian-rice-stews/khoresh-gheymeh-bademjan-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "gheimeh bademjan",
+      "Persian split pea eggplant stew",
+      "fried eggplant slices",
+      "split peas",
+      "tomato stew",
+      "rice takeaway meal"
+    ]
   },
   {
     "id": "khoresh-fesenjan-takeaway",
@@ -25142,7 +25174,15 @@
     ],
     "file": "images/persian-rice-stews/khoresh-fesenjan-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian fesenjan stew",
+      "pomegranate walnut sauce",
+      "walnut stew",
+      "meat pieces",
+      "pomegranate seed garnish",
+      "Persian rice takeaway"
+    ]
   },
   {
     "id": "khoresh-bademjan-bowl",
@@ -25154,7 +25194,15 @@
     ],
     "file": "images/persian-rice-stews/khoresh-bademjan-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian eggplant stew",
+      "braised eggplant",
+      "tomato based sauce",
+      "herb garnish",
+      "eggplant khoresh",
+      "stew served in bowl"
+    ]
   },
   {
     "id": "khoresh-bademjan-takeaway",
@@ -25167,7 +25215,15 @@
     ],
     "file": "images/persian-rice-stews/khoresh-bademjan-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian eggplant stew",
+      "braised eggplant pieces",
+      "tomato sauce",
+      "Persian rice",
+      "takeaway meal box",
+      "rice and stew"
+    ]
   },
   {
     "id": "khoresh-karafs-bowl",
@@ -25179,7 +25235,15 @@
     ],
     "file": "images/persian-rice-stews/khoresh-karafs-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian celery stew",
+      "celery stalk pieces",
+      "herb based stew",
+      "meat chunks",
+      "fresh herb garnish",
+      "celery khoresh bowl"
+    ]
   },
   {
     "id": "khoresh-karafs-takeaway",
@@ -25192,7 +25256,15 @@
     ],
     "file": "images/persian-rice-stews/khoresh-karafs-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian celery stew",
+      "celery and meat stew",
+      "celery stalk pieces",
+      "Persian rice",
+      "takeaway food container",
+      "rice and stew meal"
+    ]
   },
   {
     "id": "khoresh-aloo-esfenaj-bowl",
@@ -25204,7 +25276,15 @@
     ],
     "file": "images/persian-rice-stews/khoresh-aloo-esfenaj-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian spinach prune stew",
+      "spinach and dried plum stew",
+      "dark leafy spinach",
+      "dried plums",
+      "meat chunks",
+      "Persian khoresh bowl"
+    ]
   },
   {
     "id": "khoresh-aloo-esfenaj-takeaway",
@@ -25217,7 +25297,15 @@
     ],
     "file": "images/persian-rice-stews/khoresh-aloo-esfenaj-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "spinach and prune stew",
+      "Persian aloo esfenaj",
+      "dried plums",
+      "meat pieces",
+      "Persian rice",
+      "takeaway meal container"
+    ]
   },
   {
     "id": "khoresh-aloo-chelo",
@@ -25229,7 +25317,15 @@
     ],
     "file": "images/persian-rice-stews/khoresh-aloo-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian plum stew with rice",
+      "aloo khoresh",
+      "dried plums",
+      "meat chunks",
+      "saffron rice",
+      "Persian plated meal"
+    ]
   },
   {
     "id": "khoresh-aloo-bowl",
@@ -25241,7 +25337,15 @@
     ],
     "file": "images/persian-rice-stews/khoresh-aloo-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian dried plum stew",
+      "aloo khoresh",
+      "dried plums",
+      "meat chunks",
+      "rich brown stew",
+      "herb garnish"
+    ]
   },
   {
     "id": "khoresh-aloo-takeaway",
@@ -25254,7 +25358,15 @@
     ],
     "file": "images/persian-rice-stews/khoresh-aloo-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian dried plum stew",
+      "aloo khoresh",
+      "dried plums",
+      "meat pieces",
+      "Persian rice",
+      "takeaway bowl"
+    ]
   },
   {
     "id": "khoresh-gharch-chelo",
@@ -25266,7 +25378,15 @@
     ],
     "file": "images/persian-rice-stews/khoresh-gharch-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian mushroom stew with rice",
+      "mushroom khoresh",
+      "sliced mushrooms",
+      "creamy brown mushroom sauce",
+      "saffron rice",
+      "Persian plated meal"
+    ]
   },
   {
     "id": "khoresh-gharch-bowl",
@@ -25278,7 +25398,15 @@
     ],
     "file": "images/persian-rice-stews/khoresh-gharch-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian mushroom stew",
+      "sliced mushrooms",
+      "mushroom sauce",
+      "herb garnish",
+      "mushroom khoresh bowl",
+      "savory stew"
+    ]
   },
   {
     "id": "khoresh-gharch-takeaway",
@@ -25291,7 +25419,15 @@
     ],
     "file": "images/persian-rice-stews/khoresh-gharch-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mushroom stew and rice",
+      "Persian mushroom khoresh",
+      "sliced mushrooms",
+      "rice takeaway box",
+      "brown mushroom sauce",
+      "Persian takeaway meal"
+    ]
   },
   {
     "id": "khoresh-havij-chelo",
@@ -25303,7 +25439,15 @@
     ],
     "file": "images/persian-rice-stews/khoresh-havij-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian carrot stew",
+      "carrot khoresh",
+      "carrot slices",
+      "meat chunks",
+      "saffron rice",
+      "Persian plated stew"
+    ]
   },
   {
     "id": "khoresh-havij-bowl",
@@ -25315,7 +25459,15 @@
     ],
     "file": "images/persian-rice-stews/khoresh-havij-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian carrot stew",
+      "carrot slices",
+      "meat pieces",
+      "orange tomato based sauce",
+      "fresh herb garnish",
+      "carrot khoresh bowl"
+    ]
   },
   {
     "id": "khoresh-havij-takeaway",
@@ -25328,7 +25480,15 @@
     ],
     "file": "images/persian-rice-stews/khoresh-havij-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian carrot stew",
+      "carrot slices",
+      "meat chunks",
+      "Persian rice",
+      "takeaway food container",
+      "rice and stew"
+    ]
   },
   {
     "id": "khoresh-bamieh-chelo",
@@ -25340,7 +25500,15 @@
     ],
     "file": "images/persian-rice-stews/khoresh-bamieh-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian okra stew",
+      "bamieh khoresh",
+      "okra pods",
+      "tomato based sauce",
+      "meat chunks",
+      "saffron rice"
+    ]
   },
   {
     "id": "khoresh-bamieh-bowl",
@@ -25352,7 +25520,15 @@
     ],
     "file": "images/persian-rice-stews/khoresh-bamieh-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian okra stew",
+      "okra pods",
+      "tomato stew",
+      "chickpeas",
+      "fresh herb garnish",
+      "okra khoresh bowl"
+    ]
   },
   {
     "id": "khoresh-bamieh-takeaway",
@@ -25365,7 +25541,15 @@
     ],
     "file": "images/persian-rice-stews/khoresh-bamieh-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian okra stew",
+      "okra pods",
+      "tomato sauce",
+      "meat chunks",
+      "Persian rice",
+      "takeaway meal box"
+    ]
   },
   {
     "id": "khoresh-mast-chelo",
@@ -25377,7 +25561,15 @@
     ],
     "file": "images/persian-rice-stews/khoresh-mast-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Isfahani khoresh mast",
+      "Persian yogurt stew",
+      "yogurt based side dish",
+      "pistachio garnish",
+      "barberry rice garnish",
+      "Persian rice platter"
+    ]
   },
   {
     "id": "khoresh-mast-bowl",
