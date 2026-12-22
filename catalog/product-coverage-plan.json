@@ -1,0 +1,483 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Coverage map for common restaurant, cafe, bakery and takeaway menu products. Each product family gets only relevant, commercially common variants; do not create arbitrary Cartesian combinations.",
+  "image_style": {
+    "canvas": "square 1:1, 1024x1024 preferred",
+    "background": "simple warm off-white or very light neutral studio background",
+    "lighting": "soft diffused commercial food photography, consistent natural shadow",
+    "composition": "single product or clearly bounded serving centered vertically and horizontally; keep all important food, garnish and vessel inside a central safe zone (roughly middle 70% of canvas height and width)",
+    "crop_safety": "leave generous clear space above and below; no important garnish, cutlery, plate rim or packaging touching the frame edge; the food remains legible in a wide center crop",
+    "props": "minimal and only when needed to explain the serving format; no text, labels, logos, watermarks, hands or busy table scenes",
+    "consistency": "match existing photobank warm cream backgrounds, realistic textures, clean isolated presentation"
+  },
+  "variant_dimensions": {
+    "preparation": [
+      "raw vs cooked only when menu-relevant",
+      "grilled",
+      "fried",
+      "baked",
+      "roasted",
+      "steamed",
+      "smoked",
+      "breaded",
+      "crispy",
+      "sautéed",
+      "slow-cooked"
+    ],
+    "main_component": [
+      "protein or main ingredient swaps that are common menu choices",
+      "vegetarian or vegan only when visually distinct and common"
+    ],
+    "topping_sauce": [
+      "cheese",
+      "mushroom",
+      "pepper",
+      "tomato",
+      "herb",
+      "caramel",
+      "chocolate",
+      "fruit",
+      "spicy sauce",
+      "other signature topping"
+    ],
+    "garnish_side": [
+      "fries",
+      "wedges",
+      "salad",
+      "rice",
+      "grilled tomato",
+      "pickles",
+      "bread",
+      "dip",
+      "herbs",
+      "lemon"
+    ],
+    "serving": [
+      "plate",
+      "bowl",
+      "tray",
+      "basket",
+      "glass",
+      "cup",
+      "takeaway box",
+      "wrap",
+      "skewer",
+      "sharing platter"
+    ],
+    "size_portion": [
+      "single",
+      "double",
+      "small",
+      "regular",
+      "large",
+      "family/share size",
+      "piece count when meaningful"
+    ],
+    "temperature_state": [
+      "hot",
+      "iced",
+      "frozen",
+      "room temperature only where it changes the product identity"
+    ],
+    "cut_shape": [
+      "whole",
+      "sliced",
+      "halved",
+      "wedges",
+      "sticks",
+      "rings",
+      "bite-size",
+      "layered"
+    ]
+  },
+  "inclusion_rules": [
+    "Create a separate image only when a variant is a recognizable menu item or a useful visual-search target.",
+    "Do not generate every possible combination of dimensions; prioritize real menu conventions and visible differences.",
+    "A size variant needs a visible and believable portion difference, not a label or text.",
+    "A serving variant must show the actual vessel or packaging difference.",
+    "A side or garnish variant should be included only when it materially changes the plate presentation.",
+    "Never imply allergens, dietary claims, ingredients or preparation methods that are not visibly supported.",
+    "Preserve existing image IDs and paths; add new records with stable descriptive IDs and bilingual names/tags."
+  ],
+  "image_record_fields": {
+    "required": [
+      "id",
+      "title_fa",
+      "category_fa",
+      "tags_fa",
+      "tags_en",
+      "file",
+      "w",
+      "h"
+    ],
+    "provenance": [
+      "asset_origin",
+      "generation_prompt_id",
+      "variant_of",
+      "variant_dimensions",
+      "review_status"
+    ],
+    "asset_origin_values": [
+      "existing",
+      "generated"
+    ],
+    "review_status_values": [
+      "needs_visual_review",
+      "approved"
+    ]
+  },
+  "initial_product_families": [
+    {
+      "family": "burger",
+      "category": "برگر و سوخاری",
+      "variants": [
+        "classic single",
+        "double patty",
+        "cheeseburger",
+        "mushroom Swiss",
+        "spicy",
+        "chicken crispy",
+        "chicken grilled",
+        "vegetarian patty",
+        "fries side",
+        "onion rings side",
+        "takeaway box",
+        "mini sliders"
+      ]
+    },
+    {
+      "family": "pizza",
+      "category": "پیتزا",
+      "variants": [
+        "Margherita",
+        "pepperoni",
+        "four cheese",
+        "vegetable",
+        "chicken barbecue",
+        "meat lovers",
+        "mushroom",
+        "seafood",
+        "whole pie",
+        "single slice",
+        "personal size",
+        "large/share size",
+        "pan/deep dish where common"
+      ]
+    },
+    {
+      "family": "sandwich",
+      "category": "ساندویچ",
+      "variants": [
+        "club",
+        "grilled chicken",
+        "crispy chicken",
+        "steak",
+        "roast beef",
+        "cold cuts",
+        "tuna",
+        "falafel",
+        "vegetarian",
+        "sub/baguette",
+        "toastie/panini",
+        "wrap",
+        "half sandwich",
+        "whole sandwich",
+        "fries side",
+        "takeaway wrap"
+      ]
+    },
+    {
+      "family": "fries-snacks",
+      "category": "برگر و سوخاری / پیش‌غذا و اسنک فرنگی",
+      "variants": [
+        "thin fries",
+        "steak fries",
+        "wedges",
+        "crinkle cut",
+        "cheese fries",
+        "loaded fries",
+        "spicy fries",
+        "onion rings",
+        "nuggets",
+        "wings",
+        "mozzarella sticks",
+        "dips served separately"
+      ]
+    },
+    {
+      "family": "kebab",
+      "category": "کباب و چلوکباب",
+      "variants": [
+        "koobideh single skewer",
+        "koobideh double skewer",
+        "jujeh boneless",
+        "jujeh bone-in",
+        "chenjeh",
+        "barg",
+        "mixed kebab",
+        "with rice",
+        "with bread",
+        "grilled tomato",
+        "butter/saffron rice garnish",
+        "takeaway tray"
+      ]
+    },
+    {
+      "family": "rice-stews",
+      "category": "پلو و خورش ایرانی",
+      "variants": [
+        "plain rice",
+        "saffron rice",
+        "butter rice",
+        "tahdig",
+        "zereshk polo",
+        "baghali polo",
+        "ghormeh sabzi",
+        "gheimeh",
+        "fesenjan",
+        "gheymeh bademjan",
+        "with chicken",
+        "with meat",
+        "single portion",
+        "family platter"
+      ]
+    },
+    {
+      "family": "pasta",
+      "category": "پاستا، استیک و غذای فرنگی",
+      "variants": [
+        "Alfredo",
+        "chicken Alfredo",
+        "Bolognese",
+        "carbonara",
+        "pesto",
+        "arrabbiata",
+        "shrimp",
+        "mushroom cream",
+        "pink sauce",
+        "vegetable",
+        "mac and cheese",
+        "plate serving",
+        "bowl serving",
+        "garlic bread side"
+      ]
+    },
+    {
+      "family": "steak-chicken",
+      "category": "پاستا، استیک و غذای فرنگی",
+      "variants": [
+        "fillet steak",
+        "ribeye",
+        "sliced steak",
+        "pepper sauce",
+        "mushroom sauce",
+        "grilled chicken breast",
+        "crispy chicken",
+        "orange chicken",
+        "fries side",
+        "mashed potato side",
+        "vegetables side"
+      ]
+    },
+    {
+      "family": "salads",
+      "category": "سالاد و غذای رژیمی",
+      "variants": [
+        "Caesar grilled chicken",
+        "Caesar crispy chicken",
+        "Caesar shrimp",
+        "Greek",
+        "chef",
+        "tuna",
+        "quinoa",
+        "fruit",
+        "pasta salad",
+        "fattoush",
+        "tabbouleh",
+        "bowl serving",
+        "plate serving",
+        "dressing on side"
+      ]
+    },
+    {
+      "family": "breakfast-eggs",
+      "category": "صبحانه",
+      "variants": [
+        "sunny-side-up",
+        "scrambled",
+        "boiled",
+        "poached",
+        "omelette plain",
+        "mushroom omelette",
+        "sausage omelette",
+        "shakshuka",
+        "Eggs Benedict",
+        "with toast",
+        "with flatbread",
+        "single egg vs double egg"
+      ]
+    },
+    {
+      "family": "coffee",
+      "category": "قهوه گرم / قهوه سرد و آیس / قهوه دمی و تخصصی",
+      "variants": [
+        "espresso single/double",
+        "ristretto",
+        "lungo",
+        "Americano cup/glass/takeaway",
+        "latte cup/glass/takeaway",
+        "cappuccino",
+        "flat white",
+        "cortado",
+        "macchiato",
+        "mocha",
+        "caramel macchiato",
+        "vanilla/hazelnut/pistachio/saffron latte",
+        "iced latte",
+        "iced Americano",
+        "frappe",
+        "V60",
+        "French press",
+        "Chemex",
+        "Moka pot",
+        "cup size trio"
+      ]
+    },
+    {
+      "family": "tea-herbal",
+      "category": "چای و دمنوش",
+      "variants": [
+        "Persian black tea glass",
+        "teapot service",
+        "samovar service",
+        "saffron tea",
+        "cardamom tea",
+        "masala chai",
+        "green tea",
+        "mint infusion",
+        "chamomile",
+        "hibiscus",
+        "French press infusion",
+        "single cup vs pot"
+      ]
+    },
+    {
+      "family": "cold-drinks",
+      "category": "موکتل و نوشیدنی سرد / آبمیوه، معجون و شربت سنتی",
+      "variants": [
+        "lemonade",
+        "mojito",
+        "iced tea",
+        "orange juice",
+        "carrot juice",
+        "watermelon juice",
+        "pomegranate juice",
+        "mixed fruit juice",
+        "smoothie strawberry/mango/berry",
+        "milkshake chocolate/vanilla/strawberry",
+        "thick shake with whipped cream",
+        "slush",
+        "traditional sharbat",
+        "single glass vs carafe"
+      ]
+    },
+    {
+      "family": "desserts-cakes",
+      "category": "کیک و دسر کافه / شیرینی و دسر ایرانی / بستنی و فالوده",
+      "variants": [
+        "cheesecake plain/berry/Lotus",
+        "tiramisu",
+        "brownie",
+        "chocolate cake",
+        "red velvet",
+        "carrot cake",
+        "croissant plain/chocolate/almond",
+        "donut glazed/chocolate/filled",
+        "cinnamon roll",
+        "cream puff",
+        "baklava",
+        "zulbia-bamieh",
+        "ice cream single/double/triple scoop",
+        "sundae",
+        "waffle",
+        "crepe",
+        "faludeh",
+        "single slice vs whole cake"
+      ]
+    },
+    {
+      "family": "soups-stews",
+      "category": "آش، سوپ و دیزی",
+      "variants": [
+        "chicken soup",
+        "mushroom soup",
+        "tomato soup",
+        "barley soup",
+        "ash reshteh",
+        "dizi in traditional serving",
+        "dizi separated broth and solids",
+        "single bowl",
+        "large pot",
+        "bread/herb garnish"
+      ]
+    },
+    {
+      "family": "seafood",
+      "category": "ماهی و غذای دریایی",
+      "variants": [
+        "grilled fish",
+        "fried fish",
+        "breaded fish",
+        "shrimp grilled/fried",
+        "fish fillet",
+        "fish and chips",
+        "seafood pasta",
+        "seafood rice",
+        "lemon and herb garnish",
+        "rice side",
+        "fries side"
+      ]
+    },
+    {
+      "family": "asian",
+      "category": "غذای آسیایی",
+      "variants": [
+        "ramen",
+        "chicken/beef/shrimp noodles",
+        "fried rice",
+        "teriyaki chicken",
+        "curry rice",
+        "sushi California/salmon/tempura",
+        "nigiri",
+        "mixed sushi platter",
+        "dumplings/gyoza",
+        "dim sum",
+        "bibimbap",
+        "pad Thai",
+        "taco-style Asian fusion only if menu-common"
+      ]
+    },
+    {
+      "family": "packaged-drinks",
+      "category": "نوشیدنی بسته‌بندی",
+      "variants": [
+        "can",
+        "glass bottle",
+        "plastic bottle",
+        "small/large bottle",
+        "carton",
+        "served with glass and ice",
+        "single unit vs family size"
+      ]
+    }
+  ],
+  "workflow": [
+    "Inventory all existing index records and image files.",
+    "Normalize product families and identify duplicates, near-duplicates and variant gaps.",
+    "Create a coverage matrix with statuses existing, needs-review, missing, approved-generated.",
+    "Generate missing high-value variants in small coherent batches using the fixed image style.",
+    "Convert generated masters to optimized WebP without changing the visual content.",
+    "Add new image records and bilingual search tags; keep generated asset provenance.",
+    "Validate dimensions, paths, IDs, JSON, and crop-safe framing; open a Draft PR for owner review."
+  ]
+}
