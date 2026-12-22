@@ -3647,11 +3647,25 @@
     "category_fa": "بستنی و فالوده",
     "tags_fa": [
       "بستنی",
-      "اسکوپ"
+      "اسکوپ",
+      "بستنی وانیلی",
+      "اسکوپ بستنی",
+      "توپ بستنی گرد",
+      "بافت خامه‌ای",
+      "ظرف کاغذی بستنی",
+      "سرو تک‌اسکوپ"
     ],
     "file": "images/ice-cream-faloodeh/icecream-scoop-vanilla.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "vanilla ice cream",
+      "ice cream scoop",
+      "round ice cream ball",
+      "creamy texture",
+      "paper ice cream cup",
+      "single scoop serving"
+    ]
   },
   {
     "id": "icecream-scoop-chocolate",
@@ -3659,11 +3673,25 @@
     "category_fa": "بستنی و فالوده",
     "tags_fa": [
       "بستنی",
-      "اسکوپ"
+      "اسکوپ",
+      "بستنی شکلاتی",
+      "اسکوپ بستنی",
+      "توپ بستنی گرد",
+      "بافت شکلاتی",
+      "کاسه سرامیکی سفید",
+      "سرو تک‌اسکوپ"
     ],
     "file": "images/ice-cream-faloodeh/icecream-scoop-chocolate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chocolate ice cream",
+      "ice cream scoop",
+      "round ice cream ball",
+      "chocolate texture",
+      "white ceramic bowl",
+      "single scoop serving"
+    ]
   },
   {
     "id": "icecream-scoop-cone",
@@ -3671,11 +3699,29 @@
     "category_fa": "بستنی و فالوده",
     "tags_fa": [
       "بستنی",
-      "اسکوپ"
+      "اسکوپ",
+      "بستنی قیفی",
+      "قیف ویفری",
+      "سه اسکوپ بستنی",
+      "اسکوپ شکلاتی",
+      "اسکوپ توت‌فرنگی",
+      "اسکوپ وانیلی",
+      "بستنی چندطعم",
+      "قیف بستنی ترد"
     ],
     "file": "images/ice-cream-faloodeh/icecream-scoop-cone.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "ice cream cone",
+      "wafer cone",
+      "three ice cream scoops",
+      "chocolate scoop",
+      "strawberry scoop",
+      "vanilla scoop",
+      "multi-flavor ice cream",
+      "crisp waffle cone"
+    ]
   },
   {
     "id": "faloodeh-shirazi-lemon",
@@ -3683,11 +3729,29 @@
     "category_fa": "بستنی و فالوده",
     "tags_fa": [
       "فالوده",
-      "شیراز"
+      "شیراز",
+      "فالوده شیرازی",
+      "رشته‌های نازک نشاسته‌ای",
+      "رشته فالوده",
+      "قاچ و برش لیمو",
+      "لیموترش تازه",
+      "نعناع خردشده",
+      "کاسه سرامیکی",
+      "دسر یخی ایرانی"
     ],
     "file": "images/ice-cream-faloodeh/faloodeh-shirazi-lemon.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Shirazi faloodeh",
+      "thin starch noodles",
+      "faloodeh vermicelli",
+      "lemon wedges and slices",
+      "fresh lemon",
+      "chopped mint",
+      "ceramic bowl",
+      "Persian frozen dessert"
+    ]
   },
   {
     "id": "faloodeh-shirazi-sour-cherry",
@@ -3695,11 +3759,29 @@
     "category_fa": "بستنی و فالوده",
     "tags_fa": [
       "فالوده",
-      "شیراز"
+      "شیراز",
+      "فالوده شیرازی",
+      "رشته‌های نازک فالوده",
+      "شربت آلبالو",
+      "آلبالوی کامل",
+      "سس قرمز آلبالو",
+      "پسته خردشده",
+      "کاسه سرامیکی",
+      "دسر یخی ایرانی"
     ],
     "file": "images/ice-cream-faloodeh/faloodeh-shirazi-sour-cherry.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Shirazi faloodeh",
+      "thin faloodeh noodles",
+      "sour cherry syrup",
+      "whole sour cherries",
+      "red cherry sauce",
+      "chopped pistachios",
+      "ceramic bowl",
+      "Persian frozen dessert"
+    ]
   },
   {
     "id": "faloodeh-shirazi-with-icecream",
@@ -3707,11 +3789,29 @@
     "category_fa": "بستنی و فالوده",
     "tags_fa": [
       "فالوده",
-      "شیراز"
+      "شیراز",
+      "فالوده با بستنی",
+      "رشته‌های نازک فالوده",
+      "اسکوپ بستنی زرد",
+      "بستنی زعفرانی",
+      "گلبرگ گل خشک",
+      "مکعب‌های سبز و قرمز",
+      "کاسه سرامیکی",
+      "دسر یخی ترکیبی"
     ],
     "file": "images/ice-cream-faloodeh/faloodeh-shirazi-with-icecream.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "faloodeh with ice cream",
+      "thin faloodeh noodles",
+      "yellow ice cream scoop",
+      "saffron ice cream",
+      "dried flower petals",
+      "small green and red cubes",
+      "ceramic bowl",
+      "combined frozen dessert"
+    ]
   },
   {
     "id": "dessert-cheesecake-lotus-slice",
@@ -3748,11 +3848,29 @@
     "tags_fa": [
       "کیک",
       "دسر",
-      "چیزکیک"
+      "چیزکیک",
+      "چیزکیک سن‌سباستین",
+      "برش چیزکیک",
+      "کیک پنیر پخته",
+      "سطح کاراملی سوخته",
+      "رویه قهوه‌ای تیره",
+      "مغز کرمی و متراکم",
+      "برش مثلثی",
+      "بشقاب سرو دسر"
     ],
     "file": "images/cafe-cakes-desserts/dessert-cheesecake-san-sebastian-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Basque burnt cheesecake",
+      "cheesecake slice",
+      "baked cream cheese cake",
+      "caramelized burnt top",
+      "dark brown crust",
+      "dense creamy interior",
+      "triangular slice",
+      "dessert plate"
+    ]
   },
   {
     "id": "dessert-cake-chocolate-wet-slice",
@@ -3760,11 +3878,31 @@
     "category_fa": "کیک و دسر کافه",
     "tags_fa": [
       "کیک",
-      "دسر"
+      "دسر",
+      "کیک شکلاتی خیس",
+      "برش کیک شکلاتی",
+      "کیک دو لایه",
+      "لایه کرم شکلاتی",
+      "گاناش شکلات",
+      "روکش براق شکلات",
+      "خرده شکلات روی کیک",
+      "بافت مرطوب کیک",
+      "برش مثلثی"
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-chocolate-wet-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "moist chocolate cake",
+      "chocolate cake slice",
+      "two-layer cake",
+      "chocolate cream filling",
+      "chocolate ganache",
+      "glossy chocolate frosting",
+      "chocolate shavings topping",
+      "moist cake crumb",
+      "triangular slice"
+    ]
   },
   {
     "id": "dessert-cake-carrot-slice",
