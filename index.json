@@ -11478,11 +11478,31 @@
     "tags_fa": [
       "موکتل",
       "نوشیدنی سرد",
-      "هندوانه"
+      "هندوانه",
+      "موکتل هندوانه",
+      "نوشیدنی هندوانه و نعنا",
+      "هندوانه خردشده",
+      "برگ نعنا تازه",
+      "یخ قالبی",
+      "نوشیدنی قرمز",
+      "لیوان بلند شیشه‌ای",
+      "نوشیدنی خنک",
+      "تزئین نعنا"
     ],
     "file": "images/mocktails-cold-drinks/mocktail-watermelon-mint-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "watermelon mocktail",
+      "watermelon mint drink",
+      "diced watermelon",
+      "fresh mint leaves",
+      "ice cubes",
+      "red cold drink",
+      "tall glass",
+      "chilled beverage",
+      "mint garnish"
+    ]
   },
   {
     "id": "mocktail-cucumber-mint-glass",
@@ -11491,11 +11511,31 @@
     "tags_fa": [
       "موکتل",
       "نوشیدنی سرد",
-      "خیار"
+      "خیار",
+      "موکتل خیار و نعنا",
+      "نوشیدنی خیار",
+      "برش‌های خیار",
+      "برگ نعنا تازه",
+      "یخ قالبی",
+      "نوشیدنی سبز روشن",
+      "لیوان بلند شیشه‌ای",
+      "نوشیدنی خنک",
+      "تزئین خیار"
     ],
     "file": "images/mocktails-cold-drinks/mocktail-cucumber-mint-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cucumber mint mocktail",
+      "cucumber drink",
+      "cucumber slices",
+      "fresh mint leaves",
+      "ice cubes",
+      "pale green beverage",
+      "tall glass",
+      "chilled drink",
+      "cucumber garnish"
+    ]
   },
   {
     "id": "juice-melon-glass",
@@ -11503,11 +11543,31 @@
     "category_fa": "آبمیوه، معجون و شربت سنتی",
     "tags_fa": [
       "آبمیوه",
-      "طبیعی"
+      "طبیعی",
+      "آب طالبی",
+      "نوشیدنی طالبی",
+      "آبمیوه طبیعی",
+      "رنگ نارنجی روشن",
+      "یخ قالبی",
+      "قاچ طالبی",
+      "تزئین میوه",
+      "لیوان کوتاه شیشه‌ای",
+      "نوشیدنی سرد"
     ],
     "file": "images/juices-traditional-syrups/juice-melon-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cantaloupe juice",
+      "melon juice",
+      "fresh fruit juice",
+      "pale orange drink",
+      "ice cubes",
+      "cantaloupe wedge",
+      "fruit garnish",
+      "short glass",
+      "cold beverage"
+    ]
   },
   {
     "id": "juice-apple-glass",
@@ -11515,11 +11575,31 @@
     "category_fa": "آبمیوه، معجون و شربت سنتی",
     "tags_fa": [
       "آبمیوه",
-      "طبیعی"
+      "طبیعی",
+      "آب سیب",
+      "نوشیدنی سیب",
+      "آبمیوه طبیعی",
+      "رنگ زرد طلایی",
+      "یخ قالبی",
+      "قاچ سیب",
+      "تزئین سیب",
+      "لیوان کوتاه شیشه‌ای",
+      "نوشیدنی سرد"
     ],
     "file": "images/juices-traditional-syrups/juice-apple-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "apple juice",
+      "fresh apple drink",
+      "fruit juice",
+      "golden yellow beverage",
+      "ice cubes",
+      "apple slice",
+      "apple garnish",
+      "short glass",
+      "chilled drink"
+    ]
   },
   {
     "id": "juice-pineapple-glass",
@@ -11527,11 +11607,31 @@
     "category_fa": "آبمیوه، معجون و شربت سنتی",
     "tags_fa": [
       "آبمیوه",
-      "طبیعی"
+      "طبیعی",
+      "آب آناناس",
+      "نوشیدنی آناناس",
+      "آبمیوه طبیعی",
+      "رنگ زرد",
+      "یخ قالبی",
+      "قاچ آناناس",
+      "تزئین آناناس",
+      "لیوان کوتاه شیشه‌ای",
+      "نوشیدنی سرد"
     ],
     "file": "images/juices-traditional-syrups/juice-pineapple-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pineapple juice",
+      "pineapple drink",
+      "fresh fruit juice",
+      "yellow beverage",
+      "ice cubes",
+      "pineapple wedge",
+      "pineapple garnish",
+      "short glass",
+      "cold drink"
+    ]
   },
   {
     "id": "juice-cantaloupe-milk-glass",
@@ -11539,11 +11639,31 @@
     "category_fa": "آبمیوه، معجون و شربت سنتی",
     "tags_fa": [
       "آبمیوه",
-      "طبیعی"
+      "طبیعی",
+      "شیر طالبی",
+      "نوشیدنی طالبی و شیر",
+      "نوشیدنی شیری",
+      "بافت غلیظ و کف‌دار",
+      "رنگ نارنجی کرمی",
+      "قاچ طالبی",
+      "تزئین طالبی",
+      "لیوان بلند شیشه‌ای",
+      "نوشیدنی خنک"
     ],
     "file": "images/juices-traditional-syrups/juice-cantaloupe-milk-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cantaloupe milkshake",
+      "melon milk drink",
+      "milky beverage",
+      "thick frothy texture",
+      "creamy orange color",
+      "cantaloupe wedge",
+      "melon garnish",
+      "tall glass",
+      "chilled drink"
+    ]
   },
   {
     "id": "juice-strawberry-milk-glass",
@@ -11551,11 +11671,31 @@
     "category_fa": "آبمیوه، معجون و شربت سنتی",
     "tags_fa": [
       "آبمیوه",
-      "طبیعی"
+      "طبیعی",
+      "شیر توت‌فرنگی",
+      "نوشیدنی توت‌فرنگی و شیر",
+      "میلک‌شیک توت‌فرنگی",
+      "بافت کف‌دار",
+      "رنگ صورتی",
+      "توت‌فرنگی تازه",
+      "نصف توت‌فرنگی برای تزئین",
+      "لیوان بلند شیشه‌ای",
+      "نوشیدنی خنک"
     ],
     "file": "images/juices-traditional-syrups/juice-strawberry-milk-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "strawberry milkshake",
+      "strawberry milk drink",
+      "strawberry shake",
+      "frothy texture",
+      "pink beverage",
+      "fresh strawberry",
+      "halved strawberry garnish",
+      "tall glass",
+      "cold drink"
+    ]
   },
   {
     "id": "majoon-special",
@@ -11563,11 +11703,33 @@
     "category_fa": "آبمیوه، معجون و شربت سنتی",
     "tags_fa": [
       "معجون",
-      "آبمیوه‌فروشی"
+      "آبمیوه‌فروشی",
+      "معجون مخصوص",
+      "معجون مغزها",
+      "نوشیدنی غلیظ",
+      "نوشیدنی شیری",
+      "مغز خردشده",
+      "پسته خردشده",
+      "بادام خردشده",
+      "گلبرگ گل سرخ",
+      "تزئین مغز و گل",
+      "لیوان بلند"
     ],
     "file": "images/juices-traditional-syrups/majoon-special.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "special majoon",
+      "Persian nut smoothie",
+      "thick blended drink",
+      "creamy milk-based drink",
+      "chopped nuts",
+      "crushed pistachios",
+      "chopped almonds",
+      "rose petals",
+      "nut and flower garnish",
+      "tall glass"
+    ]
   },
   {
     "id": "akbar-mashti-shake-glass",
