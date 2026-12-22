@@ -20577,11 +20577,27 @@
       "شیک",
       "میلک‌شیک",
       "انبه",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "شیک انبه",
+      "میلک‌شیک انبه",
+      "نوشیدنی غلیظ",
+      "رنگ زرد انبه‌ای",
+      "لیوان بیرون‌بر",
+      "درب گنبدی",
+      "نی"
     ],
     "file": "images/shakes-smoothies-frappe/shake-mango-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mango milkshake",
+      "mango shake",
+      "thick smoothie",
+      "golden yellow drink",
+      "takeaway cup",
+      "domed lid",
+      "straw"
+    ]
   },
   {
     "id": "shake-mulberry-takeaway",
@@ -20591,11 +20607,27 @@
       "شیک",
       "میلک‌شیک",
       "شاه‌توت",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "شیک شاه‌توت",
+      "میلک‌شیک شاه‌توت",
+      "شاه‌توت تازه",
+      "بافت میوه‌ای",
+      "رنگ بنفش",
+      "لیوان بیرون‌بر",
+      "نی"
     ],
     "file": "images/shakes-smoothies-frappe/shake-mulberry-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mulberry milkshake",
+      "mulberry shake",
+      "fresh mulberries",
+      "berry texture",
+      "purple drink",
+      "takeaway cup",
+      "straw"
+    ]
   },
   {
     "id": "shake-tahini-glass",
@@ -20604,11 +20636,26 @@
     "tags_fa": [
       "شیک",
       "میلک‌شیک",
-      "ارده"
+      "ارده",
+      "شیک ارده",
+      "میلک‌شیک کنجد",
+      "خامه فرم‌گرفته",
+      "سس کاراملی",
+      "لیوان بلند",
+      "نوشیدنی کرمی"
     ],
     "file": "images/shakes-smoothies-frappe/shake-tahini-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tahini milkshake",
+      "sesame shake",
+      "tahini",
+      "whipped cream",
+      "caramel drizzle",
+      "tall glass",
+      "creamy drink"
+    ]
   },
   {
     "id": "shake-tahini-takeaway",
@@ -20618,11 +20665,26 @@
       "شیک",
       "میلک‌شیک",
       "ارده",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "شیک ارده",
+      "میلک‌شیک کنجد",
+      "نوشیدنی کرمی",
+      "لیوان بیرون‌بر",
+      "درب تخت",
+      "نی"
     ],
     "file": "images/shakes-smoothies-frappe/shake-tahini-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tahini milkshake",
+      "sesame shake",
+      "tahini",
+      "creamy drink",
+      "takeaway cup",
+      "flat lid",
+      "straw"
+    ]
   },
   {
     "id": "shake-date-takeaway",
@@ -20632,11 +20694,28 @@
       "شیک",
       "میلک‌شیک",
       "خرما",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "شیک خرما",
+      "میلک‌شیک خرما",
+      "نوشیدنی قهوه‌ای روشن",
+      "بافت غلیظ",
+      "لیوان بیرون‌بر",
+      "درب گنبدی",
+      "نی"
     ],
     "file": "images/shakes-smoothies-frappe/shake-date-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "date milkshake",
+      "date shake",
+      "dates",
+      "light brown drink",
+      "thick shake",
+      "takeaway cup",
+      "domed lid",
+      "straw"
+    ]
   },
   {
     "id": "shake-protein-glass",
@@ -20645,11 +20724,25 @@
     "tags_fa": [
       "شیک",
       "میلک‌شیک",
-      "پروتئین"
+      "پروتئین",
+      "شیک پروتئین",
+      "میلک‌شیک پروتئینی",
+      "نوشیدنی کرمی",
+      "خامه فرم‌گرفته",
+      "پودر شکلات",
+      "لیوان بلند"
     ],
     "file": "images/shakes-smoothies-frappe/shake-protein-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "protein shake",
+      "protein milkshake",
+      "creamy drink",
+      "whipped cream",
+      "chocolate powder",
+      "tall glass"
+    ]
   },
   {
     "id": "shake-protein-takeaway",
@@ -20659,11 +20752,27 @@
       "شیک",
       "میلک‌شیک",
       "پروتئین",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "شیک پروتئین",
+      "میلک‌شیک پروتئینی",
+      "نوشیدنی کرمی",
+      "کف نوشیدنی",
+      "لیوان بیرون‌بر",
+      "درب گنبدی",
+      "نی"
     ],
     "file": "images/shakes-smoothies-frappe/shake-protein-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "protein shake",
+      "protein milkshake",
+      "creamy drink",
+      "foamy surface",
+      "takeaway cup",
+      "domed lid",
+      "straw"
+    ]
   },
   {
     "id": "shake-snickers-glass",
@@ -20672,11 +20781,25 @@
     "tags_fa": [
       "شیک",
       "میلک‌شیک",
-      "اسنیکرز"
+      "اسنیکرز",
+      "شیک اسنیکرز",
+      "میلک‌شیک شکلاتی",
+      "بادام‌زمینی خردشده",
+      "سس شکلات",
+      "خامه فرم‌گرفته",
+      "لیوان بلند"
     ],
     "file": "images/shakes-smoothies-frappe/shake-snickers-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Snickers milkshake",
+      "chocolate milkshake",
+      "chopped peanuts",
+      "chocolate drizzle",
+      "whipped cream",
+      "tall glass"
+    ]
   },
   {
     "id": "shake-snickers-takeaway",
@@ -20686,11 +20809,29 @@
       "شیک",
       "میلک‌شیک",
       "اسنیکرز",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "شیک اسنیکرز",
+      "میلک‌شیک شکلاتی",
+      "تکه‌های شکلات",
+      "بادام‌زمینی",
+      "سس شکلات",
+      "لیوان بیرون‌بر",
+      "درب گنبدی",
+      "نی"
     ],
     "file": "images/shakes-smoothies-frappe/shake-snickers-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Snickers milkshake",
+      "chocolate shake",
+      "chocolate chunks",
+      "peanuts",
+      "chocolate sauce",
+      "takeaway cup",
+      "domed lid",
+      "straw"
+    ]
   },
   {
     "id": "shake-saffron-takeaway",
@@ -20700,11 +20841,29 @@
       "شیک",
       "میلک‌شیک",
       "زعفران",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "شیک زعفران",
+      "میلک‌شیک زعفرانی",
+      "رنگ زرد طلایی",
+      "پودر زعفران",
+      "بافت کرمی",
+      "لیوان بیرون‌بر",
+      "درب گنبدی",
+      "نی"
     ],
     "file": "images/shakes-smoothies-frappe/shake-saffron-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "saffron milkshake",
+      "saffron shake",
+      "golden yellow color",
+      "saffron powder",
+      "creamy texture",
+      "takeaway cup",
+      "domed lid",
+      "straw"
+    ]
   },
   {
     "id": "smoothie-peach-glass",
@@ -20712,11 +20871,27 @@
     "category_fa": "شیک، اسموتی و فراپه",
     "tags_fa": [
       "اسموتی",
-      "هلو"
+      "هلو",
+      "اسموتی هلو",
+      "هلو تازه",
+      "برش هلو",
+      "نوشیدنی میوه‌ای",
+      "بافت یکدست",
+      "رنگ هلویی",
+      "لیوان شیشه‌ای"
     ],
     "file": "images/shakes-smoothies-frappe/smoothie-peach-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "peach smoothie",
+      "fresh peach",
+      "peach slice",
+      "fruit drink",
+      "smooth texture",
+      "peach-colored drink",
+      "clear glass"
+    ]
   },
   {
     "id": "smoothie-kiwi-glass",
@@ -20724,11 +20899,27 @@
     "category_fa": "شیک، اسموتی و فراپه",
     "tags_fa": [
       "اسموتی",
-      "کیوی"
+      "کیوی",
+      "اسموتی کیوی",
+      "کیوی تازه",
+      "برش کیوی",
+      "دانه‌های کیوی",
+      "نوشیدنی سبز",
+      "لیوان شیشه‌ای",
+      "اسموتی میوه‌ای"
     ],
     "file": "images/shakes-smoothies-frappe/smoothie-kiwi-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "kiwi smoothie",
+      "fresh kiwi",
+      "kiwi slice",
+      "kiwi seeds",
+      "green smoothie",
+      "clear glass",
+      "fruit smoothie"
+    ]
   },
   {
     "id": "smoothie-bowl-mango",
@@ -20737,11 +20928,29 @@
     "tags_fa": [
       "اسموتی",
       "بول",
-      "رژیمی"
+      "رژیمی",
+      "اسموتی بول انبه",
+      "پوره انبه",
+      "برش انبه",
+      "چیپس نارگیل",
+      "دانه چیا",
+      "تخمه کدو",
+      "کاسه سرامیکی",
+      "صبحانه سالم"
     ],
     "file": "images/shakes-smoothies-frappe/smoothie-bowl-mango.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mango smoothie bowl",
+      "mango puree",
+      "mango slices",
+      "coconut flakes",
+      "chia seeds",
+      "pumpkin seeds",
+      "ceramic bowl",
+      "healthy breakfast"
+    ]
   },
   {
     "id": "bubble-tea-fruit",
@@ -20749,11 +20958,27 @@
     "category_fa": "شیک، اسموتی و فراپه",
     "tags_fa": [
       "بابل تی",
-      "مروارید"
+      "مروارید",
+      "بابل تی میوه‌ای",
+      "چای حبابی",
+      "مروارید تاپیوکا",
+      "تکه‌های میوه",
+      "نوشیدنی سرد",
+      "لیوان شفاف",
+      "نی پهن"
     ],
     "file": "images/shakes-smoothies-frappe/bubble-tea-fruit.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fruit bubble tea",
+      "boba tea",
+      "tapioca pearls",
+      "fruit pieces",
+      "iced drink",
+      "clear cup",
+      "wide straw"
+    ]
   },
   {
     "id": "bubble-tea-taro",
@@ -20761,11 +20986,27 @@
     "category_fa": "شیک، اسموتی و فراپه",
     "tags_fa": [
       "بابل تی",
-      "مروارید"
+      "مروارید",
+      "بابل تی تارو",
+      "چای حبابی تارو",
+      "نوشیدنی بنفش",
+      "مروارید تاپیوکا",
+      "بابل تی شیری",
+      "لیوان شفاف",
+      "نی پهن"
     ],
     "file": "images/shakes-smoothies-frappe/bubble-tea-taro.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "taro bubble tea",
+      "taro boba",
+      "purple drink",
+      "tapioca pearls",
+      "milky bubble tea",
+      "clear cup",
+      "wide straw"
+    ]
   },
   {
     "id": "mocktail-mojito-jar",
@@ -20775,11 +21016,27 @@
       "موکتل",
       "نوشیدنی سرد",
       "نعنا",
-      "لیمو"
+      "لیمو",
+      "موهیتو بدون الکل",
+      "موهیتو لیمویی",
+      "نعناع تازه",
+      "برش لیموترش",
+      "یخ",
+      "نوشیدنی گازدار",
+      "جار شیشه‌ای"
     ],
     "file": "images/mocktails-cold-drinks/mocktail-mojito-jar.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "virgin mojito",
+      "lime mojito mocktail",
+      "fresh mint",
+      "lime slices",
+      "ice cubes",
+      "sparkling drink",
+      "mason jar"
+    ]
   },
   {
     "id": "mocktail-red-mojito-jar",
@@ -20789,11 +21046,27 @@
       "موکتل",
       "نوشیدنی سرد",
       "توت",
-      "نعنا"
+      "نعنا",
+      "رد موهیتو",
+      "موهیتو توت قرمز",
+      "نعناع تازه",
+      "یخ خردشده",
+      "توت قرمز",
+      "نوشیدنی قرمز",
+      "جار شیشه‌ای"
     ],
     "file": "images/mocktails-cold-drinks/mocktail-red-mojito-jar.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "red mojito mocktail",
+      "red berry mojito",
+      "fresh mint",
+      "crushed ice",
+      "red berries",
+      "red drink",
+      "mason jar"
+    ]
   },
   {
     "id": "mocktail-blue-mojito-jar",
@@ -20802,11 +21075,27 @@
     "tags_fa": [
       "موکتل",
       "نوشیدنی سرد",
-      "آبی"
+      "آبی",
+      "بلو موهیتو",
+      "موهیتو آبی",
+      "نعناع تازه",
+      "یخ",
+      "نوشیدنی آبی",
+      "جار شیشه‌ای",
+      "نی"
     ],
     "file": "images/mocktails-cold-drinks/mocktail-blue-mojito-jar.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "blue mojito mocktail",
+      "blue mint drink",
+      "fresh mint",
+      "ice cubes",
+      "blue drink",
+      "mason jar",
+      "straw"
+    ]
   },
   {
     "id": "mocktail-passion-mojito-jar",
@@ -20815,11 +21104,26 @@
     "tags_fa": [
       "موکتل",
       "نوشیدنی سرد",
-      "پشن‌فروت"
+      "پشن‌فروت",
+      "موهیتو پشن‌فروت",
+      "دانه‌های پشن‌فروت",
+      "نعناع تازه",
+      "یخ",
+      "جار شیشه‌ای",
+      "نوشیدنی استوایی"
     ],
     "file": "images/mocktails-cold-drinks/mocktail-passion-mojito-jar.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "passion fruit mojito",
+      "passion fruit",
+      "passion fruit seeds",
+      "fresh mint",
+      "ice cubes",
+      "mason jar",
+      "tropical mocktail"
+    ]
   },
   {
     "id": "mocktail-pina-colada-jar",
@@ -20829,11 +21133,25 @@
       "موکتل",
       "نوشیدنی سرد",
       "آناناس",
-      "نارگیل"
+      "نارگیل",
+      "پیناکولادا بدون الکل",
+      "نوشیدنی آناناس و نارگیل",
+      "برش آناناس",
+      "نوشیدنی کرمی",
+      "جار شیشه‌ای",
+      "نی"
     ],
     "file": "images/mocktails-cold-drinks/mocktail-pina-colada-jar.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "virgin pina colada",
+      "pineapple coconut drink",
+      "pineapple wedge",
+      "creamy tropical drink",
+      "mason jar",
+      "straw"
+    ]
   },
   {
     "id": "mocktail-blue-lagoon-jar",
@@ -20842,11 +21160,27 @@
     "tags_fa": [
       "موکتل",
       "نوشیدنی سرد",
-      "آبی"
+      "آبی",
+      "بلو لاگون",
+      "نوشیدنی آبی",
+      "برش لیمو",
+      "یخ",
+      "جار شیشه‌ای",
+      "نی",
+      "ماکتل بدون الکل"
     ],
     "file": "images/mocktails-cold-drinks/mocktail-blue-lagoon-jar.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "blue lagoon mocktail",
+      "blue drink",
+      "lemon slice",
+      "ice cubes",
+      "mason jar",
+      "straw",
+      "non-alcoholic mocktail"
+    ]
   },
   {
     "id": "mocktail-sunrise-jar",
@@ -20856,11 +21190,27 @@
       "موکتل",
       "نوشیدنی سرد",
       "پرتقال",
-      "لایه‌ای"
+      "لایه‌ای",
+      "سان‌رایز",
+      "نوشیدنی لایه‌ای",
+      "گرادیان نارنجی و قرمز",
+      "یخ",
+      "جار شیشه‌ای",
+      "نی",
+      "ماکتل میوه‌ای"
     ],
     "file": "images/mocktails-cold-drinks/mocktail-sunrise-jar.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "sunrise mocktail",
+      "layered drink",
+      "orange and red gradient",
+      "ice",
+      "mason jar",
+      "straw",
+      "fruit mocktail"
+    ]
   },
   {
     "id": "mocktail-watermelon-mint-jar",
@@ -20869,11 +21219,27 @@
     "tags_fa": [
       "موکتل",
       "نوشیدنی سرد",
-      "هندوانه"
+      "هندوانه",
+      "ماکتل هندوانه و نعناع",
+      "هندوانه تازه",
+      "تکه‌های هندوانه",
+      "برگ نعناع",
+      "یخ خردشده",
+      "نوشیدنی صورتی",
+      "جار دسته‌دار"
     ],
     "file": "images/mocktails-cold-drinks/mocktail-watermelon-mint-jar.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "watermelon mint mocktail",
+      "fresh watermelon",
+      "watermelon chunks",
+      "mint leaves",
+      "crushed ice",
+      "pink drink",
+      "handled mason jar"
+    ]
   },
   {
     "id": "mocktail-strawberry-lemonade-jar",
@@ -20882,11 +21248,27 @@
     "tags_fa": [
       "موکتل",
       "نوشیدنی سرد",
-      "توت‌فرنگی"
+      "توت‌فرنگی",
+      "لیموناد توت‌فرنگی",
+      "توت‌فرنگی تازه",
+      "برش توت‌فرنگی",
+      "لیموترش",
+      "یخ",
+      "نوشیدنی صورتی",
+      "جار شیشه‌ای"
     ],
     "file": "images/mocktails-cold-drinks/mocktail-strawberry-lemonade-jar.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "strawberry lemonade",
+      "fresh strawberries",
+      "strawberry slices",
+      "lemon",
+      "ice cubes",
+      "pink drink",
+      "mason jar"
+    ]
   },
   {
     "id": "mocktail-mint-lemonade-jar",
