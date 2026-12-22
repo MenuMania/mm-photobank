@@ -1849,11 +1849,29 @@
     "category_fa": "غذای اصلی",
     "tags_fa": [
       "پیتزا",
-      "پپرونی"
+      "پپرونی",
+      "پیتزای گرد",
+      "پنیر موزارلای ذوب‌شده",
+      "سس گوجه‌فرنگی",
+      "برش‌های پپرونی",
+      "خمیر تنوری",
+      "لبه برشته و حباب‌دار",
+      "پنیر طلایی",
+      "پیتزای کامل"
     ],
     "file": "images/main-courses/main-pizza-pepperoni.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "round pizza",
+      "melted mozzarella",
+      "tomato sauce",
+      "pepperoni slices",
+      "oven-baked crust",
+      "browned blistered crust",
+      "golden melted cheese",
+      "whole pizza"
+    ]
   },
   {
     "id": "main-pizza-slice",
@@ -1862,11 +1880,29 @@
     "tags_fa": [
       "پیتزا",
       "اسلایس",
-      "برش"
+      "برش",
+      "اسلایس مثلثی پیتزا",
+      "پنیر کش‌دار",
+      "موزارلا",
+      "سس گوجه‌فرنگی",
+      "برگ ریحان تازه",
+      "پیتزای مارگاریتا",
+      "برش بلندشده پیتزا",
+      "سرو در بشقاب"
     ],
     "file": "images/main-courses/main-pizza-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "triangular pizza slice",
+      "cheese pull",
+      "mozzarella",
+      "tomato sauce",
+      "fresh basil leaves",
+      "Margherita-style pizza",
+      "lifted pizza slice",
+      "plated pizza"
+    ]
   },
   {
     "id": "main-burger-fries-plate",
@@ -1876,11 +1912,33 @@
       "برگر",
       "سیب‌زمینی",
       "پلیت",
-      "فست‌فود"
+      "فست‌فود",
+      "همبرگر گوشت",
+      "نان کنجدی",
+      "پَتی گوشت گریل‌شده",
+      "پنیر چدار",
+      "کاهو",
+      "گوجه‌فرنگی",
+      "پیاز قرمز",
+      "سس برگر",
+      "سیب‌زمینی خلالی سرخ‌شده",
+      "بشقاب سرو"
     ],
     "file": "images/main-courses/main-burger-fries-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "beef burger",
+      "sesame bun",
+      "grilled beef patty",
+      "cheddar cheese",
+      "lettuce",
+      "tomato",
+      "red onion",
+      "burger sauce",
+      "thin-cut French fries",
+      "plated meal"
+    ]
   },
   {
     "id": "main-koobideh",
@@ -1890,11 +1948,31 @@
       "کباب",
       "کوبیده",
       "ایرانی",
-      "چلو"
+      "چلو",
+      "کباب کوبیده زغالی",
+      "دو سیخ کباب",
+      "گوشت چرخ‌کرده کبابی",
+      "برنج سفید",
+      "برنج زعفرانی",
+      "گوجه کبابی",
+      "زعفران",
+      "بشقاب چلوکباب",
+      "رد گریل روی گوشت"
     ],
     "file": "images/main-courses/main-koobideh.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "charcoal-grilled koobideh",
+      "two kebab skewers",
+      "grilled minced meat",
+      "steamed white rice",
+      "saffron rice",
+      "grilled tomato",
+      "saffron garnish",
+      "Persian chelo kebab plate",
+      "grill marks"
+    ]
   },
   {
     "id": "main-chicken-rice",
@@ -1904,11 +1982,30 @@
       "چلو",
       "مرغ",
       "ایرانی",
-      "برنج"
+      "برنج",
+      "مرغ پخته",
+      "تکه‌های مرغ با پوست",
+      "ران و ساق مرغ",
+      "برنج سفید",
+      "برنج زعفرانی",
+      "رشته زعفران",
+      "جعفری خردشده",
+      "بشقاب چلو مرغ"
     ],
     "file": "images/main-courses/main-chicken-rice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cooked chicken",
+      "skin-on chicken pieces",
+      "chicken leg and thigh pieces",
+      "Persian chelow",
+      "steamed white rice",
+      "saffron rice",
+      "saffron threads",
+      "chopped parsley garnish",
+      "Persian chicken and rice plate"
+    ]
   },
   {
     "id": "main-falafel-plate",
@@ -1917,11 +2014,41 @@
     "tags_fa": [
       "فلافل",
       " گیاهی",
-      "غذا"
+      "غذا",
+      "بشقاب مزه",
+      "توپک‌های فلافل سرخ‌شده",
+      "حمص",
+      "نخود",
+      "روغن زیتون",
+      "پاپریکا",
+      "جعفری خردشده",
+      "نان پیتا",
+      "خیار",
+      "گوجه گیلاسی",
+      "هویج خلالی",
+      "پیاز قرمز",
+      "سبزیجات تازه",
+      "سرو ترکیبی"
     ],
     "file": "images/main-courses/main-falafel-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mezze platter",
+      "fried falafel balls",
+      "hummus",
+      "chickpeas",
+      "olive oil",
+      "paprika",
+      "chopped parsley",
+      "pita bread",
+      "cucumber",
+      "cherry tomatoes",
+      "carrot sticks",
+      "red onion",
+      "fresh vegetables",
+      "mixed platter"
+    ]
   },
   {
     "id": "main-steak-fries",
@@ -1930,11 +2057,29 @@
     "tags_fa": [
       "استیک",
       "گوشت",
-      "سیب‌زمینی"
+      "سیب‌زمینی",
+      "استیک گریل‌شده",
+      "استیک گوشت گاو",
+      "رد گریل",
+      "کره سبزیجات",
+      "کره طعم‌دار روی استیک",
+      "سیب‌زمینی خلالی سرخ‌شده",
+      "سیب‌زمینی طلایی",
+      "بشقاب تیره"
     ],
     "file": "images/main-courses/main-steak-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "grilled steak",
+      "beef steak",
+      "grill marks",
+      "herb butter",
+      "compound butter topping",
+      "French fries",
+      "golden fries",
+      "dark serving plate"
+    ]
   },
   {
     "id": "snack-onion-rings",
@@ -1944,11 +2089,27 @@
       "پیاز",
       "حلقه‌ای",
       "اسنک",
-      "سرخ‌کرده"
+      "سرخ‌کرده",
+      "حلقه‌های پیاز سوخاری",
+      "پیاز حلقه‌ای",
+      "روکش سوخاری ترد",
+      "پودر سوخاری",
+      "سرخ‌شده",
+      "چیدمان روی‌هم",
+      "بشقاب سفید"
     ],
     "file": "images/snacks/snack-onion-rings.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "breaded onion rings",
+      "onion rings",
+      "crispy breading",
+      "breadcrumb coating",
+      "deep-fried",
+      "stacked presentation",
+      "white serving plate"
+    ]
   },
   {
     "id": "snack-garlic-bread",
