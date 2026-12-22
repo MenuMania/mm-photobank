@@ -8214,11 +8214,32 @@
     "tags_fa": [
       "قهوه",
       "آمریکانو",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "قهوه آمریکانو",
+      "قهوه داغ",
+      "قهوه بیرون‌بر",
+      "لیوان کاغذی",
+      "درب مشکی",
+      "لیوان درب‌دار",
+      "بخار قهوه",
+      "نوشیدنی کافه",
+      "قهوه بدون شیر"
     ],
     "file": "images/hot-coffee/coffee-americano-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Americano",
+      "Americano coffee",
+      "hot coffee",
+      "takeaway coffee",
+      "paper cup",
+      "black lid",
+      "lidded cup",
+      "steaming coffee",
+      "cafe beverage",
+      "black coffee"
+    ]
   },
   {
     "id": "coffee-americano-glass",
@@ -8226,11 +8247,30 @@
     "category_fa": "قهوه گرم",
     "tags_fa": [
       "قهوه",
-      "آمریکانو"
+      "آمریکانو",
+      "قهوه آمریکانو",
+      "قهوه سیاه",
+      "قهوه داغ",
+      "لیوان شیشه‌ای",
+      "کرمای قهوه",
+      "فوم سطحی",
+      "نوشیدنی گرم",
+      "سرو در لیوان"
     ],
     "file": "images/hot-coffee/coffee-americano-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Americano",
+      "Americano coffee",
+      "black coffee",
+      "hot coffee",
+      "glass cup",
+      "coffee crema",
+      "surface foam",
+      "hot beverage",
+      "glass serving"
+    ]
   },
   {
     "id": "coffee-latte-art-rosetta",
@@ -8239,11 +8279,33 @@
     "tags_fa": [
       "قهوه",
       "لاته",
-      "شیر"
+      "شیر",
+      "کافه لاته",
+      "لاته آرت",
+      "طرح روزتا",
+      "طرح برگ",
+      "فوم شیر",
+      "شیر بخار داده",
+      "اسپرسو و شیر",
+      "فنجان سرامیکی",
+      "قهوه داغ",
+      "نوشیدنی کافه"
     ],
     "file": "images/hot-coffee/coffee-latte-art-rosetta.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "caffe latte",
+      "latte art",
+      "rosetta pattern",
+      "leaf pattern",
+      "milk foam",
+      "steamed milk",
+      "espresso and milk",
+      "ceramic cup",
+      "hot coffee",
+      "cafe drink"
+    ]
   },
   {
     "id": "coffee-latte-takeaway",
@@ -8253,11 +8315,33 @@
       "قهوه",
       "لاته",
       "شیر",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "کافه لاته",
+      "لاته بیرون‌بر",
+      "قهوه شیری",
+      "فوم شیر",
+      "لاته آرت",
+      "طرح روی قهوه",
+      "لیوان کاغذی",
+      "درب لیوان",
+      "نوشیدنی داغ",
+      "قهوه کافه"
     ],
     "file": "images/hot-coffee/coffee-latte-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "caffe latte",
+      "takeaway latte",
+      "milky coffee",
+      "milk foam",
+      "latte art",
+      "coffee surface pattern",
+      "paper cup",
+      "cup lid",
+      "hot beverage",
+      "cafe coffee"
+    ]
   },
   {
     "id": "coffee-latte-flavored-caramel",
@@ -8266,11 +8350,33 @@
     "tags_fa": [
       "قهوه",
       "لاته",
-      "شیر"
+      "شیر",
+      "لاته کارامل",
+      "کافه لاته",
+      "قهوه کاراملی",
+      "سس کارامل",
+      "تاپینگ کارامل",
+      "فوم شیر",
+      "قهوه شیری",
+      "فنجان سرامیکی",
+      "نوشیدنی گرم",
+      "قهوه طعم‌دار"
     ],
     "file": "images/hot-coffee/coffee-latte-flavored-caramel.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "caramel latte",
+      "caffe latte",
+      "caramel coffee",
+      "caramel sauce",
+      "caramel drizzle",
+      "milk foam",
+      "milky coffee",
+      "ceramic cup",
+      "hot beverage",
+      "flavored coffee"
+    ]
   },
   {
     "id": "coffee-cappuccino-takeaway",
@@ -8280,11 +8386,32 @@
       "قهوه",
       "کاپوچینو",
       "فوم",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "کاپوچینو بیرون‌بر",
+      "قهوه داغ",
+      "فوم شیر",
+      "کف غلیظ",
+      "پودر کاکائو",
+      "پودر دارچین",
+      "لیوان کاغذی",
+      "درب لیوان",
+      "نوشیدنی کافه"
     ],
     "file": "images/hot-coffee/coffee-cappuccino-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cappuccino",
+      "takeaway cappuccino",
+      "hot coffee",
+      "milk foam",
+      "thick froth",
+      "cocoa powder",
+      "cinnamon dusting",
+      "paper cup",
+      "cup lid",
+      "cafe beverage"
+    ]
   },
   {
     "id": "coffee-flat-white-cup",
@@ -8292,11 +8419,30 @@
     "category_fa": "قهوه گرم",
     "tags_fa": [
       "قهوه",
-      "فلت وایت"
+      "فلت وایت",
+      "قهوه فلت وایت",
+      "اسپرسو و شیر",
+      "فوم شیر لطیف",
+      "لاته آرت",
+      "طرح روزتا",
+      "فنجان سرامیکی",
+      "قهوه داغ",
+      "نوشیدنی شیری"
     ],
     "file": "images/hot-coffee/coffee-flat-white-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "flat white",
+      "flat white coffee",
+      "espresso and milk",
+      "microfoam",
+      "latte art",
+      "rosetta pattern",
+      "ceramic cup",
+      "hot coffee",
+      "milk coffee"
+    ]
   },
   {
     "id": "coffee-cortado-glass",
@@ -8304,11 +8450,32 @@
     "category_fa": "قهوه گرم",
     "tags_fa": [
       "قهوه",
-      "کورتادو"
+      "کورتادو",
+      "قهوه کورتادو",
+      "اسپرسو با شیر",
+      "قهوه شیری",
+      "لایه قهوه",
+      "لایه شیر",
+      "فوم شیر",
+      "لیوان شیشه‌ای",
+      "نوشیدنی گرم",
+      "قهوه داغ"
     ],
     "file": "images/hot-coffee/coffee-cortado-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cortado",
+      "cortado coffee",
+      "espresso with milk",
+      "milk coffee",
+      "coffee layer",
+      "milk layer",
+      "milk foam",
+      "glass tumbler",
+      "hot beverage",
+      "hot coffee"
+    ]
   },
   {
     "id": "coffee-macchiato-cup",
