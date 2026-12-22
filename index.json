@@ -9824,11 +9824,37 @@
     "tags_fa": [
       "چای",
       "سنتی",
-      "سینی"
+      "سینی",
+      "سرویس چای سنتی",
+      "چای سیاه",
+      "استکان کمرباریک",
+      "قوری چینی گل‌دار",
+      "سینی پذیرایی",
+      "تخمه آفتابگردان",
+      "تخمه با پوست",
+      "بادام زمینی",
+      "آجیل شور",
+      "نبات سفید",
+      "پذیرایی ایرانی",
+      "سرو چای و تنقلات"
     ],
     "file": "images/tea-herbal-infusions/tea-service-traditional-with-nuts.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "traditional tea service",
+      "black tea",
+      "Persian tea glass",
+      "floral porcelain teapot",
+      "serving tray",
+      "sunflower seeds",
+      "shelled sunflower seeds",
+      "peanuts",
+      "savory nuts",
+      "white rock candy",
+      "Iranian hospitality",
+      "tea and snack service"
+    ]
   },
   {
     "id": "tea-service-traditional-with-yazdi",
@@ -9837,11 +9863,35 @@
     "tags_fa": [
       "چای",
       "سنتی",
-      "سینی"
+      "سینی",
+      "سرویس چای",
+      "چای سیاه",
+      "فنجان شیشه‌ای",
+      "قوری سرامیکی",
+      "کیک یزدی",
+      "شیرینی یزدی",
+      "کلوچه گرد",
+      "شیرینی مغزدار",
+      "سینی پذیرایی",
+      "سرو چای و شیرینی",
+      "پذیرایی سنتی"
     ],
     "file": "images/tea-herbal-infusions/tea-service-traditional-with-yazdi.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tea service",
+      "black tea",
+      "glass tea cup",
+      "ceramic teapot",
+      "Yazdi cake",
+      "Persian Yazdi pastry",
+      "round cookies",
+      "filled sweets",
+      "serving plates",
+      "tea and pastry service",
+      "traditional hospitality"
+    ]
   },
   {
     "id": "hot-chocolate-marshmallow",
@@ -9849,11 +9899,32 @@
     "category_fa": "نوشیدنی گرم بدون قهوه",
     "tags_fa": [
       "هات چاکلت",
-      "شکلات"
+      "شکلات",
+      "شکلات داغ",
+      "نوشیدنی شکلاتی",
+      "مارشمالو",
+      "مارشمالوی سفید",
+      "پودر کاکائو",
+      "ماگ سرامیکی",
+      "رویه مارشمالو",
+      "نوشیدنی گرم",
+      "شکلات و مارشمالو"
     ],
     "file": "images/hot-noncoffee-drinks/hot-chocolate-marshmallow.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "hot chocolate",
+      "drinking chocolate",
+      "chocolate beverage",
+      "marshmallows",
+      "white marshmallows",
+      "cocoa powder",
+      "ceramic mug",
+      "marshmallow topping",
+      "hot beverage",
+      "chocolate with marshmallows"
+    ]
   },
   {
     "id": "hot-chocolate-white",
@@ -9861,11 +9932,33 @@
     "category_fa": "نوشیدنی گرم بدون قهوه",
     "tags_fa": [
       "هات چاکلت",
-      "شکلات"
+      "شکلات",
+      "هات چاکلت سفید",
+      "وایت چاکلت",
+      "شکلات سفید داغ",
+      "نوشیدنی شیر و شکلات سفید",
+      "فوم شیر",
+      "شکلات سفید رنده‌شده",
+      "تراشه شکلات سفید",
+      "ماگ سرامیکی",
+      "نوشیدنی گرم",
+      "نوشیدنی خامه‌ای"
     ],
     "file": "images/hot-noncoffee-drinks/hot-chocolate-white.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "white hot chocolate",
+      "white chocolate drink",
+      "hot white chocolate",
+      "milk and white chocolate beverage",
+      "milk foam",
+      "shaved white chocolate",
+      "white chocolate shavings",
+      "ceramic mug",
+      "hot beverage",
+      "creamy drink"
+    ]
   },
   {
     "id": "hot-milk-cinnamon-mug",
@@ -9873,22 +9966,61 @@
     "category_fa": "نوشیدنی گرم بدون قهوه",
     "tags_fa": [
       "شیر",
-      "دارچین"
+      "دارچین",
+      "شیر دارچین",
+      "شیر داغ",
+      "نوشیدنی شیر گرم",
+      "دارچین آسیاب‌شده",
+      "چوب دارچین",
+      "ماگ سرامیکی",
+      "رویه دارچین",
+      "نوشیدنی گرم",
+      "سرو شیر طعم‌دار"
     ],
     "file": "images/hot-noncoffee-drinks/hot-milk-cinnamon-mug.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cinnamon milk",
+      "hot milk",
+      "warm milk drink",
+      "ground cinnamon",
+      "cinnamon sticks",
+      "ceramic mug",
+      "cinnamon topping",
+      "hot beverage",
+      "flavored milk"
+    ]
   },
   {
     "id": "hot-cocoa-milk-mug",
     "title_fa": "شیر کاکائو داغ",
     "category_fa": "نوشیدنی گرم بدون قهوه",
     "tags_fa": [
-      "شیرکاکائو"
+      "شیرکاکائو",
+      "شیر کاکائو داغ",
+      "نوشیدنی کاکائویی",
+      "شیر گرم",
+      "پودر کاکائو",
+      "کف شیر",
+      "ماگ سرامیکی",
+      "پودر شکلات روی نوشیدنی",
+      "نوشیدنی گرم"
     ],
     "file": "images/hot-noncoffee-drinks/hot-cocoa-milk-mug.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "hot cocoa milk",
+      "hot chocolate milk",
+      "cocoa drink",
+      "warm milk",
+      "cocoa powder",
+      "milk foam",
+      "ceramic mug",
+      "cocoa dusting",
+      "hot beverage"
+    ]
   },
   {
     "id": "hot-saffron-milk-glass",
@@ -9896,11 +10028,31 @@
     "category_fa": "نوشیدنی گرم بدون قهوه",
     "tags_fa": [
       "شیر",
-      "زعفران"
+      "زعفران",
+      "شیر زعفران",
+      "شیر گرم زعفرانی",
+      "نوشیدنی زردرنگ",
+      "زعفران رشته‌ای",
+      "پسته خردشده",
+      "خلال پسته",
+      "لیوان شیشه‌ای",
+      "نوشیدنی شیری",
+      "سرو نوشیدنی گرم"
     ],
     "file": "images/hot-noncoffee-drinks/hot-saffron-milk-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "saffron milk",
+      "warm saffron milk",
+      "golden milk drink",
+      "saffron threads",
+      "chopped pistachios",
+      "pistachio slivers",
+      "glass tumbler",
+      "milk beverage",
+      "hot drink serving"
+    ]
   },
   {
     "id": "hot-ginger-honey-glass",
@@ -9909,11 +10061,33 @@
     "tags_fa": [
       "زنجبیل",
       "عسل",
-      "سرماخوردگی"
+      "سرماخوردگی",
+      "نوشیدنی زنجبیل و عسل",
+      "دمنوش زنجبیل",
+      "زنجبیل تازه",
+      "برش زنجبیل",
+      "برش لیمو",
+      "لیمو تازه",
+      "نوشیدنی کهربایی",
+      "لیوان شیشه‌ای",
+      "دمنوش گرم",
+      "سرو زنجبیل و لیمو"
     ],
     "file": "images/hot-noncoffee-drinks/hot-ginger-honey-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "ginger honey drink",
+      "ginger infusion",
+      "fresh ginger",
+      "ginger slices",
+      "lemon slice",
+      "fresh lemon",
+      "amber-colored drink",
+      "glass tumbler",
+      "hot herbal drink",
+      "ginger lemon serving"
+    ]
   },
   {
     "id": "iced-americano-takeaway",
