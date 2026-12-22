@@ -4942,11 +4942,35 @@
       "کباب",
       "سلطانی",
       "برگ",
-      "کوبیده"
+      "کوبیده",
+      "چلو کباب سلطانی",
+      "کباب کوبیده و کباب برگ",
+      "یک سیخ کوبیده",
+      "یک تکه کباب برگ",
+      "چلو سفید",
+      "برنج زعفرانی",
+      "گوجه کبابی",
+      "فلفل سبز کبابی",
+      "پیاز کبابی",
+      "جعفری تازه",
+      "بشقاب سلطانی"
     ],
     "file": "images/kebab-chelowkebab/kebab-soltani-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chelo kebab soltani",
+      "combination of koobideh and barg kebab",
+      "one koobideh skewer",
+      "one strip of barg kebab",
+      "steamed white rice",
+      "saffron rice",
+      "grilled tomato",
+      "grilled green pepper",
+      "grilled onion",
+      "fresh parsley",
+      "Persian mixed kebab plate"
+    ]
   },
   {
     "id": "kebab-bakhtiari-chelo",
@@ -4954,11 +4978,31 @@
     "category_fa": "کباب و چلوکباب",
     "tags_fa": [
       "کباب",
-      "بختیاری"
+      "بختیاری",
+      "چلو کباب بختیاری",
+      "کباب بختیاری سیخی",
+      "تکه‌های گوشت و مرغ گریل‌شده",
+      "قطعات مکعبی کباب",
+      "چلو سفید",
+      "برنج زعفرانی",
+      "گوجه کبابی",
+      "فلفل سبز کبابی",
+      "بشقاب چلوکباب"
     ],
     "file": "images/kebab-chelowkebab/kebab-bakhtiari-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chelo kebab Bakhtiari",
+      "Bakhtiari mixed kebab skewer",
+      "grilled meat and chicken pieces",
+      "cubed kebab pieces",
+      "steamed white rice",
+      "saffron rice",
+      "grilled tomato",
+      "grilled green pepper",
+      "Persian kebab and rice plate"
+    ]
   },
   {
     "id": "kebab-shishlik-chelo",
@@ -4967,11 +5011,31 @@
     "tags_fa": [
       "کباب",
       "شیشلیک",
-      "بره"
+      "بره",
+      "چلو شیشلیک",
+      "شیشلیک گوسفندی",
+      "دنده گوسفند گریل‌شده",
+      "دنده‌های استخوان‌دار",
+      "گوشت کبابی",
+      "چلو سفید",
+      "برنج زعفرانی",
+      "رشته زعفران",
+      "بشقاب شیشلیک"
     ],
     "file": "images/kebab-chelowkebab/kebab-shishlik-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chelo shishlik",
+      "lamb shishlik",
+      "grilled lamb chops",
+      "bone-in lamb ribs",
+      "grilled lamb meat",
+      "steamed white rice",
+      "saffron rice",
+      "saffron threads",
+      "Persian lamb and rice plate"
+    ]
   },
   {
     "id": "hookah-classic-single",
@@ -5046,11 +5110,28 @@
     "category_fa": "قهوه گرم",
     "tags_fa": [
       "قهوه",
-      "اسپرسو"
+      "اسپرسو",
+      "شات اسپرسو",
+      "قهوه غلیظ",
+      "کرمای قهوه",
+      "فنجان شیشه‌ای دوجداره",
+      "فنجان دسته‌دار",
+      "نعلبکی شیشه‌ای",
+      "سرو تک‌نفره"
     ],
     "file": "images/hot-coffee/coffee-espresso-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "espresso",
+      "espresso shot",
+      "strong concentrated coffee",
+      "coffee crema",
+      "double-walled glass cup",
+      "handled glass espresso cup",
+      "glass saucer",
+      "single serving"
+    ]
   },
   {
     "id": "coffee-espresso-with-water",
@@ -5058,11 +5139,30 @@
     "category_fa": "قهوه گرم",
     "tags_fa": [
       "قهوه",
-      "اسپرسو"
+      "اسپرسو",
+      "شات اسپرسو",
+      "فنجان سرامیکی سفید",
+      "کرمای قهوه",
+      "لیوان آب کنار قهوه",
+      "آب همراه اسپرسو",
+      "تکه شکلات تلخ",
+      "نعلبکی سفید",
+      "سرو کافه‌ای"
     ],
     "file": "images/hot-coffee/coffee-espresso-with-water.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "espresso",
+      "espresso shot",
+      "white ceramic espresso cup",
+      "coffee crema",
+      "glass of water on the side",
+      "water served with espresso",
+      "dark chocolate square",
+      "white saucer",
+      "cafe-style serving"
+    ]
   },
   {
     "id": "kebab-loghmeh-chelo",
@@ -5070,11 +5170,33 @@
     "category_fa": "کباب و چلوکباب",
     "tags_fa": [
       "کباب",
-      "لقمه"
+      "لقمه",
+      "چلو کباب لقمه",
+      "کباب لقمه‌ای",
+      "دو سیخ کباب گوشت",
+      "گوشت چرخ‌کرده گریل‌شده",
+      "چلو سفید",
+      "برنج زعفرانی",
+      "گوجه کبابی",
+      "سماق",
+      "پودر سماق کنار کباب",
+      "بشقاب چلوکباب"
     ],
     "file": "images/kebab-chelowkebab/kebab-loghmeh-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chelo kebab loghmeh",
+      "loghmeh kebab",
+      "two minced meat kebab skewers",
+      "grilled ground meat",
+      "steamed white rice",
+      "saffron rice",
+      "grilled tomato",
+      "sumac",
+      "sumac seasoning on the side",
+      "Persian kebab and rice plate"
+    ]
   },
   {
     "id": "kebab-torsh-chelo",
@@ -5083,11 +5205,33 @@
     "tags_fa": [
       "کباب",
       "کباب ترش",
-      "گیلانی"
+      "گیلانی",
+      "چلو کباب ترش",
+      "کباب ترش گیلانی",
+      "کباب گوشت مزه‌دارشده",
+      "سس یا مرینیت سبز گیاهی",
+      "دانه‌های انار",
+      "انار تازه",
+      "جعفری یا سبزی خردشده",
+      "چلو زعفرانی",
+      "برنج سفید",
+      "بشقاب کباب ترش"
     ],
     "file": "images/kebab-chelowkebab/kebab-torsh-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chelo kebab torsh",
+      "Gilaki sour kebab",
+      "marinated grilled meat",
+      "green herb marinade",
+      "pomegranate arils",
+      "fresh pomegranate seeds",
+      "chopped fresh herbs",
+      "saffron rice",
+      "steamed white rice",
+      "Persian sour kebab plate"
+    ]
   },
   {
     "id": "kebab-mix-chelo",
