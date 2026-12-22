@@ -4429,11 +4429,29 @@
     "tags_fa": [
       "شیرینی",
       "قنادی",
-      "کیک تولد"
+      "کیک تولد",
+      "کیک تولد شکلاتی",
+      "کیک گرد چندلایه",
+      "روکش گاناش شکلات",
+      "فراستینگ شکلاتی",
+      "تراشه و رول شکلات",
+      "خرده شکلات",
+      "شمع‌های باریک تولد",
+      "کیک جشن تولد"
     ],
     "file": "images/iranian-sweets-desserts/pastry-cake-birthday-chocolate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chocolate birthday cake",
+      "round layered cake",
+      "chocolate ganache coating",
+      "chocolate frosting",
+      "chocolate curls",
+      "chocolate shavings",
+      "slim birthday candles",
+      "celebration cake"
+    ]
   },
   {
     "id": "pdessert-sholeh-zard-bowl",
@@ -4441,11 +4459,31 @@
     "category_fa": "شیرینی و دسر ایرانی",
     "tags_fa": [
       "دسر ایرانی",
-      "شله زرد"
+      "شله زرد",
+      "شله‌زرد",
+      "دسر برنجی ایرانی",
+      "پودینگ برنج زعفرانی",
+      "بافت نرم و غلیظ",
+      "رنگ زرد زعفرانی",
+      "خلال بادام",
+      "پودر دارچین",
+      "کاسه سرامیکی",
+      "سرو دسر سنتی"
     ],
     "file": "images/iranian-sweets-desserts/pdessert-sholeh-zard-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Sholeh Zard",
+      "Persian saffron rice pudding",
+      "saffron rice dessert",
+      "thick smooth pudding",
+      "saffron yellow color",
+      "slivered almonds",
+      "ground cinnamon",
+      "ceramic bowl",
+      "traditional Persian dessert"
+    ]
   },
   {
     "id": "pdessert-halva-plate",
@@ -4453,11 +4491,29 @@
     "category_fa": "شیرینی و دسر ایرانی",
     "tags_fa": [
       "دسر ایرانی",
-      "حلوا"
+      "حلوا",
+      "حلوا ایرانی",
+      "حلوا آردی",
+      "حلوا قالب‌زده",
+      "طرح مارپیچی روی حلوا",
+      "پسته خردشده",
+      "گلبرگ گل خشک",
+      "بشقاب سرو دسر",
+      "رنگ قهوه‌ای طلایی"
     ],
     "file": "images/iranian-sweets-desserts/pdessert-halva-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian halva",
+      "flour-based halva",
+      "molded halva",
+      "spiral pattern on halva",
+      "chopped pistachios",
+      "dried flower petals",
+      "dessert plate",
+      "golden brown color"
+    ]
   },
   {
     "id": "bf-iranian-cheese-walnut",
@@ -4465,11 +4521,35 @@
     "category_fa": "صبحانه",
     "tags_fa": [
       "صبحانه",
-      "ایرانی"
+      "ایرانی",
+      "صبحانه ایرانی",
+      "نان و پنیر و گردو",
+      "نان تخت ایرانی",
+      "نان سنگک یا تافتون",
+      "پنیر سفید",
+      "پنیر فتا",
+      "مغز گردو",
+      "سبزی خوردن",
+      "جعفری تازه",
+      "ریحان تازه",
+      "بشقاب صبحانه"
     ],
     "file": "images/breakfast/bf-iranian-cheese-walnut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian breakfast",
+      "bread cheese and walnuts",
+      "Persian flatbread",
+      "flatbread pieces",
+      "white cheese",
+      "feta-style cheese",
+      "walnut halves",
+      "fresh herbs platter",
+      "fresh parsley",
+      "fresh basil",
+      "breakfast plate"
+    ]
   },
   {
     "id": "bf-iranian-butter-honey",
@@ -4477,11 +4557,33 @@
     "category_fa": "صبحانه",
     "tags_fa": [
       "صبحانه",
-      "ایرانی"
+      "ایرانی",
+      "صبحانه کره و عسل",
+      "نان سنتی",
+      "نان تخت برشته",
+      "کره",
+      "مکعب کره",
+      "عسل",
+      "کاسه عسل",
+      "خامه یا لبنیات غلیظ",
+      "کاسه خامه",
+      "بشقاب صبحانه"
     ],
     "file": "images/breakfast/bf-iranian-butter-honey.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "butter and honey breakfast",
+      "traditional bread",
+      "toasted flatbread",
+      "butter",
+      "butter pat",
+      "honey",
+      "bowl of honey",
+      "thick dairy cream spread",
+      "bowl of cream",
+      "breakfast plate"
+    ]
   },
   {
     "id": "bf-iranian-two-person",
@@ -4489,11 +4591,39 @@
     "category_fa": "صبحانه",
     "tags_fa": [
       "صبحانه",
-      "ایرانی"
+      "ایرانی",
+      "صبحانه ایرانی دونفره",
+      "سینی صبحانه",
+      "نان سنتی",
+      "نان تخت",
+      "پنیر سفید",
+      "گردو",
+      "سبزی خوردن",
+      "گوجه‌فرنگی",
+      "زیتون سبز و سیاه",
+      "قاچ لیمو",
+      "دو استکان چای",
+      "نعلبکی شیشه‌ای",
+      "سرو روی سینی چوبی"
     ],
     "file": "images/breakfast/bf-iranian-two-person.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian breakfast for two",
+      "breakfast tray",
+      "traditional flatbread",
+      "Persian bread",
+      "white cheese",
+      "walnuts",
+      "fresh herbs",
+      "tomato",
+      "green and black olives",
+      "lemon wedge",
+      "two glasses of tea",
+      "glass saucers",
+      "wooden serving tray"
+    ]
   },
   {
     "id": "bf-omelette-special",
@@ -4502,11 +4632,33 @@
     "tags_fa": [
       "املت",
       "گوجه",
-      "تخم‌مرغ"
+      "تخم‌مرغ",
+      "املت مخصوص",
+      "املت تخم‌مرغ",
+      "املت تاخورده",
+      "قارچ ورقه‌ای",
+      "قارچ تفت‌داده",
+      "مکعب‌های سیب‌زمینی",
+      "پنیر ذوب‌شده",
+      "جعفری خردشده",
+      "سطح طلایی تخم‌مرغ",
+      "سرو در بشقاب"
     ],
     "file": "images/breakfast/bf-omelette-special.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "special omelette",
+      "egg omelet",
+      "folded omelette",
+      "sliced mushrooms",
+      "sauteed mushrooms",
+      "potato cubes",
+      "melted cheese",
+      "chopped parsley",
+      "golden egg surface",
+      "plated breakfast"
+    ]
   },
   {
     "id": "bf-western-full",
@@ -4514,11 +4666,33 @@
     "category_fa": "صبحانه",
     "tags_fa": [
       "صبحانه",
-      "فرنگی"
+      "فرنگی",
+      "صبحانه انگلیسی",
+      "صبحانه کامل غربی",
+      "تخم‌مرغ نیمرو",
+      "زرده نیم‌بند",
+      "سوسیس صبحانه",
+      "قارچ تفت‌داده",
+      "لوبیا پخته در سس",
+      "نان تست برشته",
+      "مثلث‌های نان تست",
+      "بشقاب صبحانه کامل"
     ],
     "file": "images/breakfast/bf-western-full.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "English breakfast",
+      "full Western breakfast",
+      "sunny-side-up eggs",
+      "runny egg yolks",
+      "breakfast sausages",
+      "sauteed mushrooms",
+      "baked beans in sauce",
+      "toasted bread",
+      "triangular toast slices",
+      "full breakfast plate"
+    ]
   },
   {
     "id": "bf-adasi-bowl",
