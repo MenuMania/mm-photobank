@@ -17094,11 +17094,30 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "استرامبولی",
-      "پیتزا"
+      "پیتزا",
+      "استرامبولی گوشت",
+      "رول خمیری",
+      "گوشت تکه‌ای",
+      "پنیر کش‌دار",
+      "سس گوجه",
+      "خمیر تنوری",
+      "برش خورده",
+      "غذای فست فودی"
     ],
     "file": "images/pizza/stromboli-beef.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "stromboli",
+      "beef stromboli",
+      "stuffed bread roll",
+      "beef filling",
+      "melted cheese",
+      "tomato sauce",
+      "baked dough",
+      "sliced pastry",
+      "comfort food"
+    ]
   },
   {
     "id": "pizza-combo-combo",
@@ -17107,11 +17126,32 @@
     "tags_fa": [
       "کمبو",
       "پیتزا",
-      "نوشابه"
+      "نوشابه",
+      "کمبو پیتزا",
+      "اسلایس پیتزا",
+      "سیب زمینی سرخ کرده",
+      "وعده ترکیبی",
+      "پنیر پیتزا",
+      "زیتون سیاه",
+      "قارچ",
+      "فلفل دلمه‌ای",
+      "سینی سرو"
     ],
     "file": "images/pizza/pizza-combo-combo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pizza combo",
+      "pizza slice",
+      "French fries",
+      "soft drink",
+      "combo meal",
+      "melted cheese",
+      "black olives",
+      "mushrooms",
+      "green bell pepper",
+      "serving tray"
+    ]
   },
   {
     "id": "burger-hot-plain",
@@ -17119,11 +17159,31 @@
     "category_fa": "برگر و سوخاری",
     "tags_fa": [
       "برگر",
-      "برگر تند (هالوپینو)"
+      "برگر تند (هالوپینو)",
+      "برگر هالوپینو",
+      "برگر تند",
+      "همبرگر گوشت",
+      "پنیر چدار",
+      "فلفل هالوپینو",
+      "گوجه فرنگی",
+      "کاهو",
+      "نان کنجدی",
+      "سس برگر"
     ],
     "file": "images/burgers-fried/burger-hot-plain.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "jalapeno burger",
+      "spicy burger",
+      "beef patty",
+      "cheddar cheese",
+      "jalapeno peppers",
+      "tomato",
+      "lettuce",
+      "sesame bun",
+      "burger sauce"
+    ]
   },
   {
     "id": "burger-hot-fries",
@@ -17131,11 +17191,33 @@
     "category_fa": "برگر و سوخاری",
     "tags_fa": [
       "برگر",
-      "برگر تند (هالوپینو)"
+      "برگر تند (هالوپینو)",
+      "برگر هالوپینو",
+      "برگر تند با سیب زمینی",
+      "همبرگر گوشت",
+      "پنیر چدار",
+      "فلفل هالوپینو",
+      "سیب زمینی سرخ کرده",
+      "سس دیپ",
+      "کاهو",
+      "گوجه فرنگی",
+      "نان برگر"
     ],
     "file": "images/burgers-fried/burger-hot-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "jalapeno burger",
+      "spicy burger and fries",
+      "beef patty",
+      "cheddar cheese",
+      "jalapeno slices",
+      "French fries",
+      "dipping sauce",
+      "lettuce",
+      "tomato",
+      "burger bun"
+    ]
   },
   {
     "id": "burger-bacon-plain",
@@ -17143,11 +17225,30 @@
     "category_fa": "برگر و سوخاری",
     "tags_fa": [
       "برگر",
-      "برگر بیکن"
+      "برگر بیکن",
+      "همبرگر بیکن",
+      "بیکن برشته",
+      "گوشت گریل شده",
+      "پنیر چدار",
+      "گوجه فرنگی",
+      "کاهو",
+      "نان برگر",
+      "ساندویچ گوشت"
     ],
     "file": "images/burgers-fried/burger-bacon-plain.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "bacon burger",
+      "beef burger",
+      "crispy bacon",
+      "grilled beef patty",
+      "cheddar cheese",
+      "tomato",
+      "lettuce",
+      "burger bun",
+      "meat sandwich"
+    ]
   },
   {
     "id": "burger-bacon-fries",
@@ -17155,11 +17256,33 @@
     "category_fa": "برگر و سوخاری",
     "tags_fa": [
       "برگر",
-      "برگر بیکن"
+      "برگر بیکن",
+      "برگر بیکن با سیب زمینی",
+      "بیکن برشته",
+      "همبرگر گوشت",
+      "پنیر چدار",
+      "سیب زمینی سرخ کرده",
+      "پیاز قرمز",
+      "گوجه فرنگی",
+      "کاهو",
+      "سس سفید",
+      "سینی سرو"
     ],
     "file": "images/burgers-fried/burger-bacon-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "bacon burger and fries",
+      "crispy bacon",
+      "beef patty",
+      "cheddar cheese",
+      "French fries",
+      "red onion",
+      "tomato",
+      "lettuce",
+      "white dipping sauce",
+      "plated meal"
+    ]
   },
   {
     "id": "burger-royal-plain",
@@ -17167,11 +17290,30 @@
     "category_fa": "برگر و سوخاری",
     "tags_fa": [
       "برگر",
-      "رویال برگر"
+      "رویال برگر",
+      "دوبل برگر",
+      "دو لایه گوشت",
+      "پنیر ورقه‌ای",
+      "خیارشور",
+      "گوجه فرنگی",
+      "کاهو",
+      "نان برگر",
+      "همبرگر دوبل"
     ],
     "file": "images/burgers-fried/burger-royal-plain.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "royal burger",
+      "double burger",
+      "two beef patties",
+      "sliced cheese",
+      "pickles",
+      "tomato",
+      "lettuce",
+      "burger bun",
+      "double cheeseburger"
+    ]
   },
   {
     "id": "burger-royal-fries",
@@ -17179,11 +17321,33 @@
     "category_fa": "برگر و سوخاری",
     "tags_fa": [
       "برگر",
-      "رویال برگر"
+      "رویال برگر",
+      "رویال برگر با سیب زمینی",
+      "دوبل برگر",
+      "دو لایه گوشت",
+      "پنیر ورقه‌ای",
+      "سیب زمینی سرخ کرده",
+      "گوجه فرنگی",
+      "کاهو",
+      "سس دیپ",
+      "نان برگر",
+      "سینی سرو"
     ],
     "file": "images/burgers-fried/burger-royal-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "royal burger and fries",
+      "double burger",
+      "two beef patties",
+      "cheese slices",
+      "French fries",
+      "tomato",
+      "lettuce",
+      "dipping sauce",
+      "burger bun",
+      "platter"
+    ]
   },
   {
     "id": "burger-smash-plain",
@@ -17191,11 +17355,29 @@
     "category_fa": "برگر و سوخاری",
     "tags_fa": [
       "برگر",
-      "اسمش برگر"
+      "اسمش برگر",
+      "اسماش برگر",
+      "پتی گوشت له شده",
+      "گوشت برشته",
+      "پنیر",
+      "خیارشور",
+      "پیاز سفید",
+      "برگر بدون نان",
+      "برگر دست ساز"
     ],
     "file": "images/burgers-fried/burger-smash-plain.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "smash burger patty",
+      "smashed beef patty",
+      "crispy seared beef",
+      "melted cheese",
+      "pickles",
+      "white onion",
+      "open burger patty",
+      "handcrafted burger"
+    ]
   },
   {
     "id": "burger-smash-fries",
@@ -17203,11 +17385,30 @@
     "category_fa": "برگر و سوخاری",
     "tags_fa": [
       "برگر",
-      "اسمش برگر"
+      "اسمش برگر",
+      "اسمش برگر با سیب زمینی",
+      "اسماش برگر",
+      "دوبل پتی",
+      "گوشت برشته",
+      "پنیر چدار",
+      "سیب زمینی سرخ کرده",
+      "نان برگر",
+      "سس دیپ",
+      "وعده برگر"
     ],
     "file": "images/burgers-fried/burger-smash-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "smash burger and fries",
+      "double smash patty",
+      "crispy beef",
+      "cheddar cheese",
+      "French fries",
+      "burger bun",
+      "dipping sauce",
+      "burger meal"
+    ]
   },
   {
     "id": "burger-bbq-plain",
@@ -17215,11 +17416,30 @@
     "category_fa": "برگر و سوخاری",
     "tags_fa": [
       "برگر",
-      "برگر باربیکیو"
+      "برگر باربیکیو",
+      "همبرگر باربیکیو",
+      "سس باربیکیو",
+      "پیاز سوخاری",
+      "حلقه پیاز",
+      "پنیر چدار",
+      "گوشت گریل شده",
+      "نان برگر",
+      "برگر گوشت"
     ],
     "file": "images/burgers-fried/burger-bbq-plain.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "BBQ burger",
+      "barbecue beef burger",
+      "barbecue sauce",
+      "crispy onions",
+      "onion rings",
+      "cheddar cheese",
+      "grilled beef patty",
+      "burger bun",
+      "beef hamburger"
+    ]
   },
   {
     "id": "burger-bbq-fries",
@@ -17227,11 +17447,33 @@
     "category_fa": "برگر و سوخاری",
     "tags_fa": [
       "برگر",
-      "برگر باربیکیو"
+      "برگر باربیکیو",
+      "برگر باربیکیو با سیب زمینی",
+      "همبرگر باربیکیو",
+      "سس باربیکیو",
+      "سیب زمینی سرخ کرده",
+      "پنیر چدار",
+      "پیاز قرمز",
+      "خیارشور",
+      "گوشت گریل شده",
+      "نان کنجدی",
+      "سس کنار غذا"
     ],
     "file": "images/burgers-fried/burger-bbq-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "BBQ burger and fries",
+      "barbecue burger",
+      "barbecue sauce",
+      "French fries",
+      "cheddar cheese",
+      "red onion",
+      "pickles",
+      "grilled beef patty",
+      "sesame bun",
+      "side sauce"
+    ]
   },
   {
     "id": "fried-sokhari-5pc",
@@ -17240,11 +17482,28 @@
     "tags_fa": [
       "سوخاری",
       "مرغ",
-      "مرغ سوخاری"
+      "مرغ سوخاری",
+      "مرغ سوخاری پنج تکه",
+      "تکه‌های مرغ",
+      "پوسته ترد",
+      "سوخاری طلایی",
+      "سیب زمینی سرخ کرده",
+      "غذای سرخ کردنی",
+      "بشقاب مرغ"
     ],
     "file": "images/burgers-fried/fried-sokhari-5pc.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "five piece fried chicken",
+      "crispy fried chicken",
+      "chicken pieces",
+      "crunchy coating",
+      "golden fried",
+      "French fries",
+      "deep fried food",
+      "chicken platter"
+    ]
   },
   {
     "id": "fried-sokhari-bucket",
@@ -17253,11 +17512,28 @@
     "tags_fa": [
       "سوخاری",
       "مرغ",
-      "مرغ سوخاری"
+      "مرغ سوخاری",
+      "مرغ سوخاری سطلی",
+      "تکه‌های مرغ",
+      "پوسته ترد",
+      "سوخاری طلایی",
+      "سطل مرغ",
+      "غذای بیرون بر",
+      "مرغ سرخ شده"
     ],
     "file": "images/burgers-fried/fried-sokhari-bucket.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fried chicken bucket",
+      "crispy fried chicken",
+      "chicken pieces",
+      "crunchy coating",
+      "golden fried chicken",
+      "takeout bucket",
+      "takeaway food",
+      "deep fried chicken"
+    ]
   },
   {
     "id": "fried-wings-fried-plate",
@@ -17266,11 +17542,26 @@
     "tags_fa": [
       "سوخاری",
       "مرغ",
-      "بال سوخاری"
+      "بال سوخاری",
+      "بال مرغ سوخاری",
+      "مرغ ترد",
+      "پوسته سوخاری",
+      "سس دیپ",
+      "بشقاب بال مرغ",
+      "غذای سرخ کردنی"
     ],
     "file": "images/burgers-fried/fried-wings-fried-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fried chicken wings",
+      "crispy wings",
+      "breaded chicken",
+      "crunchy coating",
+      "dipping sauce",
+      "chicken wings platter",
+      "deep fried food"
+    ]
   },
   {
     "id": "fried-cordon-bleu-plate",
@@ -17279,11 +17570,30 @@
     "tags_fa": [
       "سوخاری",
       "مرغ",
-      "کوردن بلو"
+      "کوردن بلو",
+      "رول مرغ سوخاری",
+      "سینه مرغ",
+      "ژامبون",
+      "پنیر ذوب شده",
+      "مرغ مغزدار",
+      "پودر سوخاری",
+      "سالاد کنار غذا",
+      "گوجه گیلاسی"
     ],
     "file": "images/burgers-fried/fried-cordon-bleu-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken cordon bleu",
+      "breaded chicken roll",
+      "chicken breast",
+      "ham filling",
+      "melted cheese",
+      "stuffed chicken",
+      "crispy breadcrumb coating",
+      "side salad",
+      "cherry tomatoes"
+    ]
   },
   {
     "id": "fried-fillet-plate-plate",
@@ -17292,11 +17602,28 @@
     "tags_fa": [
       "سوخاری",
       "مرغ",
-      "پرسی فیله سوخاری"
+      "پرسی فیله سوخاری",
+      "فیله مرغ سوخاری",
+      "استریپس مرغ",
+      "سیب زمینی سرخ کرده",
+      "سالاد سبزیجات",
+      "گوجه گیلاسی",
+      "پوسته ترد",
+      "بشقاب سوخاری"
     ],
     "file": "images/burgers-fried/fried-fillet-plate-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fried chicken fillet",
+      "breaded chicken strips",
+      "chicken tenders plate",
+      "French fries",
+      "mixed salad",
+      "cherry tomato",
+      "crispy coating",
+      "fried chicken platter"
+    ]
   },
   {
     "id": "sandwich-kalbas-cut",
@@ -17304,11 +17631,27 @@
     "category_fa": "ساندویچ",
     "tags_fa": [
       "ساندویچ",
-      "کالباس"
+      "کالباس",
+      "ساندویچ کالباس",
+      "کالباس ورقه‌ای",
+      "ساندویچ سرد",
+      "نان ساندویچی",
+      "پنیر مکعبی",
+      "سس ساندویچ",
+      "ساندویچ برش خورده"
     ],
     "file": "images/sandwiches/sandwich-kalbas-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "bologna sandwich",
+      "sliced luncheon meat",
+      "cold sandwich",
+      "sandwich roll",
+      "cheese cubes",
+      "sandwich spread",
+      "cut sandwich"
+    ]
   },
   {
     "id": "sandwich-jambon-baguette",
@@ -17316,11 +17659,29 @@
     "category_fa": "ساندویچ",
     "tags_fa": [
       "ساندویچ",
-      "ژامبون"
+      "ژامبون",
+      "ساندویچ ژامبون",
+      "ژامبون ورقه‌ای",
+      "نان باگت",
+      "کاهو",
+      "گوجه فرنگی",
+      "سس مایونز",
+      "ساندویچ سرد",
+      "ساندویچ ژامبون و سبزیجات"
     ],
     "file": "images/sandwiches/sandwich-jambon-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "ham sandwich",
+      "sliced ham",
+      "baguette sandwich",
+      "lettuce",
+      "tomato",
+      "mayonnaise",
+      "cold sandwich",
+      "ham and vegetable sandwich"
+    ]
   },
   {
     "id": "sandwich-hotdog-cut",
@@ -17329,11 +17690,28 @@
     "tags_fa": [
       "ساندویچ",
       "هات‌داگ",
-      "سوسیس"
+      "سوسیس",
+      "هات داگ برش خورده",
+      "هات داگ",
+      "نان ساندویچی",
+      "پنیر",
+      "سالسا گوجه",
+      "پیاز خرد شده",
+      "ساندویچ گرم"
     ],
     "file": "images/sandwiches/sandwich-hotdog-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "sliced hot dog sandwich",
+      "hot dog",
+      "sausage",
+      "sandwich roll",
+      "cheese",
+      "tomato salsa",
+      "diced onion",
+      "hot sandwich"
+    ]
   },
   {
     "id": "sandwich-hotdog-cheese-baguette",
@@ -17342,11 +17720,27 @@
     "tags_fa": [
       "ساندویچ",
       "هات‌داگ",
-      "پنیر"
+      "پنیر",
+      "هات داگ پنیری",
+      "ساندویچ هات داگ",
+      "سوسیس",
+      "پنیر ذوب شده",
+      "نان باگت",
+      "هات داگ تنوری",
+      "ساندویچ پنیر و سوسیس"
     ],
     "file": "images/sandwiches/sandwich-hotdog-cheese-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cheese hot dog",
+      "hot dog sandwich",
+      "sausage",
+      "melted cheese",
+      "baguette roll",
+      "baked hot dog",
+      "sausage and cheese sandwich"
+    ]
   },
   {
     "id": "sandwich-krakow-baguette",
@@ -17354,11 +17748,27 @@
     "category_fa": "ساندویچ",
     "tags_fa": [
       "ساندویچ",
-      "کراکف"
+      "کراکف",
+      "ساندویچ کراکف",
+      "سوسیس کراکف",
+      "نان باگت",
+      "خیارشور",
+      "سس خردل",
+      "ساندویچ سوسیس",
+      "ساندویچ گرم"
     ],
     "file": "images/sandwiches/sandwich-krakow-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Krakow sausage sandwich",
+      "kielbasa sandwich",
+      "baguette",
+      "pickles",
+      "mustard sauce",
+      "sausage sandwich",
+      "hot sandwich"
+    ]
   },
   {
     "id": "sandwich-bandari-cut",
@@ -17367,11 +17777,31 @@
     "tags_fa": [
       "ساندویچ",
       "بندری",
-      "سوسیس"
+      "سوسیس",
+      "ساندویچ بندری",
+      "سوسیس بندری",
+      "سوسیس خرد شده",
+      "پیاز",
+      "سس گوجه",
+      "فلفل",
+      "نان ساندویچی",
+      "ساندویچ ایرانی",
+      "ساندویچ برش خورده"
     ],
     "file": "images/sandwiches/sandwich-bandari-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "bandari sandwich",
+      "Iranian spicy sausage sandwich",
+      "chopped sausage",
+      "onion",
+      "tomato sauce",
+      "peppers",
+      "sandwich roll",
+      "Persian street food",
+      "sliced sandwich"
+    ]
   },
   {
     "id": "sandwich-falafel-cut",
@@ -17379,11 +17809,32 @@
     "category_fa": "ساندویچ",
     "tags_fa": [
       "ساندویچ",
-      "فلافل"
+      "فلافل",
+      "ساندویچ فلافل",
+      "نخود",
+      "نان پیتا",
+      "کاهو",
+      "خیار",
+      "گوجه فرنگی",
+      "پیاز قرمز",
+      "سس",
+      "ساندویچ گیاهی"
     ],
     "file": "images/sandwiches/sandwich-falafel-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "falafel sandwich",
+      "falafel balls",
+      "chickpea fritters",
+      "pita bread",
+      "lettuce",
+      "cucumber",
+      "tomato",
+      "red onion",
+      "sauce",
+      "vegetarian sandwich"
+    ]
   },
   {
     "id": "sandwich-olivieh-cut",
