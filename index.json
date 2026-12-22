@@ -28207,7 +28207,14 @@
     ],
     "file": "images/sandwiches/sandwich-kookoo-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian herb kuku sandwich",
+      "herb frittata filling",
+      "fresh herb omelet",
+      "crusty bread",
+      "cut sandwich"
+    ]
   },
   {
     "id": "sandwich-philly-baguette",
@@ -28219,7 +28226,14 @@
     ],
     "file": "images/sandwiches/sandwich-philly-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Philly cheesesteak sandwich",
+      "sliced beef steak",
+      "melted cheese",
+      "red and green bell peppers",
+      "crusty baguette"
+    ]
   },
   {
     "id": "sandwich-philly-cut",
@@ -28231,7 +28245,14 @@
     ],
     "file": "images/sandwiches/sandwich-philly-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Philly cheesesteak",
+      "sliced beef and cheese",
+      "bell pepper strips",
+      "toasted sandwich bread",
+      "cut sandwich"
+    ]
   },
   {
     "id": "sandwich-jegar-cut",
@@ -28243,7 +28264,14 @@
     ],
     "file": "images/sandwiches/sandwich-jegar-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian liver sandwich",
+      "grilled liver pieces",
+      "rustic bread roll",
+      "chargrilled meat filling",
+      "cut sandwich"
+    ]
   },
   {
     "id": "sandwich-mexican-chicken-baguette",
@@ -28256,7 +28284,14 @@
     ],
     "file": "images/sandwiches/sandwich-mexican-chicken-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Mexican chicken sandwich",
+      "seasoned chicken pieces",
+      "jalapeno slices",
+      "tomato salsa",
+      "crusty baguette"
+    ]
   },
   {
     "id": "sandwich-mexican-chicken-cut",
@@ -28269,7 +28304,14 @@
     ],
     "file": "images/sandwiches/sandwich-mexican-chicken-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Mexican chicken sandwich",
+      "grilled chicken filling",
+      "corn and tomato salsa",
+      "lettuce",
+      "cut baguette sandwich"
+    ]
   },
   {
     "id": "sandwich-toast-cut",
@@ -28281,7 +28323,14 @@
     ],
     "file": "images/sandwiches/sandwich-toast-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Grilled ham and cheese toastie",
+      "melted cheese filling",
+      "toasted white bread",
+      "golden crust",
+      "cut sandwich"
+    ]
   },
   {
     "id": "sandwich-sausage-egg-cut",
@@ -28293,7 +28342,14 @@
     ],
     "file": "images/sandwiches/sandwich-sausage-egg-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Sausage and egg sandwich",
+      "grilled sausage",
+      "scrambled eggs",
+      "soft bread roll",
+      "cut sandwich"
+    ]
   },
   {
     "id": "sandwich-tray-mini",
@@ -28305,7 +28361,14 @@
     ],
     "file": "images/sandwiches/sandwich-tray-mini.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Mini finger sandwiches",
+      "party sandwich platter",
+      "assorted sandwich fillings",
+      "bite size sandwiches",
+      "catering tray"
+    ]
   },
   {
     "id": "jegar-khoshgoosht-skewer",
@@ -28317,7 +28380,14 @@
     ],
     "file": "images/jigar-kebab-skewers/jegar-khoshgoosht-skewer.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Grilled offal skewers",
+      "charcoal grilled meat cubes",
+      "metal kebab skewers",
+      "smoky barbecue",
+      "Persian grill"
+    ]
   },
   {
     "id": "jegar-khoshgoosht-plate",
@@ -28329,7 +28399,14 @@
     ],
     "file": "images/jigar-kebab-skewers/jegar-khoshgoosht-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Grilled meat pieces",
+      "Persian kebab plate",
+      "flatbread",
+      "grilled tomatoes",
+      "fresh basil and onion"
+    ]
   },
   {
     "id": "jegar-del-shekari-skewer",
@@ -28341,7 +28418,14 @@
     ],
     "file": "images/jigar-kebab-skewers/jegar-del-shekari-skewer.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Grilled heart meat skewers",
+      "charcoal grilled meat",
+      "metal kebab skewers",
+      "barbecue grill",
+      "browned meat cubes"
+    ]
   },
   {
     "id": "jegar-del-shekari-plate",
@@ -28353,7 +28437,14 @@
     ],
     "file": "images/jigar-kebab-skewers/jegar-del-shekari-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Grilled heart meat",
+      "Persian kebab plate",
+      "lavash flatbread",
+      "grilled tomato",
+      "fresh herbs and onion"
+    ]
   },
   {
     "id": "jegar-cheese-skewer",
@@ -28365,7 +28456,14 @@
     ],
     "file": "images/jigar-kebab-skewers/jegar-cheese-skewer.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Grilled cheese skewer",
+      "charred cheese cubes",
+      "metal skewer",
+      "charcoal grill",
+      "golden seared cheese"
+    ]
   },
   {
     "id": "jegar-sausage-skewer",
@@ -28377,7 +28475,14 @@
     ],
     "file": "images/jigar-kebab-skewers/jegar-sausage-skewer.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Grilled sausage on skewer",
+      "charcoal grilled sausage",
+      "browned sausage",
+      "wooden skewer",
+      "barbecue cooking"
+    ]
   },
   {
     "id": "jegar-pepper-skewer",
@@ -28389,7 +28494,14 @@
     ],
     "file": "images/jigar-kebab-skewers/jegar-pepper-skewer.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Grilled bell pepper skewers",
+      "red yellow and green peppers",
+      "charcoal grilled vegetables",
+      "metal skewers",
+      "barbecue grill"
+    ]
   },
   {
     "id": "jegar-shahpasand-skewer",
@@ -28401,7 +28513,14 @@
     ],
     "file": "images/jigar-kebab-skewers/jegar-shahpasand-skewer.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian grilled kebab",
+      "seasoned meat chunks",
+      "metal kebab skewer",
+      "charcoal grill",
+      "browned grilled meat"
+    ]
   },
   {
     "id": "pasta-alfredo-bowl-garlic-bread",
@@ -28413,7 +28532,14 @@
     ],
     "file": "images/pasta-steak-western/pasta-alfredo-bowl-garlic-bread.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Fettuccine Alfredo",
+      "creamy white parmesan sauce",
+      "ribbon pasta",
+      "garlic bread slices",
+      "pasta bowl"
+    ]
   },
   {
     "id": "pasta-chicken-alfredo-bowl-garlic-bread",
@@ -28425,7 +28551,14 @@
     ],
     "file": "images/pasta-steak-western/pasta-chicken-alfredo-bowl-garlic-bread.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Chicken Alfredo pasta",
+      "creamy parmesan sauce",
+      "sliced chicken breast",
+      "fettuccine noodles",
+      "garlic bread"
+    ]
   },
   {
     "id": "pasta-bolognese-bowl-garlic-bread",
@@ -28437,7 +28570,14 @@
     ],
     "file": "images/pasta-steak-western/pasta-bolognese-bowl-garlic-bread.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Spaghetti Bolognese",
+      "ground meat tomato sauce",
+      "long pasta noodles",
+      "fresh herbs",
+      "garlic bread"
+    ]
   },
   {
     "id": "pasta-carbonara-bowl-garlic-bread",
@@ -28449,7 +28589,14 @@
     ],
     "file": "images/pasta-steak-western/pasta-carbonara-bowl-garlic-bread.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Spaghetti carbonara",
+      "creamy egg and cheese sauce",
+      "crispy bacon pieces",
+      "black pepper",
+      "garlic bread"
+    ]
   },
   {
     "id": "pasta-pesto-bowl-garlic-bread",
@@ -28461,7 +28608,14 @@
     ],
     "file": "images/pasta-steak-western/pasta-pesto-bowl-garlic-bread.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Pesto pasta",
+      "green basil pesto sauce",
+      "short twisted pasta",
+      "fresh basil leaves",
+      "garlic bread"
+    ]
   },
   {
     "id": "pasta-arrabbiata-bowl-garlic-bread",
@@ -28473,7 +28627,14 @@
     ],
     "file": "images/pasta-steak-western/pasta-arrabbiata-bowl-garlic-bread.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Penne arrabbiata",
+      "spicy tomato sauce",
+      "penne pasta",
+      "red chili flakes",
+      "garlic bread"
+    ]
   },
   {
     "id": "pasta-shrimp-bowl-garlic-bread",
@@ -28485,7 +28646,14 @@
     ],
     "file": "images/pasta-steak-western/pasta-shrimp-bowl-garlic-bread.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Shrimp pasta",
+      "cooked shrimp",
+      "tomato garlic sauce",
+      "spaghetti noodles",
+      "garlic bread"
+    ]
   },
   {
     "id": "pasta-mushroom-bowl-garlic-bread",
