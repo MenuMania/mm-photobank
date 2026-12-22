@@ -25581,7 +25581,16 @@
     ],
     "file": "images/persian-rice-stews/khoresh-mast-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian yogurt stew",
+      "creamy yogurt-based stew",
+      "savory yogurt dish",
+      "herb garnish",
+      "chopped red onion garnish",
+      "creamy stew in bowl",
+      "traditional Persian cuisine"
+    ]
   },
   {
     "id": "khoresh-mast-takeaway",
@@ -25594,7 +25603,17 @@
     ],
     "file": "images/persian-rice-stews/khoresh-mast-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian yogurt stew",
+      "creamy yogurt-based stew",
+      "Persian rice",
+      "saffron rice",
+      "takeaway meal",
+      "compartment food container",
+      "dried rose petal garnish",
+      "herb seasoning"
+    ]
   },
   {
     "id": "khoresh-ghalieh-morgh-chelo",
@@ -25606,7 +25625,16 @@
     ],
     "file": "images/persian-rice-stews/khoresh-ghalieh-morgh-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian chicken ghaliyeh",
+      "herb chicken stew",
+      "green herb sauce",
+      "chicken pieces",
+      "Persian white rice",
+      "saffron rice",
+      "rice and stew plate"
+    ]
   },
   {
     "id": "khoresh-ghalieh-morgh-bowl",
@@ -25618,7 +25646,15 @@
     ],
     "file": "images/persian-rice-stews/khoresh-ghalieh-morgh-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian chicken ghaliyeh",
+      "chicken herb stew",
+      "thick green herb sauce",
+      "chicken pieces",
+      "fresh herb garnish",
+      "stew in ceramic bowl"
+    ]
   },
   {
     "id": "khoresh-ghalieh-morgh-takeaway",
@@ -25631,7 +25667,17 @@
     ],
     "file": "images/persian-rice-stews/khoresh-ghalieh-morgh-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian chicken ghaliyeh",
+      "chicken herb stew",
+      "green herb sauce",
+      "Persian white rice",
+      "saffron rice",
+      "chicken pieces",
+      "takeaway rice and stew",
+      "food container"
+    ]
   },
   {
     "id": "khoresh-ghormeh-lobia-chelo",
@@ -25643,7 +25689,16 @@
     ],
     "file": "images/persian-rice-stews/khoresh-ghormeh-lobia-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian bean stew",
+      "herbed bean stew",
+      "black eyed peas",
+      "beans in tomato sauce",
+      "Persian white rice",
+      "saffron rice",
+      "rice and stew plate"
+    ]
   },
   {
     "id": "khoresh-ghormeh-lobia-bowl",
@@ -25655,7 +25710,16 @@
     ],
     "file": "images/persian-rice-stews/khoresh-ghormeh-lobia-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian bean and meat stew",
+      "herbed bean stew",
+      "black eyed peas",
+      "beef chunks",
+      "green herb sauce",
+      "fresh herb garnish",
+      "stew in ceramic bowl"
+    ]
   },
   {
     "id": "khoresh-ghormeh-lobia-takeaway",
@@ -25668,7 +25732,17 @@
     ],
     "file": "images/persian-rice-stews/khoresh-ghormeh-lobia-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian bean and meat stew",
+      "herbed bean stew",
+      "black eyed peas",
+      "beef chunks",
+      "Persian white rice",
+      "saffron rice",
+      "takeaway rice and stew",
+      "plastic food container"
+    ]
   },
   {
     "id": "polo-zereshk-morgh-plain",
@@ -25681,7 +25755,16 @@
     ],
     "file": "images/persian-rice-stews/polo-zereshk-morgh-plain.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian barberry rice",
+      "zereshk polo",
+      "saffron rice",
+      "dried barberries",
+      "yellow saffron rice topping",
+      "Persian rice dish",
+      "white serving plate"
+    ]
   },
   {
     "id": "polo-tahdig-lavash",
@@ -25694,7 +25777,15 @@
     ],
     "file": "images/persian-rice-stews/polo-tahdig-lavash.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian lavash tahdig",
+      "crispy lavash bread",
+      "Persian rice crust",
+      "golden toasted flatbread",
+      "layered crispy bread",
+      "Persian side dish"
+    ]
   },
   {
     "id": "polo-morasa-plate",
@@ -25707,7 +25798,17 @@
     ],
     "file": "images/persian-rice-stews/polo-morasa-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian jeweled rice",
+      "morasa polo",
+      "barberries",
+      "slivered almonds",
+      "pistachios",
+      "candied orange peel",
+      "fragrant saffron rice",
+      "Persian celebratory rice"
+    ]
   },
   {
     "id": "polo-shirin-polo-plate",
@@ -25720,7 +25821,18 @@
     ],
     "file": "images/persian-rice-stews/polo-shirin-polo-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian sweet rice",
+      "shirin polo",
+      "saffron rice",
+      "orange peel strips",
+      "barberries",
+      "raisins",
+      "slivered nuts",
+      "chicken pieces",
+      "Persian festive rice"
+    ]
   },
   {
     "id": "polo-albaloo-plate",
@@ -25733,7 +25845,16 @@
     ],
     "file": "images/persian-rice-stews/polo-albaloo-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian sour cherry rice",
+      "albaloo polo",
+      "sour cherries",
+      "chicken pieces",
+      "white rice",
+      "cherry-stained rice",
+      "Persian fruit rice dish"
+    ]
   },
   {
     "id": "polo-kalam-polo-plate",
@@ -25746,7 +25867,16 @@
     ],
     "file": "images/persian-rice-stews/polo-kalam-polo-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Shirazi cabbage rice",
+      "kalam polo",
+      "shredded cabbage",
+      "ground meat",
+      "chopped fresh herbs",
+      "Persian mixed rice",
+      "rice with cabbage and meat"
+    ]
   },
   {
     "id": "polo-dampokhtak-plate",
@@ -25759,7 +25889,16 @@
     ],
     "file": "images/persian-rice-stews/polo-dampokhtak-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian dampokhtak",
+      "yellow split pea rice",
+      "turmeric rice",
+      "fried onion garnish",
+      "Persian rice dish",
+      "yogurt side bowl",
+      "one pot rice"
+    ]
   },
   {
     "id": "polo-estamboli-plate",
@@ -25772,7 +25911,16 @@
     ],
     "file": "images/persian-rice-stews/polo-estamboli-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian estamboli polo",
+      "tomato rice",
+      "potato chunks",
+      "beef pieces",
+      "Persian mixed rice",
+      "tomato-seasoned rice",
+      "traditional Persian comfort food"
+    ]
   },
   {
     "id": "polo-reshteh-polo-plate",
@@ -25785,7 +25933,16 @@
     ],
     "file": "images/persian-rice-stews/polo-reshteh-polo-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian reshteh polo",
+      "rice with noodles",
+      "Persian noodle rice",
+      "beef pieces",
+      "fried onion garnish",
+      "caramelized onions",
+      "herbed rice dish"
+    ]
   },
   {
     "id": "polo-kateh-plate",
@@ -25798,7 +25955,16 @@
     ],
     "file": "images/persian-rice-stews/polo-kateh-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian kateh rice",
+      "steamed Persian rice",
+      "crispy rice crust",
+      "golden tahdig",
+      "plain white rice",
+      "rice mound",
+      "Persian rice side dish"
+    ]
   },
   {
     "id": "irani-dolmeh-felfel",
@@ -25810,7 +25976,17 @@
     ],
     "file": "images/persian-rice-stews/irani-dolmeh-felfel.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian stuffed bell peppers",
+      "dolmeh felfel",
+      "stuffed peppers",
+      "red yellow and green peppers",
+      "rice filling",
+      "herb and rice stuffing",
+      "Persian dolma",
+      "herb garnish"
+    ]
   },
   {
     "id": "irani-morgh-shekampor-whole",
@@ -25822,7 +25998,17 @@
     ],
     "file": "images/persian-rice-stews/irani-morgh-shekampor-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian stuffed roast chicken",
+      "whole roasted chicken",
+      "stuffed chicken",
+      "rice and dried fruit stuffing",
+      "golden roasted skin",
+      "lemon wedge garnish",
+      "fresh parsley garnish",
+      "Persian festive dish"
+    ]
   },
   {
     "id": "irani-khorak-goosht-plate",
@@ -25834,7 +26020,17 @@
     ],
     "file": "images/persian-rice-stews/irani-khorak-goosht-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian beef stew",
+      "beef chunks",
+      "potato pieces",
+      "carrot pieces",
+      "vegetable meat stew",
+      "savory broth",
+      "fresh herb garnish",
+      "Persian meat dish"
+    ]
   },
   {
     "id": "irani-halim-bademjan-bowl",
@@ -25846,7 +26042,17 @@
     ],
     "file": "images/persian-rice-stews/irani-halim-bademjan-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian eggplant halim",
+      "halim bademjan",
+      "mashed eggplant stew",
+      "fried onion topping",
+      "yogurt garnish",
+      "thick savory puree",
+      "Persian traditional dish",
+      "ceramic serving bowl"
+    ]
   },
   {
     "id": "irani-tahchin-goosht-slice",
@@ -25858,7 +26064,17 @@
     ],
     "file": "images/persian-rice-stews/irani-tahchin-goosht-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian meat tahchin",
+      "tahchin goosht",
+      "layered rice cake",
+      "shredded beef filling",
+      "golden crispy rice crust",
+      "saffron rice",
+      "Persian baked rice dish",
+      "cross section food"
+    ]
   },
   {
     "id": "irani-sirabi-bowl",
@@ -25870,7 +26086,17 @@
     ],
     "file": "images/persian-rice-stews/irani-sirabi-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian sirabi",
+      "tripe stew",
+      "cooked beef tripe",
+      "offal soup",
+      "lemon wedge",
+      "light savory broth",
+      "Persian traditional soup",
+      "ceramic bowl"
+    ]
   },
   {
     "id": "rice-plain-dis",
