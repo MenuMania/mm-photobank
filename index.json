@@ -24141,7 +24141,15 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-pancake-mini.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mini pancakes",
+      "pancake stack",
+      "butter topping",
+      "maple syrup",
+      "breakfast dessert",
+      "stacked pancakes"
+    ]
   },
   {
     "id": "dessert-crepe-caramel",
@@ -24153,7 +24161,14 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-crepe-caramel.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "caramel crepes",
+      "folded crepes",
+      "caramel drizzle",
+      "thin pancakes",
+      "sweet crepe dessert"
+    ]
   },
   {
     "id": "dessert-croissant-almond",
@@ -24165,7 +24180,15 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-croissant-almond.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "almond croissant",
+      "flaky pastry",
+      "sliced almonds",
+      "powdered sugar",
+      "French pastry",
+      "buttery croissant"
+    ]
   },
   {
     "id": "dessert-cookie-red-velvet",
@@ -24177,7 +24200,14 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cookie-red-velvet.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "red velvet cookie",
+      "white chocolate chips",
+      "red cocoa cookie",
+      "soft baked cookie",
+      "bakery cookie"
+    ]
   },
   {
     "id": "dessert-cookie-oat",
@@ -24189,7 +24219,14 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cookie-oat.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "oatmeal cookie",
+      "rolled oats",
+      "rustic cookie",
+      "golden baked cookie",
+      "oat cookie"
+    ]
   },
   {
     "id": "dessert-donut-filled",
@@ -24200,7 +24237,14 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-donut-filled.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cream filled doughnut",
+      "custard filled donut",
+      "powdered sugar",
+      "round filled pastry",
+      "sweet bakery pastry"
+    ]
   },
   {
     "id": "dessert-muffin-blueberry",
@@ -24212,7 +24256,14 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-muffin-blueberry.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "blueberry muffin",
+      "fresh blueberry pieces",
+      "muffin crumb topping",
+      "bakery muffin",
+      "single serve pastry"
+    ]
   },
   {
     "id": "dessert-cupcake-cream",
@@ -24223,7 +24274,14 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cupcake-cream.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "vanilla cupcake",
+      "swirled buttercream frosting",
+      "chopped nut garnish",
+      "cupcake liner",
+      "individual cake"
+    ]
   },
   {
     "id": "dessert-cinnamon-roll-box",
@@ -24235,7 +24293,14 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cinnamon-roll-box.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cinnamon rolls",
+      "boxed pastries",
+      "icing drizzle",
+      "swirled sweet rolls",
+      "bakery pastry box"
+    ]
   },
   {
     "id": "dessert-churros-dip",
@@ -24246,7 +24311,14 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-churros-dip.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "churros",
+      "chocolate dipping sauce",
+      "fried dough sticks",
+      "sugar coated pastry",
+      "dessert dipping plate"
+    ]
   },
   {
     "id": "dessert-eclair-chocolate",
@@ -24257,7 +24329,14 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-eclair-chocolate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chocolate eclair",
+      "chocolate glaze",
+      "custard cream filling",
+      "choux pastry",
+      "French dessert"
+    ]
   },
   {
     "id": "dessert-cake-pop-set",
@@ -24268,7 +24347,14 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-pop-set.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cake pops",
+      "decorated cake balls",
+      "dessert on sticks",
+      "chocolate coating",
+      "assorted sprinkles"
+    ]
   },
   {
     "id": "pastry-naan-khamei-box",
@@ -24281,7 +24367,14 @@
     ],
     "file": "images/iranian-sweets-desserts/pastry-naan-khamei-box.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian cream puffs",
+      "cream filled choux pastry",
+      "powdered sugar topping",
+      "boxed pastries",
+      "Iranian bakery sweets"
+    ]
   },
   {
     "id": "pastry-napoleoni-box",
@@ -24294,7 +24387,14 @@
     ],
     "file": "images/iranian-sweets-desserts/pastry-napoleoni-box.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Napoleon pastry",
+      "layered puff pastry",
+      "vanilla cream filling",
+      "powdered sugar",
+      "boxed mille feuille"
+    ]
   },
   {
     "id": "pastry-danish-box",
@@ -24307,7 +24407,15 @@
     ],
     "file": "images/iranian-sweets-desserts/pastry-danish-box.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Danish pastries",
+      "assorted Danish pastry box",
+      "almond topping",
+      "custard pastry",
+      "fruit jam filling",
+      "flaky breakfast pastry"
+    ]
   },
   {
     "id": "pastry-koloocheh-lahijan",
@@ -24320,7 +24428,14 @@
     ],
     "file": "images/iranian-sweets-desserts/pastry-koloocheh-lahijan.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Lahijan kolucheh",
+      "Persian filled cookie",
+      "walnut filling",
+      "traditional Iranian pastry",
+      "round stuffed biscuits"
+    ]
   },
   {
     "id": "pastry-yazdi-cake-box",
@@ -24333,7 +24448,14 @@
     ],
     "file": "images/iranian-sweets-desserts/pastry-yazdi-cake-box.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Yazdi cakes",
+      "Persian cardamom cakes",
+      "small individual cakes",
+      "boxed Iranian pastries",
+      "traditional bakery sweets"
+    ]
   },
   {
     "id": "pastry-nan-badami-plate",
@@ -24346,7 +24468,14 @@
     ],
     "file": "images/iranian-sweets-desserts/pastry-nan-badami-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian almond cookies",
+      "sliced almond topping",
+      "round nut cookies",
+      "Iranian sweets",
+      "almond biscuits"
+    ]
   },
   {
     "id": "pastry-pashmak-plate",
@@ -24359,7 +24488,14 @@
     ],
     "file": "images/iranian-sweets-desserts/pastry-pashmak-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian pashmak",
+      "Persian cotton candy",
+      "pulled sugar floss",
+      "traditional Iranian sweet",
+      "fine sugar strands"
+    ]
   },
   {
     "id": "pastry-nabat-plate",
@@ -24372,7 +24508,14 @@
     ],
     "file": "images/iranian-sweets-desserts/pastry-nabat-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian rock candy",
+      "sugar crystals",
+      "crystallized sugar sticks",
+      "traditional Iranian nabat",
+      "tea sweetener"
+    ]
   },
   {
     "id": "pastry-cake-birthday-fondant",
@@ -24385,7 +24528,14 @@
     ],
     "file": "images/iranian-sweets-desserts/pastry-cake-birthday-fondant.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fondant birthday cake",
+      "white celebration cake",
+      "fondant rose decorations",
+      "decorated layer cake",
+      "birthday dessert"
+    ]
   },
   {
     "id": "pastry-cake-sponge-loaf",
@@ -24398,7 +24548,14 @@
     ],
     "file": "images/iranian-sweets-desserts/pastry-cake-sponge-loaf.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "sponge cake loaf",
+      "plain sponge cake",
+      "sliced loaf cake",
+      "yellow cake crumb",
+      "simple tea cake"
+    ]
   },
   {
     "id": "pdessert-halva-bread",
@@ -24410,7 +24567,14 @@
     ],
     "file": "images/iranian-sweets-desserts/pdessert-halva-bread.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian halva",
+      "halva with flatbread",
+      "sesame garnish",
+      "traditional Iranian dessert",
+      "sweet paste and bread"
+    ]
   },
   {
     "id": "pdessert-halva-shekari-plate",
@@ -24422,7 +24586,14 @@
     ],
     "file": "images/iranian-sweets-desserts/pdessert-halva-shekari-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "halva shekari",
+      "Persian sesame halva",
+      "tahini confection",
+      "pale sesame sweet",
+      "traditional Iranian sweet"
+    ]
   },
   {
     "id": "pdessert-masghati-plate",
