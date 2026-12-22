@@ -5338,11 +5338,29 @@
     "category_fa": "کباب و چلوکباب",
     "tags_fa": [
       "کباب",
-      "میکس"
+      "میکس",
+      "چلو کباب میکس",
+      "ترکیب کباب کوبیده و جوجه",
+      "کباب کوبیده",
+      "تکه‌های جوجه کباب",
+      "چلو سفید",
+      "برنج زعفرانی",
+      "گوجه کبابی",
+      "بشقاب ترکیبی کباب"
     ],
     "file": "images/kebab-chelowkebab/kebab-mix-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chelo mixed kebab",
+      "koobideh and joojeh combination",
+      "koobideh kebab",
+      "grilled chicken pieces",
+      "steamed white rice",
+      "saffron rice",
+      "grilled tomato",
+      "mixed kebab plate"
+    ]
   },
   {
     "id": "kebab-mahicheh-baghali",
@@ -5351,11 +5369,32 @@
     "tags_fa": [
       "کباب",
       "ماهیچه",
-      "مجلسی"
+      "مجلسی",
+      "ماهیچه با باقالی‌پلو",
+      "ماهیچه گوسفندی",
+      "ساق گوسفند پخته",
+      "گوشت آرام‌پز",
+      "سس گوشت",
+      "باقالی‌پلو",
+      "برنج شوید",
+      "باقالی سبز",
+      "برنج زعفرانی",
+      "بشقاب غذای ایرانی"
     ],
     "file": "images/kebab-chelowkebab/kebab-mahicheh-baghali.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "lamb shank with baghali polo",
+      "braised lamb shank",
+      "slow-cooked lamb",
+      "meat gravy",
+      "Persian dill and fava bean rice",
+      "dill rice",
+      "fava beans",
+      "saffron rice topping",
+      "Persian main course plate"
+    ]
   },
   {
     "id": "kebab-family-tray-mix",
@@ -5364,11 +5403,29 @@
     "tags_fa": [
       "کباب",
       "سینی",
-      "خانواده"
+      "خانواده",
+      "سینی کباب خانواده",
+      "سینی بزرگ کباب مخلوط",
+      "چند سیخ کباب کوبیده",
+      "جوجه کباب تکه‌ای",
+      "دو پرس برنج زعفرانی",
+      "گوجه کبابی",
+      "سینی فلزی گرد",
+      "سرو خانوادگی"
     ],
     "file": "images/kebab-chelowkebab/kebab-family-tray-mix.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "family mixed kebab platter",
+      "large mixed grill platter",
+      "multiple koobideh kebabs",
+      "grilled chicken chunks",
+      "two portions of saffron rice",
+      "grilled tomatoes",
+      "round metal serving tray",
+      "family-style serving"
+    ]
   },
   {
     "id": "khoresh-ghormeh-sabzi-chelo",
@@ -5402,11 +5459,31 @@
     "category_fa": "پلو و خورش ایرانی",
     "tags_fa": [
       "خورش",
-      "قیمه سیب‌زمینی"
+      "قیمه سیب‌زمینی",
+      "چلو خورش قیمه",
+      "خورش قیمه ایرانی",
+      "لپه پخته",
+      "گوشت خورشتی",
+      "سس گوجه‌فرنگی",
+      "سیب‌زمینی سرخ‌شده ورقه‌ای",
+      "چلو سفید",
+      "برنج زعفرانی",
+      "خورش در کاسه جداگانه"
     ],
     "file": "images/persian-rice-stews/khoresh-gheymeh-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chelo khoresh gheimeh",
+      "Persian split pea stew",
+      "cooked yellow split peas",
+      "stewed meat pieces",
+      "tomato-based stew sauce",
+      "fried potato slices",
+      "steamed white rice",
+      "saffron rice",
+      "stew served in a separate bowl"
+    ]
   },
   {
     "id": "khoresh-gheymeh-bademjan-chelo",
@@ -5414,11 +5491,33 @@
     "category_fa": "پلو و خورش ایرانی",
     "tags_fa": [
       "خورش",
-      "قیمه بادمجان"
+      "قیمه بادمجان",
+      "چلو خورش قیمه بادمجان",
+      "خورش قیمه بادمجان",
+      "لپه پخته",
+      "گوشت خورشتی",
+      "سس گوجه‌فرنگی",
+      "بادمجان سرخ‌شده",
+      "حلقه‌های بادمجان",
+      "چلو سفید",
+      "برنج زعفرانی",
+      "بادمجان کنار خورش"
     ],
     "file": "images/persian-rice-stews/khoresh-gheymeh-bademjan-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chelo khoresh gheimeh bademjan",
+      "Persian split pea and eggplant stew",
+      "cooked yellow split peas",
+      "stewed meat pieces",
+      "tomato-based stew sauce",
+      "fried eggplant",
+      "eggplant slices",
+      "steamed white rice",
+      "saffron rice",
+      "fried eggplant side"
+    ]
   },
   {
     "id": "khoresh-fesenjan-chelo",
@@ -5426,11 +5525,31 @@
     "category_fa": "پلو و خورش ایرانی",
     "tags_fa": [
       "خورش",
-      "فسنجان"
+      "فسنجان",
+      "چلو خورش فسنجان",
+      "خورش فسنجان",
+      "سس گردو",
+      "گردوی آسیاب‌شده",
+      "رب انار",
+      "دانه‌های انار",
+      "مغز گردو برای تزیین",
+      "چلو زعفرانی",
+      "خورش تیره و غلیظ"
     ],
     "file": "images/persian-rice-stews/khoresh-fesenjan-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chelo khoresh fesenjan",
+      "Persian walnut pomegranate stew",
+      "ground walnut sauce",
+      "ground walnuts",
+      "pomegranate molasses",
+      "pomegranate arils",
+      "walnut garnish",
+      "saffron rice",
+      "thick dark stew"
+    ]
   },
   {
     "id": "polo-baghali-mahicheh-plate",
@@ -5439,11 +5558,31 @@
     "tags_fa": [
       "پلو",
       "برنج",
-      "باقالی پلو با ماهیچه"
+      "باقالی پلو با ماهیچه",
+      "باقالی‌پلو با ماهیچه",
+      "برنج شوید و باقالی",
+      "باقالی سبز",
+      "شوید خردشده",
+      "ماهیچه گوسفندی",
+      "ساق گوسفند آرام‌پز",
+      "آب گوشت",
+      "پیاز خلالی تزیینی",
+      "بشقاب غذای ایرانی"
     ],
     "file": "images/persian-rice-stews/polo-baghali-mahicheh-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "baghali polo with lamb shank",
+      "Persian dill and fava bean rice",
+      "green fava beans",
+      "chopped dill",
+      "lamb shank",
+      "slow-braised lamb",
+      "meat juices",
+      "sliced onion garnish",
+      "Persian main course plate"
+    ]
   },
   {
     "id": "polo-lubia-polo-plate",
@@ -5452,11 +5591,30 @@
     "tags_fa": [
       "پلو",
       "برنج",
-      "لوبیا پلو"
+      "لوبیا پلو",
+      "برنج مخلوط ایرانی",
+      "لوبیا سبز خردشده",
+      "گوشت چرخ‌کرده",
+      "گوجه‌فرنگی",
+      "برنج زعفرانی و گوجه‌ای",
+      "ماست کنار غذا",
+      "کاسه ماست",
+      "سرو در بشقاب"
     ],
     "file": "images/persian-rice-stews/polo-lubia-polo-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Loobia polo",
+      "Persian green bean rice",
+      "chopped green beans",
+      "ground meat",
+      "tomato",
+      "tomato-seasoned rice",
+      "yogurt side dish",
+      "bowl of yogurt",
+      "plated Persian rice dish"
+    ]
   },
   {
     "id": "polo-tahchin-slice",
