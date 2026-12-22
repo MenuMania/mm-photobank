@@ -11200,11 +11200,37 @@
     "tags_fa": [
       "اسموتی",
       "بول",
-      "رژیمی"
+      "رژیمی",
+      "اسموتی بول بری",
+      "کاسه اسموتی میوه‌ای",
+      "اسموتی کاسه‌ای",
+      "پوره توت‌ها",
+      "توت‌فرنگی",
+      "بلوبری",
+      "تمشک",
+      "شاه‌توت",
+      "گرانولا",
+      "برگ نعناع",
+      "تاپینگ میوه تازه",
+      "کاسه سرامیکی"
     ],
     "file": "images/shakes-smoothies-frappe/smoothie-bowl-berry.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "berry smoothie bowl",
+      "fruit smoothie bowl",
+      "smoothie bowl",
+      "blended berry base",
+      "strawberry",
+      "blueberry",
+      "raspberry",
+      "blackberry",
+      "granola",
+      "mint leaves",
+      "fresh fruit toppings",
+      "ceramic bowl"
+    ]
   },
   {
     "id": "frappe-vanilla-glass",
@@ -11212,11 +11238,31 @@
     "category_fa": "شیک، اسموتی و فراپه",
     "tags_fa": [
       "فراپه",
-      "وانیل"
+      "وانیل",
+      "فراپه وانیل",
+      "فراپه شیری",
+      "نوشیدنی سرد وانیلی",
+      "خامه زده‌شده",
+      "تاپینگ خامه",
+      "فوم خامه‌ای",
+      "جام شیشه‌ای بلند",
+      "نوشیدنی دسرگونه",
+      "قهوه یا نوشیدنی فراپه"
     ],
     "file": "images/shakes-smoothies-frappe/frappe-vanilla-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "vanilla frappe",
+      "milky frappe",
+      "cold vanilla drink",
+      "whipped cream",
+      "cream topping",
+      "creamy froth",
+      "tall glass",
+      "dessert-style beverage",
+      "frappe drink"
+    ]
   },
   {
     "id": "frappe-chocolate-glass",
@@ -11224,11 +11270,31 @@
     "category_fa": "شیک، اسموتی و فراپه",
     "tags_fa": [
       "فراپه",
-      "شکلات"
+      "شکلات",
+      "فراپه شکلات",
+      "فراپه شکلاتی",
+      "نوشیدنی سرد شکلاتی",
+      "خامه زده‌شده",
+      "خرده شکلات",
+      "تراشه شکلات",
+      "تاپینگ خامه",
+      "بافت یخی مخلوط‌شده",
+      "جام شیشه‌ای بلند"
     ],
     "file": "images/shakes-smoothies-frappe/frappe-chocolate-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chocolate frappe",
+      "chocolate blended drink",
+      "cold chocolate beverage",
+      "whipped cream",
+      "chocolate pieces",
+      "chocolate shavings",
+      "cream topping",
+      "blended icy texture",
+      "tall glass"
+    ]
   },
   {
     "id": "bubble-tea-milk",
@@ -11236,11 +11302,32 @@
     "category_fa": "شیک، اسموتی و فراپه",
     "tags_fa": [
       "بابل تی",
-      "مروارید"
+      "مروارید",
+      "چای حباب‌دار",
+      "میلک تی",
+      "چای شیری",
+      "مروارید تاپیوکا",
+      "دانه‌های تاپیوکا",
+      "تاپیوکای سیاه",
+      "نی پهن",
+      "لیوان پلاستیکی شفاف",
+      "نوشیدنی سرد شیری"
     ],
     "file": "images/shakes-smoothies-frappe/bubble-tea-milk.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "bubble tea",
+      "boba tea",
+      "milk tea",
+      "milky tea",
+      "tapioca pearls",
+      "boba pearls",
+      "black tapioca pearls",
+      "wide straw",
+      "clear plastic cup",
+      "cold milk tea"
+    ]
   },
   {
     "id": "mocktail-passion-mojito-glass",
@@ -11249,11 +11336,34 @@
     "tags_fa": [
       "موکتل",
       "نوشیدنی سرد",
-      "پشن‌فروت"
+      "پشن‌فروت",
+      "موکتل پشن‌فروت",
+      "موهیتو پشن‌فروت",
+      "نوشیدنی بدون الکل",
+      "دانه‌های پشن‌فروت",
+      "نعناع تازه",
+      "برگ نعناع",
+      "یخ خردشده",
+      "نوشیدنی گازدار",
+      "لیوان بلند شیشه‌ای",
+      "موکتل میوه‌ای"
     ],
     "file": "images/mocktails-cold-drinks/mocktail-passion-mojito-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "passion fruit mocktail",
+      "passion fruit mojito",
+      "non-alcoholic drink",
+      "passion fruit",
+      "passion fruit seeds",
+      "fresh mint",
+      "mint leaves",
+      "crushed ice",
+      "sparkling drink",
+      "tall glass",
+      "fruity mocktail"
+    ]
   },
   {
     "id": "mocktail-pina-colada-glass",
@@ -11263,11 +11373,32 @@
       "موکتل",
       "نوشیدنی سرد",
       "آناناس",
-      "نارگیل"
+      "نارگیل",
+      "موکتل پیناکولادا",
+      "پینا کولادا بدون الکل",
+      "نوشیدنی نارگیل و آناناس",
+      "قاچ آناناس",
+      "گیلاس تزئینی",
+      "نوشیدنی سفید و خامه‌ای",
+      "لیوان هاریکین",
+      "یخ‌زده و مخلوط‌شده",
+      "موکتل استوایی"
     ],
     "file": "images/mocktails-cold-drinks/mocktail-pina-colada-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "virgin pina colada",
+      "non-alcoholic pina colada",
+      "pineapple coconut drink",
+      "pineapple",
+      "pineapple wedge",
+      "maraschino cherry garnish",
+      "creamy white drink",
+      "hurricane glass",
+      "frozen blended drink",
+      "tropical mocktail"
+    ]
   },
   {
     "id": "mocktail-blue-lagoon-glass",
@@ -11276,11 +11407,33 @@
     "tags_fa": [
       "موکتل",
       "نوشیدنی سرد",
-      "آبی"
+      "آبی",
+      "موکتل بلو لاگون",
+      "بلو لاگون بدون الکل",
+      "نوشیدنی آبی",
+      "نوشیدنی لیمویی",
+      "برش لیمو",
+      "یخ قالبی",
+      "نوشیدنی شفاف آبی",
+      "لیوان بلند شیشه‌ای",
+      "موکتل گازدار",
+      "نوشیدنی خنک"
     ],
     "file": "images/mocktails-cold-drinks/mocktail-blue-lagoon-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "blue lagoon mocktail",
+      "non-alcoholic blue lagoon",
+      "blue drink",
+      "lemon drink",
+      "lemon slice",
+      "ice cubes",
+      "clear blue beverage",
+      "tall glass",
+      "sparkling mocktail",
+      "chilled beverage"
+    ]
   },
   {
     "id": "mocktail-sunrise-glass",
@@ -11290,11 +11443,33 @@
       "موکتل",
       "نوشیدنی سرد",
       "پرتقال",
-      "لایه‌ای"
+      "لایه‌ای",
+      "موکتل سان‌رایز",
+      "تکیلا سان‌رایز بدون الکل",
+      "نوشیدنی لایه‌ای",
+      "گرادیان نارنجی و قرمز",
+      "آب پرتقال",
+      "لایه قرمز ته لیوان",
+      "برش پرتقال",
+      "یخ",
+      "لیوان بلند شیشه‌ای",
+      "موکتل مرکباتی"
     ],
     "file": "images/mocktails-cold-drinks/mocktail-sunrise-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "sunrise mocktail",
+      "virgin tequila sunrise style",
+      "layered drink",
+      "orange and red gradient",
+      "orange juice",
+      "red bottom layer",
+      "orange slice garnish",
+      "ice cubes",
+      "tall glass",
+      "citrus mocktail"
+    ]
   },
   {
     "id": "mocktail-watermelon-mint-glass",
