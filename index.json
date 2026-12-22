@@ -21277,11 +21277,29 @@
     "tags_fa": [
       "موکتل",
       "نوشیدنی سرد",
-      "لیموناد"
+      "لیموناد",
+      "لیموناد نعنا",
+      "آب‌لیمو",
+      "برش لیمو",
+      "برگ نعناع تازه",
+      "یخ",
+      "جار شیشه‌ای",
+      "نی شیشه‌ای",
+      "نوشیدنی خنک"
     ],
     "file": "images/mocktails-cold-drinks/mocktail-mint-lemonade-jar.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mint lemonade",
+      "lemon juice",
+      "lemon slices",
+      "fresh mint leaves",
+      "ice cubes",
+      "mason jar",
+      "glass straw",
+      "refreshing drink"
+    ]
   },
   {
     "id": "mocktail-classic-lemonade-jar",
@@ -21290,11 +21308,26 @@
     "tags_fa": [
       "موکتل",
       "نوشیدنی سرد",
-      "لیموناد"
+      "لیموناد",
+      "لیموناد کلاسیک",
+      "آب‌لیمو",
+      "برش لیموترش",
+      "یخ",
+      "جار دسته‌دار",
+      "نی شیشه‌ای"
     ],
     "file": "images/mocktails-cold-drinks/mocktail-classic-lemonade-jar.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "classic lemonade",
+      "lemon juice",
+      "lemon slices",
+      "ice cubes",
+      "handled mason jar",
+      "glass straw",
+      "cold beverage"
+    ]
   },
   {
     "id": "mocktail-pink-lemonade-glass",
@@ -21303,11 +21336,27 @@
     "tags_fa": [
       "موکتل",
       "نوشیدنی سرد",
-      "لیموناد"
+      "لیموناد",
+      "پینک لیموناد",
+      "لیموناد صورتی",
+      "تمشک تازه",
+      "برش لیمو",
+      "برگ نعناع",
+      "یخ",
+      "لیوان بلند"
     ],
     "file": "images/mocktails-cold-drinks/mocktail-pink-lemonade-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pink lemonade",
+      "raspberries",
+      "lemon wheel",
+      "mint leaves",
+      "ice cubes",
+      "tall glass",
+      "pink drink"
+    ]
   },
   {
     "id": "mocktail-pink-lemonade-jar",
@@ -21316,11 +21365,26 @@
     "tags_fa": [
       "موکتل",
       "نوشیدنی سرد",
-      "لیموناد"
+      "لیموناد",
+      "پینک لیموناد",
+      "لیموناد صورتی",
+      "برش لیمو",
+      "یخ",
+      "جار شیشه‌ای",
+      "نی صورتی"
     ],
     "file": "images/mocktails-cold-drinks/mocktail-pink-lemonade-jar.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pink lemonade",
+      "pink lemon drink",
+      "lemon slice",
+      "ice cubes",
+      "mason jar",
+      "pink straw",
+      "iced beverage"
+    ]
   },
   {
     "id": "salad-chef-bowl",
@@ -21328,11 +21392,28 @@
     "category_fa": "سالاد و غذای رژیمی",
     "tags_fa": [
       "سالاد",
-      "سالاد سرآشپز"
+      "سالاد سرآشپز",
+      "کاهو",
+      "ژامبون ورقه‌ای",
+      "تخم‌مرغ آب‌پز",
+      "خیار",
+      "گوجه‌فرنگی",
+      "پنیر خلالی",
+      "کاسه سالاد"
     ],
     "file": "images/salads-light-meals/salad-chef-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chef salad",
+      "lettuce",
+      "sliced ham",
+      "hard-boiled egg",
+      "cucumber",
+      "tomato",
+      "shredded cheese",
+      "salad bowl"
+    ]
   },
   {
     "id": "salad-quinoa-bowl",
@@ -21340,11 +21421,28 @@
     "category_fa": "سالاد و غذای رژیمی",
     "tags_fa": [
       "سالاد",
-      "سالاد کینوا"
+      "سالاد کینوا",
+      "دانه کینوا",
+      "آووکادو",
+      "خیار",
+      "گوجه‌فرنگی",
+      "پیاز قرمز",
+      "نخود",
+      "سبزی تازه"
     ],
     "file": "images/salads-light-meals/salad-quinoa-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "quinoa salad",
+      "quinoa grains",
+      "avocado",
+      "cucumber",
+      "tomato",
+      "red onion",
+      "chickpeas",
+      "fresh herbs"
+    ]
   },
   {
     "id": "salad-tuna-bowl",
@@ -21352,11 +21450,28 @@
     "category_fa": "سالاد و غذای رژیمی",
     "tags_fa": [
       "سالاد",
-      "سالاد تن ماهی"
+      "سالاد تن ماهی",
+      "تن ماهی",
+      "کاهو و سبزیجات",
+      "زیتون سبز",
+      "زیتون سیاه",
+      "گوجه‌فرنگی",
+      "سالاد مدیترانه‌ای",
+      "کاسه سرامیکی"
     ],
     "file": "images/salads-light-meals/salad-tuna-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tuna salad",
+      "flaked tuna",
+      "leafy greens",
+      "green olives",
+      "black olives",
+      "tomato",
+      "Mediterranean salad",
+      "ceramic bowl"
+    ]
   },
   {
     "id": "salad-fruit-bowl",
@@ -21364,11 +21479,30 @@
     "category_fa": "سالاد و غذای رژیمی",
     "tags_fa": [
       "سالاد",
-      "سالاد میوه"
+      "سالاد میوه",
+      "توت‌فرنگی",
+      "کیوی",
+      "طالبی",
+      "انگور سبز",
+      "تمشک",
+      "بلوبری",
+      "میوه خردشده",
+      "کاسه سرامیکی"
     ],
     "file": "images/salads-light-meals/salad-fruit-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fruit salad",
+      "strawberries",
+      "kiwi",
+      "cantaloupe",
+      "green grapes",
+      "raspberries",
+      "blueberries",
+      "chopped fruit",
+      "ceramic bowl"
+    ]
   },
   {
     "id": "diet-bowl-chicken",
@@ -21376,11 +21510,29 @@
     "category_fa": "سالاد و غذای رژیمی",
     "tags_fa": [
       "رژیمی",
-      "بول"
+      "بول",
+      "بول مرغ گریل‌شده",
+      "سینه مرغ ورقه‌ای",
+      "برنج پخته",
+      "بروکلی",
+      "کدو سبز",
+      "هویج",
+      "غذای سالم",
+      "کاسه پروتئینی"
     ],
     "file": "images/salads-light-meals/diet-bowl-chicken.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "grilled chicken bowl",
+      "sliced chicken breast",
+      "cooked rice",
+      "broccoli",
+      "zucchini",
+      "carrot",
+      "healthy meal",
+      "protein bowl"
+    ]
   },
   {
     "id": "snack-fries-wedges",
@@ -21389,11 +21541,25 @@
     "tags_fa": [
       "پیش‌غذا",
       "اسنک",
-      "سیب‌زمینی سرخ‌کرده"
+      "سیب‌زمینی سرخ‌کرده",
+      "سیب‌زمینی ودجز",
+      "قاچ سیب‌زمینی تنوری",
+      "سیب‌زمینی ادویه‌دار",
+      "سس دیپ سفید",
+      "سیب‌زمینی سرخ‌شده",
+      "پیش‌غذای فست‌فود"
     ],
     "file": "images/western-appetizers-snacks/snack-fries-wedges.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "potato wedges",
+      "seasoned potato wedges",
+      "thick-cut potatoes",
+      "white dipping sauce",
+      "fried potatoes",
+      "fast food side"
+    ]
   },
   {
     "id": "snack-fries-bacon",
@@ -21402,11 +21568,27 @@
     "tags_fa": [
       "پیش‌غذا",
       "اسنک",
-      "سیب‌زمینی سرخ‌کرده"
+      "سیب‌زمینی سرخ‌کرده",
+      "سیب‌زمینی سرخ‌کرده با بیکن",
+      "سیب‌زمینی خلالی",
+      "بیکن خردشده",
+      "پنیر ذوب‌شده",
+      "سس پنیر",
+      "سیب‌زمینی پنیری",
+      "ظرف سرو"
     ],
     "file": "images/western-appetizers-snacks/snack-fries-bacon.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "bacon cheese fries",
+      "thin-cut fries",
+      "crispy bacon bits",
+      "melted cheese",
+      "cheese sauce",
+      "loaded fries",
+      "serving tray"
+    ]
   },
   {
     "id": "snack-garlic-bread-cheese",
@@ -21415,11 +21597,29 @@
     "tags_fa": [
       "پیش‌غذا",
       "اسنک",
-      "نان سیر"
+      "نان سیر",
+      "نان سیر پنیری",
+      "نان تست برشته",
+      "پنیر کش‌دار",
+      "پنیر ذوب‌شده",
+      "سیر",
+      "سبزی خشک",
+      "نان پنیری",
+      "بشقاب سرو"
     ],
     "file": "images/western-appetizers-snacks/snack-garlic-bread-cheese.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cheesy garlic bread",
+      "toasted bread slices",
+      "melted cheese",
+      "stretchy cheese",
+      "garlic",
+      "dried herbs",
+      "cheese toast",
+      "serving plate"
+    ]
   },
   {
     "id": "snack-mozzarella-sticks-plate",
@@ -21428,11 +21628,25 @@
     "tags_fa": [
       "پیش‌غذا",
       "اسنک",
-      "استیک پنیر سوخاری"
+      "استیک پنیر سوخاری",
+      "موزارلا استیک",
+      "پنیر موزارلا سوخاری",
+      "پنیر کش‌دار",
+      "پودر سوخاری",
+      "سس گوجه‌فرنگی",
+      "چوب‌های پنیر سرخ‌شده"
     ],
     "file": "images/western-appetizers-snacks/snack-mozzarella-sticks-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mozzarella sticks",
+      "breaded mozzarella",
+      "stretchy cheese",
+      "crispy breadcrumbs",
+      "tomato dipping sauce",
+      "fried cheese sticks"
+    ]
   },
   {
     "id": "snack-mushroom-sokhari-plate",
@@ -21441,11 +21655,25 @@
     "tags_fa": [
       "پیش‌غذا",
       "اسنک",
-      "قارچ سوخاری"
+      "قارچ سوخاری",
+      "قارچ کامل سوخاری",
+      "پودر سوخاری",
+      "روکش ترد",
+      "سس دیپ سفید",
+      "سبزی معطر"
     ],
     "file": "images/western-appetizers-snacks/snack-mushroom-sokhari-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "breaded mushrooms",
+      "whole fried mushrooms",
+      "breadcrumbs",
+      "crispy coating",
+      "white dipping sauce",
+      "fresh herbs",
+      "appetizer"
+    ]
   },
   {
     "id": "snack-samosa-plate",
@@ -21454,11 +21682,27 @@
     "tags_fa": [
       "پیش‌غذا",
       "اسنک",
-      "سمبوسه"
+      "سمبوسه",
+      "سمبوسه مثلثی",
+      "سمبوسه سرخ‌شده",
+      "خمیر ترد",
+      "سس سبز",
+      "سس سبزیجات",
+      "گشنیز خردشده",
+      "پیش‌غذای هندی"
     ],
     "file": "images/western-appetizers-snacks/snack-samosa-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "triangular samosas",
+      "fried samosa",
+      "crispy pastry",
+      "green chutney",
+      "herb sauce",
+      "chopped cilantro",
+      "Indian appetizer"
+    ]
   },
   {
     "id": "snack-pirashki-plate",
@@ -21467,11 +21711,27 @@
     "tags_fa": [
       "پیش‌غذا",
       "اسنک",
-      "پیراشکی"
+      "پیراشکی",
+      "پیراشکی گوشت",
+      "پیراشکی سرخ‌شده",
+      "خمیر طلایی",
+      "گوشت چرخ‌کرده",
+      "مغز گوشتی",
+      "پیراشکی شکم‌پر",
+      "بشقاب سرو"
     ],
     "file": "images/western-appetizers-snacks/snack-pirashki-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "meat piroshki",
+      "fried meat pastry",
+      "golden dough",
+      "ground beef filling",
+      "savory stuffed pastry",
+      "meat-filled buns",
+      "serving plate"
+    ]
   },
   {
     "id": "pack-cola-family-with-ice",
@@ -21479,11 +21739,27 @@
     "category_fa": "نوشیدنی بسته‌بندی",
     "tags_fa": [
       "نوشیدنی",
-      "بسته‌بندی"
+      "بسته‌بندی",
+      "نوشابه کولا",
+      "بطری پلاستیکی بزرگ",
+      "نوشابه تیره",
+      "لیوان یخ",
+      "تکه‌های یخ",
+      "نوشیدنی گازدار",
+      "بطری خانواده"
     ],
     "file": "images/packaged-drinks/pack-cola-family-with-ice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cola soda",
+      "large plastic bottle",
+      "dark soft drink",
+      "glass of ice",
+      "ice cubes",
+      "carbonated beverage",
+      "family-size bottle"
+    ]
   },
   {
     "id": "pack-cola-glass-bottle-with-ice",
@@ -21491,11 +21767,27 @@
     "category_fa": "نوشیدنی بسته‌بندی",
     "tags_fa": [
       "نوشیدنی",
-      "بسته‌بندی"
+      "بسته‌بندی",
+      "نوشابه کولا شیشه‌ای",
+      "بطری شیشه‌ای",
+      "نوشابه تیره",
+      "لیوان یخ",
+      "حباب‌های گازدار",
+      "نوشیدنی سرد",
+      "بطری کلاسیک"
     ],
     "file": "images/packaged-drinks/pack-cola-glass-bottle-with-ice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "glass bottle cola",
+      "glass soda bottle",
+      "dark cola",
+      "glass of ice",
+      "carbonation bubbles",
+      "cold soft drink",
+      "classic bottle"
+    ]
   },
   {
     "id": "pack-doogh-bottle-with-ice",
@@ -21503,11 +21795,27 @@
     "category_fa": "نوشیدنی بسته‌بندی",
     "tags_fa": [
       "نوشیدنی",
-      "بسته‌بندی"
+      "بسته‌بندی",
+      "دوغ",
+      "دوغ سفید",
+      "بطری شیشه‌ای",
+      "لیوان دوغ",
+      "یخ",
+      "نوشیدنی لبنی",
+      "نوشیدنی خنک"
     ],
     "file": "images/packaged-drinks/pack-doogh-bottle-with-ice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "doogh",
+      "Persian yogurt drink",
+      "white cultured drink",
+      "glass bottle",
+      "glass of doogh",
+      "ice cubes",
+      "chilled dairy beverage"
+    ]
   },
   {
     "id": "group-coffee-break",
@@ -21515,11 +21823,29 @@
     "category_fa": "سینی و سرویس گروهی",
     "tags_fa": [
       "گروهی",
-      "سینی"
+      "سینی",
+      "پذیرایی کافی‌بریک",
+      "فنجان قهوه",
+      "قهوه اسپرسو",
+      "کیک لایه‌ای",
+      "دسر خامه‌ای",
+      "سینی چوبی",
+      "پذیرایی گروهی",
+      "جلسه و همایش"
     ],
     "file": "images/platters-group-service/group-coffee-break.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "coffee break catering",
+      "coffee cups",
+      "espresso coffee",
+      "layered cake",
+      "cream dessert",
+      "wooden serving tray",
+      "group refreshments",
+      "meeting catering"
+    ]
   },
   {
     "id": "group-afternoon-tea",
@@ -21527,11 +21853,31 @@
     "category_fa": "سینی و سرویس گروهی",
     "tags_fa": [
       "گروهی",
-      "سینی"
+      "سینی",
+      "پذیرایی عصرانه",
+      "قوری چای",
+      "فنجان چای",
+      "چای سیاه",
+      "شیرینی خشک",
+      "تارت کوچک",
+      "کیک شکلاتی",
+      "سینی پذیرایی",
+      "پذیرایی گروهی"
     ],
     "file": "images/platters-group-service/group-afternoon-tea.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "afternoon tea service",
+      "glass teapot",
+      "tea cups",
+      "black tea",
+      "cookies",
+      "mini tarts",
+      "chocolate cake",
+      "serving tray",
+      "group catering"
+    ]
   },
   {
     "id": "group-yalda",
@@ -21539,11 +21885,31 @@
     "category_fa": "سینی و سرویس گروهی",
     "tags_fa": [
       "گروهی",
-      "سینی"
+      "سینی",
+      "پذیرایی شب یلدا",
+      "هندوانه قاچ‌شده",
+      "انار",
+      "مغز گردو",
+      "پسته",
+      "بادام",
+      "بادام هندی",
+      "آجیل شب یلدا",
+      "سینی میوه و آجیل"
     ],
     "file": "images/platters-group-service/group-yalda.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Yalda night platter",
+      "watermelon wedges",
+      "pomegranate",
+      "walnuts",
+      "pistachios",
+      "almonds",
+      "cashews",
+      "Yalda nuts",
+      "fruit and nut platter"
+    ]
   },
   {
     "id": "group-nowruz",
@@ -21551,11 +21917,29 @@
     "category_fa": "سینی و سرویس گروهی",
     "tags_fa": [
       "گروهی",
-      "سینی"
+      "سینی",
+      "پذیرایی نوروز",
+      "سبزی پلو",
+      "ماهی",
+      "کوکو سبزی",
+      "تربچه",
+      "سبزی تازه",
+      "سینی غذای ایرانی",
+      "غذای مناسبتی"
     ],
     "file": "images/platters-group-service/group-nowruz.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Nowruz feast",
+      "herbed rice",
+      "fish",
+      "kuku sabzi",
+      "radishes",
+      "fresh herbs",
+      "Persian festive meal",
+      "holiday food platter"
+    ]
   },
   {
     "id": "group-birthday",
@@ -21563,11 +21947,27 @@
     "category_fa": "سینی و سرویس گروهی",
     "tags_fa": [
       "گروهی",
-      "سینی"
+      "سینی",
+      "کیک تولد",
+      "کیک خامه‌ای",
+      "شمع تولد روشن",
+      "فندق خردشده",
+      "روکش خامه سفید",
+      "کیک جشن",
+      "پذیرایی تولد"
     ],
     "file": "images/platters-group-service/group-birthday.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "birthday cake",
+      "cream cake",
+      "lit birthday candles",
+      "chopped hazelnuts",
+      "white frosting",
+      "celebration cake",
+      "birthday catering"
+    ]
   },
   {
     "id": "group-catering",
