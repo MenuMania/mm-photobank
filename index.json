@@ -2633,11 +2633,33 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "دمنوش",
-      "به‌لیمو"
+      "به‌لیمو",
+      "دمنوش به‌لیمو",
+      "برگ‌های به‌لیمو",
+      "برگ سبز باریک",
+      "قوری شیشه‌ای",
+      "قوری روی وارمر",
+      "وارمر شمعی",
+      "نیمه لیموترش",
+      "برش لیمو",
+      "برگ‌های تازه",
+      "دمنوش روشن"
     ],
     "file": "images/tea-herbal-infusions/herbal-lemon-verbena-teapot.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "lemon verbena tea",
+      "lemon verbena leaves",
+      "slender green leaves",
+      "glass teapot",
+      "teapot on warmer",
+      "candle tea warmer",
+      "lemon half",
+      "lemon slices",
+      "fresh green leaves",
+      "light herbal infusion"
+    ]
   },
   {
     "id": "herbal-hibiscus-teapot",
@@ -2645,11 +2667,27 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "دمنوش",
-      "چای ترش"
+      "چای ترش",
+      "دمنوش چای ترش",
+      "گل ختمی قرمز",
+      "گل‌های خشک چای ترش",
+      "قوری شیشه‌ای دردار",
+      "دمنوش قرمز تیره",
+      "چای گیاهی قرمز",
+      "سرو در قوری"
     ],
     "file": "images/tea-herbal-infusions/herbal-hibiscus-teapot.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "hibiscus tea",
+      "dried hibiscus flowers",
+      "dried red petals",
+      "lidded glass teapot",
+      "deep red infusion",
+      "red herbal tea",
+      "teapot service"
+    ]
   },
   {
     "id": "hot-chocolate-plain",
@@ -2657,11 +2695,28 @@
     "category_fa": "نوشیدنی گرم بدون قهوه",
     "tags_fa": [
       "هات چاکلت",
-      "شکلات"
+      "شکلات",
+      "شکلات داغ",
+      "نوشیدنی شکلاتی",
+      "شیر و شکلات",
+      "فنجان سرامیکی دسته‌دار",
+      "فنجان کرم‌رنگ",
+      "سطح کف‌آلود",
+      "سرو تک‌فنجان"
     ],
     "file": "images/hot-noncoffee-drinks/hot-chocolate-plain.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "hot chocolate",
+      "hot cocoa drink",
+      "chocolate beverage",
+      "milk and chocolate",
+      "handled ceramic mug",
+      "cream-colored mug",
+      "light frothy surface",
+      "single mug serving"
+    ]
   },
   {
     "id": "hot-milk-honey-glass",
@@ -2669,11 +2724,29 @@
     "category_fa": "نوشیدنی گرم بدون قهوه",
     "tags_fa": [
       "شیر",
-      "عسل"
+      "عسل",
+      "شیر عسل گرم",
+      "شیر داغ",
+      "عسل طبیعی",
+      "ریختن عسل",
+      "جریان عسل",
+      "فوم شیر",
+      "لیوان شیشه‌ای دسته‌دار",
+      "نوشیدنی شیری گرم"
     ],
     "file": "images/hot-noncoffee-drinks/hot-milk-honey-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "warm honey milk",
+      "hot milk",
+      "honey",
+      "honey being poured",
+      "stream of honey",
+      "milk foam",
+      "handled glass mug",
+      "warm milk drink"
+    ]
   },
   {
     "id": "hot-matcha-latte-cup",
@@ -2681,11 +2754,29 @@
     "category_fa": "نوشیدنی گرم بدون قهوه",
     "tags_fa": [
       "ماچا",
-      "لاته"
+      "لاته",
+      "ماچا لاته",
+      "چای سبز ماچا",
+      "پودر ماچا",
+      "شیر",
+      "فوم شیر",
+      "لاته آرت",
+      "طرح چرخشی روی فوم",
+      "فنجان سرامیکی"
     ],
     "file": "images/hot-noncoffee-drinks/hot-matcha-latte-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "matcha latte",
+      "Japanese matcha green tea",
+      "matcha powder",
+      "milk",
+      "milk foam",
+      "latte art",
+      "swirl foam pattern",
+      "ceramic cup"
+    ]
   },
   {
     "id": "iced-latte-layered",
@@ -2693,11 +2784,30 @@
     "category_fa": "قهوه سرد و آیس",
     "tags_fa": [
       "قهوه سرد",
-      "لاته"
+      "لاته",
+      "آیس لاته",
+      "اسپرسو و شیر",
+      "لایه قهوه",
+      "لایه شیر",
+      "یخ قالبی",
+      "لیوان بلند شیشه‌ای",
+      "نوشیدنی دو رنگ",
+      "مرز محو لایه‌ها"
     ],
     "file": "images/iced-coffee/iced-latte-layered.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "iced latte",
+      "iced coffee",
+      "espresso and milk",
+      "coffee layer",
+      "milk layer",
+      "ice cubes",
+      "tall clear glass",
+      "two-tone drink",
+      "marbled layered effect"
+    ]
   },
   {
     "id": "iced-mocha-cream",
@@ -2705,11 +2815,31 @@
     "category_fa": "قهوه سرد و آیس",
     "tags_fa": [
       "قهوه سرد",
-      "موکا"
+      "موکا",
+      "آیس موکا",
+      "قهوه سرد شکلاتی",
+      "شکلات",
+      "سس شکلات",
+      "خامه فرم‌گرفته",
+      "خامه روی نوشیدنی",
+      "یخ قالبی",
+      "لیوان بلند",
+      "پودر یا خرده شکلات"
     ],
     "file": "images/iced-coffee/iced-mocha-cream.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "iced mocha",
+      "chocolate iced coffee",
+      "chocolate",
+      "chocolate sauce",
+      "whipped cream",
+      "whipped cream topping",
+      "ice cubes",
+      "tall glass",
+      "chocolate shavings"
+    ]
   },
   {
     "id": "iced-caramel-macchiato-glass",
@@ -2717,11 +2847,30 @@
     "category_fa": "قهوه سرد و آیس",
     "tags_fa": [
       "قهوه سرد",
-      "کارامل"
+      "کارامل",
+      "آیس کارامل ماکیاتو",
+      "اسپرسو",
+      "شیر سرد",
+      "لایه‌های شیر و قهوه",
+      "یخ قالبی",
+      "سس کارامل",
+      "رگه‌های کارامل روی لیوان",
+      "لیوان بلند شیشه‌ای"
     ],
     "file": "images/iced-coffee/iced-caramel-macchiato-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "iced caramel macchiato",
+      "iced coffee",
+      "espresso",
+      "cold milk",
+      "layered milk and coffee",
+      "ice cubes",
+      "caramel sauce",
+      "caramel drizzle on glass",
+      "tall clear glass"
+    ]
   },
   {
     "id": "cold-brew-glass",
