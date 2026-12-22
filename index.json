@@ -7923,11 +7923,34 @@
     "tags_fa": [
       "پیش‌غذا",
       "اسنک",
-      "سیب‌زمینی سرخ‌کرده"
+      "سیب‌زمینی سرخ‌کرده",
+      "سیب‌زمینی خلالی",
+      "پنیر ذوب‌شده",
+      "قارچ ورقه‌ای",
+      "قارچ",
+      "پنیر و قارچ",
+      "اسنک پنیری",
+      "پیش‌غذای داغ",
+      "بشقاب سرو",
+      "غذای فست‌فودی",
+      "سیب‌زمینی با تاپینگ"
     ],
     "file": "images/western-appetizers-snacks/snack-fries-cheese.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "French fries",
+      "potato fries",
+      "melted cheese",
+      "sliced mushrooms",
+      "mushrooms",
+      "cheese and mushroom fries",
+      "loaded fries",
+      "hot appetizer",
+      "plated snack",
+      "fast food",
+      "topped fries"
+    ]
   },
   {
     "id": "pack-cola-can-with-ice",
@@ -7935,11 +7958,33 @@
     "category_fa": "نوشیدنی بسته‌بندی",
     "tags_fa": [
       "نوشیدنی",
-      "بسته‌بندی"
+      "بسته‌بندی",
+      "نوشابه کولا",
+      "نوشابه قوطی",
+      "قوطی نوشیدنی",
+      "نوشیدنی گازدار",
+      "نوشیدنی سرد",
+      "یخ",
+      "لیوان یخ",
+      "قوطی خنک",
+      "قطرات شبنم",
+      "سرو نوشابه با یخ"
     ],
     "file": "images/packaged-drinks/pack-cola-can-with-ice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cola",
+      "cola can",
+      "canned soft drink",
+      "carbonated drink",
+      "cold beverage",
+      "ice cubes",
+      "glass of ice",
+      "chilled can",
+      "condensation droplets",
+      "cola served with ice"
+    ]
   },
   {
     "id": "pack-orange-soda-can-with-ice",
@@ -7947,11 +7992,34 @@
     "category_fa": "نوشیدنی بسته‌بندی",
     "tags_fa": [
       "نوشیدنی",
-      "بسته‌بندی"
+      "بسته‌بندی",
+      "نوشابه پرتقالی",
+      "نوشابه قوطی",
+      "قوطی نارنجی",
+      "نوشیدنی گازدار",
+      "نوشیدنی سرد",
+      "یخ",
+      "لیوان یخ",
+      "قوطی خنک",
+      "قطرات شبنم",
+      "سرو نوشیدنی با یخ"
     ],
     "file": "images/packaged-drinks/pack-orange-soda-can-with-ice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "orange soda",
+      "orange soft drink",
+      "canned soda",
+      "orange can",
+      "carbonated beverage",
+      "cold drink",
+      "ice cubes",
+      "glass of ice",
+      "chilled can",
+      "condensation droplets",
+      "soda served with ice"
+    ]
   },
   {
     "id": "pack-lemon-soda-can-with-ice",
@@ -7959,11 +8027,34 @@
     "category_fa": "نوشیدنی بسته‌بندی",
     "tags_fa": [
       "نوشیدنی",
-      "بسته‌بندی"
+      "بسته‌بندی",
+      "نوشابه لیمویی",
+      "نوشابه قوطی",
+      "قوطی نقره‌ای",
+      "نوشیدنی گازدار",
+      "نوشیدنی سرد",
+      "یخ",
+      "لیوان یخ",
+      "قوطی خنک",
+      "قطرات شبنم",
+      "سرو نوشیدنی با یخ"
     ],
     "file": "images/packaged-drinks/pack-lemon-soda-can-with-ice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "lemon soda",
+      "lemon-lime soft drink",
+      "canned soda",
+      "silver can",
+      "carbonated beverage",
+      "cold drink",
+      "ice cubes",
+      "glass of ice",
+      "chilled can",
+      "condensation droplets",
+      "soda served with ice"
+    ]
   },
   {
     "id": "pack-water-small-with-ice",
@@ -7971,11 +8062,33 @@
     "category_fa": "نوشیدنی بسته‌بندی",
     "tags_fa": [
       "نوشیدنی",
-      "بسته‌بندی"
+      "بسته‌بندی",
+      "آب معدنی",
+      "بطری آب کوچک",
+      "آب بسته‌بندی",
+      "بطری پلاستیکی",
+      "آب آشامیدنی",
+      "نوشیدنی بدون گاز",
+      "آب خنک",
+      "یخ",
+      "لیوان یخ",
+      "سرو آب با یخ"
     ],
     "file": "images/packaged-drinks/pack-water-small-with-ice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "bottled water",
+      "small water bottle",
+      "packaged water",
+      "plastic bottle",
+      "drinking water",
+      "still water",
+      "cold water",
+      "ice cubes",
+      "glass of ice",
+      "water served with ice"
+    ]
   },
   {
     "id": "pack-delester-with-ice",
@@ -7983,11 +8096,33 @@
     "category_fa": "نوشیدنی بسته‌بندی",
     "tags_fa": [
       "نوشیدنی",
-      "بسته‌بندی"
+      "بسته‌بندی",
+      "ماءالشعیر",
+      "نوشیدنی مالت",
+      "نوشیدنی قوطی",
+      "قوطی فلزی",
+      "نوشیدنی سرد",
+      "یخ",
+      "لیوان یخ",
+      "قوطی خنک",
+      "قطرات شبنم",
+      "سرو نوشیدنی با یخ"
     ],
     "file": "images/packaged-drinks/pack-delester-with-ice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "malt beverage",
+      "non-alcoholic malt drink",
+      "canned malt drink",
+      "metal can",
+      "cold beverage",
+      "ice cubes",
+      "glass of ice",
+      "chilled can",
+      "condensation droplets",
+      "malt drink served with ice"
+    ]
   },
   {
     "id": "group-iftar",
@@ -7995,11 +8130,37 @@
     "category_fa": "سینی و سرویس گروهی",
     "tags_fa": [
       "گروهی",
-      "سینی"
+      "سینی",
+      "سرویس افطاری",
+      "پذیرایی افطار",
+      "خرما",
+      "زولبیا",
+      "چای ایرانی",
+      "آش سبزی",
+      "سوپ سبزرنگ",
+      "کاسه آش",
+      "شیرینی سنتی",
+      "سینی پذیرایی",
+      "پذیرایی گروهی",
+      "غذای ماه رمضان"
     ],
     "file": "images/platters-group-service/group-iftar.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "iftar spread",
+      "Ramadan meal",
+      "dates",
+      "jalebi",
+      "Persian tea",
+      "herb soup",
+      "green soup",
+      "bowl of soup",
+      "traditional sweets",
+      "shared serving",
+      "group meal",
+      "Ramadan food"
+    ]
   },
   {
     "id": "hookah-service-with-fruit",
@@ -8008,11 +8169,43 @@
     "tags_fa": [
       "قلیون",
       "میوه",
-      "سرویس"
+      "سرویس",
+      "قلیان",
+      "سرویس قلیان",
+      "تنباکو",
+      "سری قلیان",
+      "زغال",
+      "بدنه قلیان",
+      "شلنگ قلیان",
+      "میوه تازه",
+      "بشقاب میوه",
+      "هندوانه",
+      "کیوی",
+      "انگور",
+      "خربزه",
+      "سیب",
+      "سرویس کنار قلیان"
     ],
     "file": "images/hookah-service/hookah-service-with-fruit.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "hookah",
+      "shisha service",
+      "tobacco bowl",
+      "hookah head",
+      "charcoal",
+      "hookah stem",
+      "hookah hose",
+      "fresh fruit",
+      "fruit plate",
+      "watermelon",
+      "kiwi",
+      "grapes",
+      "melon",
+      "apple",
+      "fruit served with hookah"
+    ]
   },
   {
     "id": "coffee-americano-takeaway",
