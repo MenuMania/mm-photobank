@@ -11737,11 +11737,31 @@
     "category_fa": "آبمیوه، معجون و شربت سنتی",
     "tags_fa": [
       "بستنی سنتی",
-      "شیک"
+      "شیک",
+      "شیک اکبرمشتی",
+      "بستنی وانیلی یا سنتی",
+      "نوشیدنی غلیظ و شیری",
+      "خامه فرم‌گرفته",
+      "پسته خردشده",
+      "رشته زعفران",
+      "تزئین پسته و خامه",
+      "لیوان پایه‌دار بلند",
+      "نوشیدنی بستنی"
     ],
     "file": "images/juices-traditional-syrups/akbar-mashti-shake-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Akbar Mashti shake",
+      "Persian ice cream shake",
+      "thick creamy drink",
+      "whipped cream topping",
+      "crushed pistachios",
+      "saffron threads",
+      "pistachio and cream garnish",
+      "tall footed glass",
+      "ice cream beverage"
+    ]
   },
   {
     "id": "sharbat-bidmeshk-glass",
@@ -11750,11 +11770,29 @@
     "tags_fa": [
       "شربت",
       "سنتی",
-      "بیدمشک"
+      "بیدمشک",
+      "شربت بیدمشک",
+      "نوشیدنی سنتی ایرانی",
+      "شربت گل‌دار",
+      "رنگ صورتی بسیار روشن",
+      "یخ قالبی",
+      "گل‌های ریز برای تزئین",
+      "لیوان کوتاه شیشه‌ای",
+      "نوشیدنی خنک"
     ],
     "file": "images/juices-traditional-syrups/sharbat-bidmeshk-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "bidmeshk cordial",
+      "Persian traditional sharbat",
+      "floral syrup drink",
+      "very pale pink beverage",
+      "ice cubes",
+      "small flower garnish",
+      "short glass",
+      "chilled drink"
+    ]
   },
   {
     "id": "sharbat-rose-glass",
@@ -11763,11 +11801,29 @@
     "tags_fa": [
       "شربت",
       "سنتی",
-      "گلاب"
+      "گلاب",
+      "شربت گلاب",
+      "شربت گل محمدی",
+      "نوشیدنی سنتی ایرانی",
+      "نوشیدنی صورتی",
+      "گلبرگ گل سرخ",
+      "یخ قالبی",
+      "لیوان کوتاه شیشه‌ای",
+      "تزئین گلبرگ"
     ],
     "file": "images/juices-traditional-syrups/sharbat-rose-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "rosewater sharbat",
+      "rose cordial drink",
+      "Persian traditional drink",
+      "pink beverage",
+      "rose petals",
+      "ice cubes",
+      "short glass",
+      "rose petal garnish"
+    ]
   },
   {
     "id": "sharbat-saffron-glass",
@@ -11776,11 +11832,29 @@
     "tags_fa": [
       "شربت",
       "سنتی",
-      "زعفران"
+      "زعفران",
+      "شربت زعفران",
+      "نوشیدنی زعفرانی",
+      "شربت سنتی ایرانی",
+      "رنگ طلایی زعفرانی",
+      "رشته زعفران",
+      "یخ قالبی",
+      "لیوان گرد شیشه‌ای",
+      "نوشیدنی خنک"
     ],
     "file": "images/juices-traditional-syrups/sharbat-saffron-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "saffron sharbat",
+      "saffron drink",
+      "Persian traditional cordial",
+      "golden saffron color",
+      "saffron threads",
+      "ice cubes",
+      "round glass",
+      "chilled beverage"
+    ]
   },
   {
     "id": "sharbat-sour-cherry-glass",
@@ -11789,11 +11863,29 @@
     "tags_fa": [
       "شربت",
       "سنتی",
-      "آلبالو"
+      "آلبالو",
+      "شربت آلبالو",
+      "نوشیدنی آلبالو",
+      "شربت قرمز تیره",
+      "نوشیدنی سنتی",
+      "یخ قالبی",
+      "لیوان کوتاه شیشه‌ای",
+      "نوشیدنی خنک",
+      "رنگ قرمز یاقوتی"
     ],
     "file": "images/juices-traditional-syrups/sharbat-sour-cherry-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "sour cherry sharbat",
+      "sour cherry drink",
+      "deep red cordial",
+      "traditional Persian drink",
+      "ice cubes",
+      "short glass",
+      "chilled beverage",
+      "ruby red drink"
+    ]
   },
   {
     "id": "sharbat-lemon-glass",
@@ -11802,11 +11894,29 @@
     "tags_fa": [
       "شربت",
       "سنتی",
-      "لیمو"
+      "لیمو",
+      "شربت آبلیمو",
+      "نوشیدنی لیمویی",
+      "شربت لیموترش",
+      "رنگ زرد کم‌رنگ",
+      "برش لیمو برای تزئین",
+      "یخ قالبی",
+      "لیوان بلند شیشه‌ای",
+      "نوشیدنی خنک"
     ],
     "file": "images/juices-traditional-syrups/sharbat-lemon-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "lemon sharbat",
+      "lemonade-style drink",
+      "lemon cordial",
+      "pale yellow beverage",
+      "lemon wheel garnish",
+      "ice cubes",
+      "tall glass",
+      "cold drink"
+    ]
   },
   {
     "id": "doogh-pitcher",
@@ -11814,11 +11924,31 @@
     "category_fa": "آبمیوه، معجون و شربت سنتی",
     "tags_fa": [
       "دوغ",
-      "لبنیات"
+      "لبنیات",
+      "دوغ پارچی",
+      "دوغ سنتی",
+      "نوشیدنی ماستی",
+      "نوشیدنی سفید",
+      "پارچ شیشه‌ای دسته‌دار",
+      "یخ قالبی",
+      "برگ نعنا تازه",
+      "کف روی نوشیدنی",
+      "سرو خانوادگی"
     ],
     "file": "images/juices-traditional-syrups/doogh-pitcher.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "doogh pitcher",
+      "Persian yogurt drink",
+      "savory yogurt beverage",
+      "white drink",
+      "handled glass pitcher",
+      "ice cubes",
+      "fresh mint leaves",
+      "foamy surface",
+      "shareable pitcher serving"
+    ]
   },
   {
     "id": "icecream-saffron-bowl",
@@ -11826,11 +11956,29 @@
     "category_fa": "بستنی و فالوده",
     "tags_fa": [
       "بستنی سنتی",
-      "زعفران"
+      "زعفران",
+      "بستنی سنتی زعفرانی",
+      "بستنی زعفرانی",
+      "سه اسکوپ بستنی",
+      "پسته خردشده",
+      "رنگ زرد زعفرانی",
+      "کاسه سرامیکی",
+      "دسر سرد",
+      "تزئین پسته"
     ],
     "file": "images/ice-cream-faloodeh/icecream-saffron-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian saffron ice cream",
+      "saffron ice cream",
+      "three ice cream scoops",
+      "crushed pistachios",
+      "golden yellow color",
+      "ceramic bowl",
+      "frozen dessert",
+      "pistachio topping"
+    ]
   },
   {
     "id": "icecream-akbar-mashti-bowl",
