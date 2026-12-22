@@ -4700,11 +4700,28 @@
     "category_fa": "صبحانه",
     "tags_fa": [
       "عدسی",
-      "صبحانه"
+      "صبحانه",
+      "خوراک عدس",
+      "عدس پخته",
+      "بافت غلیظ و دانه‌دار",
+      "نعناع خشک",
+      "پودر نعناع روی عدسی",
+      "نان سنتی کنار غذا",
+      "کاسه سرامیکی"
     ],
     "file": "images/breakfast/bf-adasi-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "adasi",
+      "Persian lentil stew",
+      "cooked lentils",
+      "thick lentil texture",
+      "dried mint",
+      "mint garnish on lentils",
+      "traditional bread on the side",
+      "ceramic bowl"
+    ]
   },
   {
     "id": "bf-halim-bowl-sugar",
@@ -4712,11 +4729,28 @@
     "category_fa": "صبحانه",
     "tags_fa": [
       "حلیم",
-      "صبحانه"
+      "صبحانه",
+      "حلیم گندم",
+      "بافت کش‌دار و غلیظ",
+      "شکر روی حلیم",
+      "دارچین آسیاب‌شده",
+      "کره روی حلیم",
+      "کاسه سرامیکی",
+      "صبحانه سنتی ایرانی"
     ],
     "file": "images/breakfast/bf-halim-bowl-sugar.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Halim",
+      "Persian wheat porridge",
+      "thick stretchy texture",
+      "sugar topping",
+      "ground cinnamon",
+      "butter pat on top",
+      "ceramic bowl",
+      "traditional Iranian breakfast"
+    ]
   },
   {
     "id": "bf-kalepache-full",
@@ -4724,11 +4758,31 @@
     "category_fa": "صبحانه",
     "tags_fa": [
       "کله‌پاچه",
-      "صبحانه"
+      "صبحانه",
+      "کله گوسفند",
+      "زبان گوسفند",
+      "مغز گوسفند",
+      "پاچه گوسفند",
+      "آبگوشت کله‌پاچه",
+      "قاچ لیموترش",
+      "سینی فلزی سرو",
+      "صبحانه سنتی"
     ],
     "file": "images/breakfast/bf-kalepache-full.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "kaleh pacheh",
+      "Persian sheep head and trotters",
+      "sheep head",
+      "sheep tongue",
+      "sheep brain",
+      "sheep trotters",
+      "lamb head broth",
+      "lemon wedges",
+      "metal serving tray",
+      "traditional breakfast dish"
+    ]
   },
   {
     "id": "kebab-koobideh-khorak-2",
@@ -4736,11 +4790,29 @@
     "category_fa": "کباب و چلوکباب",
     "tags_fa": [
       "کباب",
-      "کوبیده"
+      "کوبیده",
+      "خوراک کباب کوبیده",
+      "دو سیخ کباب کوبیده",
+      "گوشت چرخ‌کرده گریل‌شده",
+      "نان تخت زیر کباب",
+      "گوجه کبابی",
+      "پیاز قرمز خلالی",
+      "کباب بدون برنج",
+      "بشقاب خوراک"
     ],
     "file": "images/kebab-chelowkebab/kebab-koobideh-khorak-2.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "koobideh kebab meal",
+      "two koobideh skewers",
+      "grilled minced meat",
+      "flatbread under kebab",
+      "grilled tomato",
+      "sliced red onion",
+      "kebab without rice",
+      "plated kebab meal"
+    ]
   },
   {
     "id": "kebab-koobideh-single",
@@ -4748,11 +4820,25 @@
     "category_fa": "کباب و چلوکباب",
     "tags_fa": [
       "کباب",
-      "کوبیده"
+      "کوبیده",
+      "کباب کوبیده تک‌سیخ",
+      "یک سیخ کوبیده",
+      "گوشت چرخ‌کرده گریل‌شده",
+      "کباب ایرانی",
+      "رد گریل روی گوشت",
+      "سرو ساده در بشقاب"
     ],
     "file": "images/kebab-chelowkebab/kebab-koobideh-single.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "single koobideh skewer",
+      "one minced meat kebab",
+      "grilled minced meat",
+      "Persian kebab",
+      "grill marks on kebab",
+      "simple plated serving"
+    ]
   },
   {
     "id": "kebab-joojeh-bone",
@@ -4761,11 +4847,27 @@
     "tags_fa": [
       "کباب",
       "جوجه",
-      "مرغ"
+      "مرغ",
+      "جوجه کباب با استخوان",
+      "تکه مرغ با استخوان",
+      "مرغ مزه‌دارشده",
+      "مرغ گریل‌شده",
+      "پوست برشته مرغ",
+      "رد زغال و گریل",
+      "سرو تک‌تکه در بشقاب"
     ],
     "file": "images/kebab-chelowkebab/kebab-joojeh-bone.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "bone-in joojeh kebab",
+      "bone-in chicken piece",
+      "marinated chicken",
+      "grilled chicken",
+      "browned chicken skin",
+      "char and grill marks",
+      "single plated chicken portion"
+    ]
   },
   {
     "id": "kebab-joojeh-khorak",
@@ -4774,11 +4876,31 @@
     "tags_fa": [
       "کباب",
       "جوجه",
-      "مرغ"
+      "مرغ",
+      "خوراک جوجه کباب",
+      "تکه‌های جوجه کباب",
+      "مرغ مکعبی گریل‌شده",
+      "مرغ مزه‌دارشده",
+      "نان تخت ایرانی",
+      "گوجه کبابی",
+      "جعفری خردشده",
+      "رد گریل روی مرغ",
+      "بشقاب خوراک بدون برنج"
     ],
     "file": "images/kebab-chelowkebab/kebab-joojeh-khorak.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "joojeh kebab plate",
+      "grilled chicken chunks",
+      "cubed grilled chicken",
+      "marinated chicken",
+      "Persian flatbread",
+      "grilled tomato",
+      "chopped parsley",
+      "grill marks on chicken",
+      "kebab meal without rice"
+    ]
   },
   {
     "id": "kebab-barg-chelo",
@@ -4786,11 +4908,31 @@
     "category_fa": "کباب و چلوکباب",
     "tags_fa": [
       "کباب",
-      "برگ"
+      "برگ",
+      "چلو کباب برگ",
+      "کباب برگ گریل‌شده",
+      "دو تکه کباب برگ",
+      "فیله یا ورقه گوشت گریل‌شده",
+      "چلو سفید",
+      "برنج زعفرانی",
+      "گوجه کبابی",
+      "بشقاب چلوکباب",
+      "رد گریل روی گوشت"
     ],
     "file": "images/kebab-chelowkebab/kebab-barg-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chelo kebab barg",
+      "grilled kebab barg",
+      "two strips of barg kebab",
+      "grilled sliced beef",
+      "steamed white rice",
+      "saffron rice",
+      "grilled tomato",
+      "Persian chelo kebab plate",
+      "grill marks on meat"
+    ]
   },
   {
     "id": "kebab-soltani-chelo",
