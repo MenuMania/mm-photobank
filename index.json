@@ -19244,11 +19244,29 @@
     "category_fa": "غذای آسیایی",
     "tags_fa": [
       "آسیایی",
-      "رامن"
+      "رامن",
+      "کاسه رامن",
+      "نودل ژاپنی",
+      "آبگوشت رامن",
+      "تخم‌مرغ نیم‌پز",
+      "گوشت برش‌خورده",
+      "پیازچه خردشده",
+      "سبزی برگ‌دار",
+      "سوپ نودل"
     ],
     "file": "images/asian-food/asian-ramen-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "ramen bowl",
+      "Japanese noodles",
+      "ramen broth",
+      "soft boiled egg",
+      "sliced meat",
+      "chopped scallions",
+      "leafy greens",
+      "noodle soup"
+    ]
   },
   {
     "id": "asian-sweet-sour-rice",
@@ -19256,11 +19274,27 @@
     "category_fa": "غذای آسیایی",
     "tags_fa": [
       "آسیایی",
-      "مرغ سوییت اند ساور"
+      "مرغ سوییت اند ساور",
+      "مرغ ترش و شیرین",
+      "مرغ سوخاری سس‌دار",
+      "سس قرمز شیرین و ترش",
+      "فلفل دلمه‌ای رنگی",
+      "تکه‌های آناناس",
+      "برنج سفید",
+      "غذای آسیایی با برنج"
     ],
     "file": "images/asian-food/asian-sweet-sour-rice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "sweet and sour chicken",
+      "crispy sauced chicken",
+      "red sweet sour sauce",
+      "bell pepper pieces",
+      "pineapple chunks",
+      "white rice",
+      "Asian chicken rice plate"
+    ]
   },
   {
     "id": "asian-fried-rice-bowl",
@@ -19268,11 +19302,29 @@
     "category_fa": "غذای آسیایی",
     "tags_fa": [
       "آسیایی",
-      "برنج سرخ‌شده آسیایی"
+      "برنج سرخ‌شده آسیایی",
+      "برنج سرخ‌شده",
+      "برنج تفت‌داده آسیایی",
+      "تخم‌مرغ هم‌زده",
+      "هویج خردشده",
+      "نخودفرنگی",
+      "پیازچه",
+      "کاسه برنج",
+      "غذای آسیایی"
     ],
     "file": "images/asian-food/asian-fried-rice-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fried rice",
+      "Asian stir fried rice",
+      "scrambled egg",
+      "diced carrots",
+      "green peas",
+      "scallions",
+      "rice bowl",
+      "Asian rice dish"
+    ]
   },
   {
     "id": "asian-dumpling-plate",
@@ -19280,11 +19332,29 @@
     "category_fa": "غذای آسیایی",
     "tags_fa": [
       "آسیایی",
-      "دامپلینگ (گیوزا)"
+      "دامپلینگ (گیوزا)",
+      "دامپلینگ گیوزا",
+      "گیوزای سرخ‌شده",
+      "دامپلینگ ژاپنی",
+      "خمیر شکم‌پر",
+      "لبه برشته دامپلینگ",
+      "سس دیپ تیره",
+      "پیازچه خردشده",
+      "پیش‌غذای آسیایی"
     ],
     "file": "images/asian-food/asian-dumpling-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "gyoza dumplings",
+      "pan fried dumplings",
+      "Japanese dumplings",
+      "filled dough parcels",
+      "crispy dumpling bottoms",
+      "dark dipping sauce",
+      "chopped scallions",
+      "Asian appetizer"
+    ]
   },
   {
     "id": "asian-korean-chicken-plate",
@@ -19292,11 +19362,29 @@
     "category_fa": "غذای آسیایی",
     "tags_fa": [
       "آسیایی",
-      "مرغ کره‌ای"
+      "مرغ کره‌ای",
+      "مرغ سوخاری کره‌ای",
+      "مرغ کره‌ای تند",
+      "بال و تکه مرغ سس‌دار",
+      "سس قرمز کره‌ای",
+      "کنجد سفید",
+      "مرغ لعاب‌دار",
+      "ترب سفید خردشده",
+      "بشقاب مرغ آسیایی"
     ],
     "file": "images/asian-food/asian-korean-chicken-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Korean fried chicken",
+      "Korean spicy chicken",
+      "saucy chicken pieces",
+      "red Korean glaze",
+      "white sesame seeds",
+      "glazed fried chicken",
+      "diced white radish",
+      "Asian chicken plate"
+    ]
   },
   {
     "id": "salad-caesar-sokhari",
@@ -19304,11 +19392,29 @@
     "category_fa": "سالاد و غذای رژیمی",
     "tags_fa": [
       "سالاد",
-      "سالاد سزار"
+      "سالاد سزار",
+      "سالاد سزار مرغ سوخاری",
+      "سالاد کاهو",
+      "فیله مرغ سوخاری",
+      "مرغ سوخاری نواری",
+      "پنیر پارمزان ورقه‌ای",
+      "نان کروتان",
+      "سس سزار",
+      "سالاد با مرغ"
     ],
     "file": "images/salads-light-meals/salad-caesar-sokhari.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "crispy chicken Caesar salad",
+      "lettuce salad",
+      "breaded chicken strips",
+      "fried chicken tenders",
+      "parmesan shavings",
+      "croutons",
+      "Caesar dressing",
+      "chicken salad"
+    ]
   },
   {
     "id": "salad-greek-bowl",
@@ -19316,11 +19422,30 @@
     "category_fa": "سالاد و غذای رژیمی",
     "tags_fa": [
       "سالاد",
-      "سالاد یونانی"
+      "سالاد یونانی",
+      "سالاد خیار و گوجه",
+      "پنیر فتا مکعبی",
+      "زیتون سیاه",
+      "پیاز قرمز خلالی",
+      "خیار خردشده",
+      "گوجه‌فرنگی",
+      "سبزیجات تازه",
+      "سالاد مدیترانه‌ای"
     ],
     "file": "images/salads-light-meals/salad-greek-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Greek salad",
+      "cucumber tomato salad",
+      "cubed feta cheese",
+      "black olives",
+      "sliced red onion",
+      "chopped cucumber",
+      "tomatoes",
+      "fresh vegetables",
+      "Mediterranean salad"
+    ]
   },
   {
     "id": "coffee-espresso-ristretto",
@@ -19328,11 +19453,26 @@
     "category_fa": "قهوه گرم",
     "tags_fa": [
       "قهوه",
-      "اسپرسو"
+      "اسپرسو",
+      "اسپرسو ریسترتو",
+      "قهوه ریسترتو",
+      "اسپرسو کوتاه",
+      "قهوه غلیظ",
+      "کرمای قهوه",
+      "فنجان اسپرسو",
+      "قهوه سیاه"
     ],
     "file": "images/hot-coffee/coffee-espresso-ristretto.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "ristretto espresso",
+      "short espresso",
+      "concentrated coffee",
+      "espresso crema",
+      "espresso cup",
+      "black coffee"
+    ]
   },
   {
     "id": "coffee-espresso-lungo",
@@ -19340,11 +19480,26 @@
     "category_fa": "قهوه گرم",
     "tags_fa": [
       "قهوه",
-      "اسپرسو"
+      "اسپرسو",
+      "اسپرسو لانگو",
+      "لانگو",
+      "اسپرسو بلند",
+      "قهوه سیاه",
+      "کرمای قهوه",
+      "فنجان قهوه",
+      "اسپرسو با حجم بیشتر"
     ],
     "file": "images/hot-coffee/coffee-espresso-lungo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "lungo espresso",
+      "long espresso",
+      "black coffee",
+      "coffee crema",
+      "espresso cup",
+      "long shot coffee"
+    ]
   },
   {
     "id": "coffee-latte-flavored-vanilla",
@@ -19353,11 +19508,27 @@
     "tags_fa": [
       "قهوه",
       "لاته",
-      "شیر"
+      "شیر",
+      "لاته وانیلی",
+      "کافه لاته",
+      "قهوه با شیر بخارداده",
+      "فوم شیر",
+      "لاته آرت",
+      "طرح قلب و برگ روی قهوه",
+      "فنجان سرامیکی"
     ],
     "file": "images/hot-coffee/coffee-latte-flavored-vanilla.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "vanilla latte",
+      "cafe latte",
+      "espresso with steamed milk",
+      "milk foam",
+      "latte art",
+      "heart leaf coffee art",
+      "ceramic coffee cup"
+    ]
   },
   {
     "id": "coffee-latte-flavored-hazelnut",
@@ -19366,11 +19537,27 @@
     "tags_fa": [
       "قهوه",
       "لاته",
-      "شیر"
+      "شیر",
+      "لاته فندق",
+      "کافه لاته فندقی",
+      "قهوه با شیر",
+      "فوم شیر",
+      "لاته آرت",
+      "فندق کامل",
+      "فنجان قهوه"
     ],
     "file": "images/hot-coffee/coffee-latte-flavored-hazelnut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "hazelnut latte",
+      "hazelnut flavored coffee",
+      "espresso with milk",
+      "milk foam",
+      "latte art",
+      "whole hazelnuts",
+      "coffee cup"
+    ]
   },
   {
     "id": "coffee-flat-white-glass",
@@ -19378,11 +19565,25 @@
     "category_fa": "قهوه گرم",
     "tags_fa": [
       "قهوه",
-      "فلت وایت"
+      "فلت وایت",
+      "قهوه فلت وایت",
+      "اسپرسو با شیر",
+      "شیر میکروفوم",
+      "قهوه شیری",
+      "فنجان شیشه‌ای",
+      "لایه فوم شیر"
     ],
     "file": "images/hot-coffee/coffee-flat-white-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "flat white coffee",
+      "espresso with milk",
+      "microfoam milk",
+      "milky coffee",
+      "glass coffee cup",
+      "thin milk foam"
+    ]
   },
   {
     "id": "coffee-mocha-white",
@@ -19391,11 +19592,29 @@
     "tags_fa": [
       "قهوه",
       "موکا",
-      "شکلات"
+      "شکلات",
+      "وایت موکا",
+      "موکا سفید",
+      "قهوه شکلاتی",
+      "قهوه با خامه فرم‌گرفته",
+      "خامه زده‌شده",
+      "سس شکلات",
+      "فنجان موکا",
+      "نوشیدنی قهوه گرم"
     ],
     "file": "images/hot-coffee/coffee-mocha-white.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "white mocha",
+      "white chocolate mocha",
+      "chocolate coffee",
+      "coffee with whipped cream",
+      "whipped cream topping",
+      "chocolate drizzle",
+      "mocha cup",
+      "hot coffee drink"
+    ]
   },
   {
     "id": "coffee-nescafe-3in1",
@@ -19404,11 +19623,27 @@
     "tags_fa": [
       "قهوه",
       "نسکافه",
-      "فوری"
+      "فوری",
+      "نسکافه سه در یک",
+      "کافی میکس",
+      "قهوه فوری",
+      "قهوه فوری با شیر و شکر",
+      "ماگ قهوه",
+      "بخار نوشیدنی گرم",
+      "ساشه کافی میکس"
     ],
     "file": "images/hot-coffee/coffee-nescafe-3in1.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "three in one instant coffee",
+      "coffee mix",
+      "instant coffee",
+      "instant coffee with creamer and sugar",
+      "coffee mug",
+      "steaming hot drink",
+      "coffee mix sachet"
+    ]
   },
   {
     "id": "coffee-irish-free-glass",
@@ -19416,11 +19651,29 @@
     "category_fa": "قهوه گرم",
     "tags_fa": [
       "قهوه",
-      "خامه"
+      "خامه",
+      "قهوه با خامه",
+      "قهوه خامه‌دار",
+      "نوشیدنی قهوه لایه‌ای",
+      "قهوه تیره",
+      "خامه فرم‌گرفته",
+      "پودر کاکائو",
+      "گیلاس پایه‌دار",
+      "قهوه دسر"
     ],
     "file": "images/hot-coffee/coffee-irish-free-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "coffee with cream",
+      "cream topped coffee",
+      "layered coffee drink",
+      "dark coffee",
+      "whipped cream",
+      "cocoa powder dusting",
+      "stemmed glass",
+      "dessert coffee"
+    ]
   },
   {
     "id": "coffee-saffron-latte-glass",
@@ -19429,11 +19682,27 @@
     "tags_fa": [
       "قهوه",
       "زعفران",
-      "لاته"
+      "لاته",
+      "لاته زعفرانی",
+      "قهوه زعفرانی",
+      "نوشیدنی زرد زعفرانی",
+      "شیر کف‌دار",
+      "رشته زعفران",
+      "لاته با شیر",
+      "لیوان شیشه‌ای"
     ],
     "file": "images/hot-coffee/coffee-saffron-latte-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "saffron latte",
+      "saffron coffee",
+      "golden saffron drink",
+      "foamed milk",
+      "saffron threads",
+      "milk latte",
+      "glass coffee"
+    ]
   },
   {
     "id": "coffee-cardamom-cup",
@@ -19441,11 +19710,27 @@
     "category_fa": "قهوه گرم",
     "tags_fa": [
       "قهوه",
-      "هل"
+      "هل",
+      "قهوه هل",
+      "قهوه معطر هل",
+      "قهوه شیری ادویه‌ای",
+      "دانه هل سبز",
+      "هل روی فوم",
+      "فنجان قهوه",
+      "نوشیدنی گرم"
     ],
     "file": "images/hot-coffee/coffee-cardamom-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cardamom coffee",
+      "spiced cardamom coffee",
+      "spiced milky coffee",
+      "green cardamom pods",
+      "cardamom garnish",
+      "coffee cup",
+      "hot beverage"
+    ]
   },
   {
     "id": "coffee-cup-sizes-trio",
@@ -19454,11 +19739,27 @@
     "tags_fa": [
       "قهوه",
       "سایز",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "سایز لیوان قهوه",
+      "سه اندازه قهوه",
+      "لیوان کاغذی قهوه",
+      "کوچک متوسط بزرگ",
+      "ظرف بیرون‌بر",
+      "مقایسه اندازه لیوان",
+      "سه ماگ یک‌بارمصرف"
     ],
     "file": "images/hot-coffee/coffee-cup-sizes-trio.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "coffee cup sizes",
+      "three coffee sizes",
+      "paper coffee cups",
+      "small medium large",
+      "takeaway cups",
+      "cup size comparison",
+      "three disposable cups"
+    ]
   },
   {
     "id": "brew-chemex-served",
@@ -19467,11 +19768,28 @@
     "tags_fa": [
       "قهوه",
       "دمی",
-      "کمکس"
+      "کمکس",
+      "قهوه دمی کمکس",
+      "قهوه پوراور",
+      "دم‌آوری دستی قهوه",
+      "فیلتر کاغذی قهوه",
+      "قهوه سیاه دمی",
+      "سرور شیشه‌ای",
+      "فنجان سرو قهوه"
     ],
     "file": "images/brewed-specialty-coffee/brew-chemex-served.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Chemex coffee",
+      "Chemex pour over",
+      "pour over coffee",
+      "manual coffee brewing",
+      "paper coffee filter",
+      "black brewed coffee",
+      "glass coffee carafe",
+      "coffee serving cups"
+    ]
   },
   {
     "id": "brew-french-press-tray",
@@ -19479,11 +19797,29 @@
     "category_fa": "قهوه دمی و تخصصی",
     "tags_fa": [
       "قهوه",
-      "فرنچ پرس"
+      "فرنچ پرس",
+      "قهوه فرنچ پرس",
+      "فرنچ پرس شیشه‌ای",
+      "قهوه دمی",
+      "قهوه سیاه",
+      "دستگاه پرس قهوه",
+      "سینی سرو چوبی",
+      "بیسکویت کنار قهوه",
+      "قهوه و شیرینی"
     ],
     "file": "images/brewed-specialty-coffee/brew-french-press-tray.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "French press coffee",
+      "glass French press",
+      "brewed coffee",
+      "black coffee",
+      "coffee plunger",
+      "wooden serving tray",
+      "cookie with coffee",
+      "coffee and biscuit"
+    ]
   },
   {
     "id": "brew-siphon-device",
@@ -19491,11 +19827,27 @@
     "category_fa": "قهوه دمی و تخصصی",
     "tags_fa": [
       "قهوه",
-      "سایفون"
+      "سایفون",
+      "قهوه سایفون",
+      "قهوه سیفون",
+      "دستگاه دم‌آوری سایفون",
+      "قهوه خلأ",
+      "قهوه دمی تخصصی",
+      "مخزن شیشه‌ای دوقسمتی",
+      "دم‌آوری قهوه با حرارت"
     ],
     "file": "images/brewed-specialty-coffee/brew-siphon-device.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "siphon coffee",
+      "vacuum coffee maker",
+      "siphon brewing device",
+      "vacuum brewed coffee",
+      "specialty brewed coffee",
+      "two chamber glass brewer",
+      "heat brewed coffee"
+    ]
   },
   {
     "id": "brew-aeropress-device",
@@ -19503,11 +19855,27 @@
     "category_fa": "قهوه دمی و تخصصی",
     "tags_fa": [
       "قهوه",
-      "ایروپرس"
+      "ایروپرس",
+      "قهوه ایروپرس",
+      "دستگاه ایروپرس",
+      "دم‌آوری قهوه با فشار",
+      "قهوه دمی دستی",
+      "پرس قهوه استوانه‌ای",
+      "فنجان قهوه",
+      "ابزار دم‌آوری قهوه"
     ],
     "file": "images/brewed-specialty-coffee/brew-aeropress-device.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "AeroPress coffee",
+      "AeroPress brewer",
+      "pressure brewed coffee",
+      "manual coffee brewing",
+      "cylindrical coffee press",
+      "coffee mug",
+      "coffee brewing equipment"
+    ]
   },
   {
     "id": "brew-beans-cup-beans",
@@ -19516,11 +19884,26 @@
     "tags_fa": [
       "قهوه",
       "دانه",
-      "بسته"
+      "بسته",
+      "دانه قهوه",
+      "دانه‌های قهوه برشته",
+      "قهوه رست‌شده",
+      "دانه قهوه کامل",
+      "دانه قهوه قهوه‌ای",
+      "کاسه دانه قهوه",
+      "مواد اولیه قهوه"
     ],
     "file": "images/brewed-specialty-coffee/brew-beans-cup-beans.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "coffee beans",
+      "roasted coffee beans",
+      "whole coffee beans",
+      "dark brown coffee beans",
+      "coffee bean bowl",
+      "coffee ingredient"
+    ]
   },
   {
     "id": "tea-black-mug",
@@ -19528,11 +19911,27 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "چای",
-      "چای ایرانی"
+      "چای ایرانی",
+      "چای سیاه",
+      "چای کیسه‌ای",
+      "چای دم‌کرده",
+      "ماگ چای",
+      "تی‌بگ داخل فنجان",
+      "نوشیدنی گرم",
+      "چای پررنگ"
     ],
     "file": "images/tea-herbal-infusions/tea-black-mug.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "black tea",
+      "tea bag",
+      "brewed tea",
+      "tea mug",
+      "tea bag in cup",
+      "hot beverage",
+      "strong black tea"
+    ]
   },
   {
     "id": "tea-green-mint",
