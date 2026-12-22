@@ -27152,7 +27152,17 @@
     ],
     "file": "images/pizza/pizza-shrimp-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "shrimp pizza slice",
+      "seafood pizza",
+      "prawns",
+      "melted mozzarella",
+      "tomato sauce",
+      "stretchy cheese",
+      "thin pizza crust",
+      "close-up food photography"
+    ]
   },
   {
     "id": "pizza-special-slice",
@@ -27164,7 +27174,18 @@
     ],
     "file": "images/pizza/pizza-special-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "special pizza slice",
+      "mixed topping pizza",
+      "ground meat",
+      "mushrooms",
+      "black olives",
+      "red onion",
+      "bell peppers",
+      "melted cheese",
+      "thick crust"
+    ]
   },
   {
     "id": "pizza-sizes-family",
@@ -27176,7 +27197,17 @@
     ],
     "file": "images/pizza/pizza-sizes-family.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "whole family size pizza",
+      "large round pizza",
+      "tomato slices",
+      "green bell pepper",
+      "red onion",
+      "ground meat topping",
+      "melted cheese",
+      "wooden serving board"
+    ]
   },
   {
     "id": "stromboli-chicken",
@@ -27188,7 +27219,16 @@
     ],
     "file": "images/pizza/stromboli-chicken.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken stromboli",
+      "stuffed baked bread",
+      "chicken filling",
+      "melted cheese",
+      "tomato sauce",
+      "golden pastry crust",
+      "sliced stuffed roll"
+    ]
   },
   {
     "id": "calzone-plate",
@@ -27199,7 +27239,17 @@
     ],
     "file": "images/pizza/calzone-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "calzone",
+      "folded pizza",
+      "stuffed pizza pocket",
+      "melted cheese",
+      "tomato sauce",
+      "herb seasoning",
+      "baked golden crust",
+      "Italian savory pastry"
+    ]
   },
   {
     "id": "burger-classic-cut",
@@ -27211,7 +27261,18 @@
     ],
     "file": "images/burgers-fried/burger-classic-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "classic beef burger",
+      "cut burger halves",
+      "grilled beef patty",
+      "lettuce",
+      "tomato slices",
+      "red onion",
+      "burger bun",
+      "melted cheese",
+      "mayonnaise sauce"
+    ]
   },
   {
     "id": "burger-cheese-cut",
@@ -27223,7 +27284,17 @@
     ],
     "file": "images/burgers-fried/burger-cheese-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cheeseburger",
+      "cut burger",
+      "beef patty",
+      "melted cheddar cheese",
+      "lettuce",
+      "tomato slices",
+      "burger bun",
+      "stacked halves"
+    ]
   },
   {
     "id": "burger-double-cut",
@@ -27235,7 +27306,18 @@
     ],
     "file": "images/burgers-fried/burger-double-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "double cheeseburger",
+      "two beef patties",
+      "cut burger halves",
+      "double layer burger",
+      "melted cheese",
+      "lettuce",
+      "tomato",
+      "pickles",
+      "burger sauce"
+    ]
   },
   {
     "id": "burger-mushroom-cut",
@@ -27247,7 +27329,17 @@
     ],
     "file": "images/burgers-fried/burger-mushroom-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mushroom burger",
+      "beef patty",
+      "sautéed mushrooms",
+      "melted cheese",
+      "cut burger halves",
+      "lettuce",
+      "burger bun",
+      "mushroom topping"
+    ]
   },
   {
     "id": "burger-chicken-cut",
@@ -27259,7 +27351,17 @@
     ],
     "file": "images/burgers-fried/burger-chicken-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken burger",
+      "grilled chicken breast",
+      "cut sandwich halves",
+      "melted cheese",
+      "lettuce",
+      "tomato slices",
+      "burger bun",
+      "creamy sauce"
+    ]
   },
   {
     "id": "burger-crispy-chicken-cut",
@@ -27271,7 +27373,18 @@
     ],
     "file": "images/burgers-fried/burger-crispy-chicken-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "crispy chicken burger",
+      "breaded fried chicken",
+      "crunchy coating",
+      "cut burger halves",
+      "sesame seed bun",
+      "lettuce",
+      "tomato",
+      "pickles",
+      "mayonnaise"
+    ]
   },
   {
     "id": "burger-fresh-cut",
@@ -27283,7 +27396,18 @@
     ],
     "file": "images/burgers-fried/burger-fresh-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fresh beef burger",
+      "homemade style burger",
+      "beef patty",
+      "cut burger halves",
+      "melted cheese",
+      "lettuce",
+      "tomato slices",
+      "burger bun",
+      "burger sauce"
+    ]
   },
   {
     "id": "burger-egg-plain",
@@ -27295,7 +27419,16 @@
     ],
     "file": "images/burgers-fried/burger-egg-plain.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "egg burger",
+      "fried egg",
+      "beef patty",
+      "melted cheese",
+      "runny egg yolk",
+      "burger bun",
+      "cheeseburger"
+    ]
   },
   {
     "id": "burger-egg-fries",
@@ -27307,7 +27440,17 @@
     ],
     "file": "images/burgers-fried/burger-egg-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "egg burger meal",
+      "fried egg",
+      "beef burger",
+      "french fries",
+      "tomato",
+      "lettuce",
+      "dipping sauce",
+      "combo plate"
+    ]
   },
   {
     "id": "burger-vegetarian-plain",
@@ -27319,7 +27462,18 @@
     ],
     "file": "images/burgers-fried/burger-vegetarian-plain.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "vegetarian burger",
+      "plant based patty",
+      "veggie burger",
+      "lettuce",
+      "tomato slices",
+      "red onion",
+      "arugula",
+      "melted cheese",
+      "burger bun"
+    ]
   },
   {
     "id": "burger-vegetarian-fries",
@@ -27331,7 +27485,17 @@
     ],
     "file": "images/burgers-fried/burger-vegetarian-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "vegetarian burger meal",
+      "plant based burger patty",
+      "french fries",
+      "lettuce",
+      "tomato",
+      "melted cheese",
+      "dipping sauce",
+      "sesame seed bun"
+    ]
   },
   {
     "id": "burger-combo-kids",
@@ -27343,7 +27507,17 @@
     ],
     "file": "images/burgers-fried/burger-combo-kids.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "kids burger meal",
+      "small cheeseburger",
+      "french fries",
+      "sesame seed bun",
+      "lettuce",
+      "cheddar cheese",
+      "takeaway food tray",
+      "children's menu"
+    ]
   },
   {
     "id": "fried-sokhari-spicy",
@@ -27356,7 +27530,17 @@
     ],
     "file": "images/burgers-fried/fried-sokhari-spicy.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "spicy fried chicken",
+      "crispy chicken pieces",
+      "breaded chicken",
+      "red chili peppers",
+      "hot chicken",
+      "crunchy coating",
+      "fresh herb garnish",
+      "fried chicken platter"
+    ]
   },
   {
     "id": "fried-wings-fried-bbq",
@@ -27369,7 +27553,16 @@
     ],
     "file": "images/burgers-fried/fried-wings-fried-bbq.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "barbecue chicken wings",
+      "fried chicken wings",
+      "sticky BBQ glaze",
+      "glazed chicken",
+      "crispy wing skin",
+      "barbecue sauce",
+      "chicken appetizer"
+    ]
   },
   {
     "id": "fried-popcorn-cup",
@@ -27382,7 +27575,16 @@
     ],
     "file": "images/burgers-fried/fried-popcorn-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken popcorn",
+      "popcorn chicken",
+      "bite sized fried chicken",
+      "crispy breaded chicken",
+      "chicken nuggets",
+      "paper serving cup",
+      "golden fried bites"
+    ]
   },
   {
     "id": "sandwich-kalbas-fries",
@@ -27394,7 +27596,18 @@
     ],
     "file": "images/sandwiches/sandwich-kalbas-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cold cut sandwich",
+      "sausage sandwich",
+      "sliced luncheon meat",
+      "white bread roll",
+      "lettuce",
+      "tomato",
+      "french fries",
+      "soft drink cup",
+      "sandwich combo"
+    ]
   },
   {
     "id": "sandwich-jambon-cut",
@@ -27406,7 +27619,16 @@
     ],
     "file": "images/sandwiches/sandwich-jambon-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "ham sandwich",
+      "sliced ham",
+      "white sandwich bread",
+      "cut sandwich halves",
+      "lettuce",
+      "mayonnaise",
+      "layered deli sandwich"
+    ]
   },
   {
     "id": "sandwich-hotdog-fries",
@@ -27419,7 +27641,17 @@
     ],
     "file": "images/sandwiches/sandwich-hotdog-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "hot dog meal",
+      "frankfurter sausage",
+      "hot dog bun",
+      "mustard",
+      "ketchup",
+      "french fries",
+      "soft drink cup",
+      "combo platter"
+    ]
   },
   {
     "id": "sandwich-hotdog-cheese-cut",
@@ -27432,7 +27664,16 @@
     ],
     "file": "images/sandwiches/sandwich-hotdog-cheese-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cheese hot dog",
+      "hot dog sandwich",
+      "sausage pieces",
+      "melted cheese",
+      "stuffed bread roll",
+      "cut sandwich halves",
+      "baked savory sandwich"
+    ]
   },
   {
     "id": "sandwich-hotdog-mexican-baguette",
