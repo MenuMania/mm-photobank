@@ -6412,11 +6412,29 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "پیتزا",
-      "گوشت و قارچ"
+      "گوشت و قارچ",
+      "پیتزا گوشت و قارچ",
+      "پیتزای کامل گرد",
+      "گوشت چرخ‌کرده پخته",
+      "قارچ ورقه‌ای",
+      "پنیر موزارلا",
+      "سس گوجه‌فرنگی",
+      "خمیر تنوری",
+      "تخته چوبی سرو"
     ],
     "file": "images/pizza/pizza-beef-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "beef and mushroom pizza",
+      "whole round pizza",
+      "cooked ground beef",
+      "sliced mushrooms",
+      "mozzarella cheese",
+      "tomato sauce",
+      "oven-baked crust",
+      "wooden pizza board"
+    ]
   },
   {
     "id": "pizza-beef-slice",
@@ -6424,11 +6442,31 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "پیتزا",
-      "گوشت و قارچ"
+      "گوشت و قارچ",
+      "اسلایس پیتزا گوشت و قارچ",
+      "برش مثلثی پیتزا",
+      "گوشت چرخ‌کرده",
+      "قارچ ورقه‌ای",
+      "پنیر کش‌دار",
+      "موزارلای ذوب‌شده",
+      "سس گوجه‌فرنگی",
+      "لبه برشته",
+      "برش بلندشده پیتزا"
     ],
     "file": "images/pizza/pizza-beef-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "beef and mushroom pizza slice",
+      "triangular pizza slice",
+      "ground beef topping",
+      "sliced mushrooms",
+      "cheese pull",
+      "melted mozzarella",
+      "tomato sauce",
+      "browned crust",
+      "lifted pizza slice"
+    ]
   },
   {
     "id": "pizza-vegetable-whole",
@@ -6436,11 +6474,37 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "پیتزا",
-      "سبزیجات"
+      "سبزیجات",
+      "پیتزای سبزیجات",
+      "پیتزای گیاهی",
+      "پیتزای کامل گرد",
+      "کدو سبز حلقه‌ای",
+      "بروکلی",
+      "اسفناج تازه",
+      "فلفل دلمه‌ای رنگی",
+      "قارچ ورقه‌ای",
+      "زیتون سیاه",
+      "پیاز قرمز",
+      "پنیر موزارلا",
+      "سس گوجه‌فرنگی"
     ],
     "file": "images/pizza/pizza-vegetable-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "vegetable pizza",
+      "vegetarian pizza",
+      "whole round pizza",
+      "zucchini slices",
+      "broccoli florets",
+      "fresh spinach",
+      "colored bell peppers",
+      "sliced mushrooms",
+      "black olives",
+      "red onion",
+      "mozzarella cheese",
+      "tomato sauce"
+    ]
   },
   {
     "id": "pizza-vegetable-slice",
@@ -6448,11 +6512,33 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "پیتزا",
-      "سبزیجات"
+      "سبزیجات",
+      "اسلایس پیتزا سبزیجات",
+      "برش مثلثی پیتزا",
+      "کدو سبز",
+      "قارچ ورقه‌ای",
+      "فلفل دلمه‌ای سبز و قرمز",
+      "زیتون سیاه حلقه‌ای",
+      "پنیر موزارلا",
+      "پنیر کش‌دار",
+      "سس گوجه‌فرنگی",
+      "برش بلندشده پیتزا"
     ],
     "file": "images/pizza/pizza-vegetable-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "vegetable pizza slice",
+      "triangular pizza slice",
+      "zucchini",
+      "sliced mushrooms",
+      "green and red bell peppers",
+      "black olive rings",
+      "mozzarella cheese",
+      "cheese pull",
+      "tomato sauce",
+      "lifted pizza slice"
+    ]
   },
   {
     "id": "pizza-chicken-alfredo-whole",
@@ -10450,11 +10536,29 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "پیتزا",
-      "مرغ باربیکیو"
+      "مرغ باربیکیو",
+      "پیتزا مرغ باربیکیو",
+      "پیتزای کامل گرد",
+      "تکه‌های مرغ گریل‌شده",
+      "سس باربیکیو",
+      "روکش براق سس",
+      "پنیر ذوب‌شده",
+      "خمیر برشته",
+      "تخته چوبی سرو"
     ],
     "file": "images/pizza/pizza-bbq-chicken-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "BBQ chicken pizza",
+      "whole round pizza",
+      "grilled chicken pieces",
+      "barbecue sauce",
+      "glossy sauce coating",
+      "melted cheese",
+      "browned pizza crust",
+      "wooden pizza board"
+    ]
   },
   {
     "id": "pizza-hot-mexican-whole",
@@ -15576,11 +15680,31 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "پیتزا",
-      "چهار پنیر"
+      "چهار پنیر",
+      "پیتزا چهار پنیر",
+      "پیتزای سفید",
+      "پیتزای کامل گرد",
+      "ترکیب پنیرهای مختلف",
+      "پنیر موزارلا",
+      "پنیر سفید خردشده",
+      "سطح پوشیده از پنیر",
+      "لبه طلایی برشته",
+      "تخته چوبی سرو"
     ],
     "file": "images/pizza/pizza-four-cheese-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "four cheese pizza",
+      "white pizza",
+      "whole round pizza",
+      "mixed cheese topping",
+      "mozzarella cheese",
+      "crumbled white cheese",
+      "cheese-covered surface",
+      "golden browned crust",
+      "wooden pizza board"
+    ]
   },
   {
     "id": "pizza-four-cheese-slice",
