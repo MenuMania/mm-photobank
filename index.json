@@ -18560,11 +18560,29 @@
     "category_fa": "جگرکی و کباب سیخی",
     "tags_fa": [
       "جگرکی",
-      "جگرپیچ"
+      "جگرپیچ",
+      "جگرپیچ کبابی",
+      "جگر پیچیده در دنبه",
+      "سیخ جگرپیچ",
+      "گوجه کبابی",
+      "نان لواش",
+      "پیاز خلالی",
+      "ریحان تازه",
+      "بشقاب کباب"
     ],
     "file": "images/jigar-kebab-skewers/jegar-jegar-pich-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "grilled liver wrap",
+      "liver wrapped in fat",
+      "jegar pich skewer",
+      "charred tomato",
+      "flatbread",
+      "sliced onion",
+      "fresh basil",
+      "kebab plate"
+    ]
   },
   {
     "id": "jegar-mix-bread",
@@ -18572,11 +18590,27 @@
     "category_fa": "جگرکی و کباب سیخی",
     "tags_fa": [
       "جگرکی",
-      "میکس"
+      "میکس",
+      "جگرکی مخلوط",
+      "سیخ جگر و گوشت",
+      "تکه‌های کبابی",
+      "فلفل سبز کبابی",
+      "نان لواش",
+      "کباب روی نان",
+      "غذای زغالی"
     ],
     "file": "images/jigar-kebab-skewers/jegar-mix-bread.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mixed liver kebab",
+      "mixed offal skewers",
+      "grilled meat cubes",
+      "grilled green pepper",
+      "lavash flatbread",
+      "kebab on flatbread",
+      "charcoal grilled food"
+    ]
   },
   {
     "id": "jegar-mushroom-skewer",
@@ -18584,11 +18618,27 @@
     "category_fa": "جگرکی و کباب سیخی",
     "tags_fa": [
       "قارچ",
-      "کبابی"
+      "کبابی",
+      "قارچ کبابی",
+      "سیخ قارچ",
+      "قارچ کامل گریل‌شده",
+      "قارچ قهوه‌ای",
+      "رد گریل",
+      "پیش‌غذای گیاهی",
+      "بشقاب قارچ"
     ],
     "file": "images/jigar-kebab-skewers/jegar-mushroom-skewer.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "grilled mushrooms",
+      "mushroom skewers",
+      "whole grilled mushrooms",
+      "brown mushrooms",
+      "char marks",
+      "vegetarian side dish",
+      "mushroom plate"
+    ]
   },
   {
     "id": "jegar-rib-plate",
@@ -18596,11 +18646,27 @@
     "category_fa": "جگرکی و کباب سیخی",
     "tags_fa": [
       "دنده",
-      "گوسفندی"
+      "گوسفندی",
+      "دنده کبابی",
+      "دنده گوسفندی",
+      "دنده با استخوان",
+      "گوشت گریل‌شده",
+      "نان لواش",
+      "دنده زغالی",
+      "بشقاب دنده"
     ],
     "file": "images/jigar-kebab-skewers/jegar-rib-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "grilled ribs",
+      "lamb ribs",
+      "bone-in ribs",
+      "grilled meat",
+      "lavash flatbread",
+      "charcoal grilled ribs",
+      "rib plate"
+    ]
   },
   {
     "id": "pasta-carbonara-plate",
@@ -18608,11 +18674,27 @@
     "category_fa": "پاستا، استیک و غذای فرنگی",
     "tags_fa": [
       "پاستا",
-      "ایتالیایی"
+      "ایتالیایی",
+      "پاستا کاربونارا",
+      "اسپاگتی خامه‌ای",
+      "پاستا با بیکن",
+      "تکه‌های بیکن",
+      "پنیر پارمزان رنده‌شده",
+      "ریحان تازه",
+      "سس سفید پاستا"
     ],
     "file": "images/pasta-steak-western/pasta-carbonara-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pasta carbonara",
+      "creamy spaghetti",
+      "bacon pasta",
+      "bacon pieces",
+      "grated parmesan",
+      "fresh basil",
+      "white pasta sauce"
+    ]
   },
   {
     "id": "pasta-pesto-plate",
@@ -18620,11 +18702,27 @@
     "category_fa": "پاستا، استیک و غذای فرنگی",
     "tags_fa": [
       "پاستا",
-      "ایتالیایی"
+      "ایتالیایی",
+      "پاستا پستو",
+      "اسپاگتی پستو",
+      "سس پستو سبز",
+      "ریحان تازه",
+      "پنیر پارمزان",
+      "پاستای سبز",
+      "پاستا ایتالیایی"
     ],
     "file": "images/pasta-steak-western/pasta-pesto-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pesto pasta",
+      "pesto spaghetti",
+      "green pesto sauce",
+      "fresh basil",
+      "parmesan cheese",
+      "green pasta",
+      "Italian pasta"
+    ]
   },
   {
     "id": "pasta-arrabbiata-plate",
@@ -18632,11 +18730,27 @@
     "category_fa": "پاستا، استیک و غذای فرنگی",
     "tags_fa": [
       "پاستا",
-      "ایتالیایی"
+      "ایتالیایی",
+      "پنه آرابیاتا",
+      "پاستا پنه",
+      "سس گوجه‌فرنگی قرمز",
+      "پاستای تند",
+      "ریحان تازه",
+      "پنیر رنده‌شده",
+      "پاستا ایتالیایی"
     ],
     "file": "images/pasta-steak-western/pasta-arrabbiata-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "penne arrabbiata",
+      "penne pasta",
+      "red tomato sauce",
+      "spicy pasta",
+      "fresh basil",
+      "grated cheese",
+      "Italian pasta"
+    ]
   },
   {
     "id": "pasta-shrimp-plate",
@@ -18644,11 +18758,27 @@
     "category_fa": "پاستا، استیک و غذای فرنگی",
     "tags_fa": [
       "پاستا",
-      "ایتالیایی"
+      "ایتالیایی",
+      "پاستا میگو",
+      "اسپاگتی با میگو",
+      "میگوی گریل‌شده",
+      "سس خامه‌ای",
+      "پنیر پارمزان",
+      "ریحان تازه",
+      "پاستای دریایی"
     ],
     "file": "images/pasta-steak-western/pasta-shrimp-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "shrimp pasta",
+      "spaghetti with shrimp",
+      "grilled shrimp",
+      "creamy sauce",
+      "parmesan cheese",
+      "fresh basil",
+      "seafood pasta"
+    ]
   },
   {
     "id": "pasta-mushroom-plate",
@@ -18656,11 +18786,27 @@
     "category_fa": "پاستا، استیک و غذای فرنگی",
     "tags_fa": [
       "پاستا",
-      "ایتالیایی"
+      "ایتالیایی",
+      "پاستا قارچ و خامه",
+      "پاستای قارچ",
+      "اسپاگتی خامه‌ای",
+      "قارچ ورقه‌ای",
+      "سس سفید",
+      "پنیر پارمزان ورقه‌ای",
+      "ریحان تازه"
     ],
     "file": "images/pasta-steak-western/pasta-mushroom-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "creamy mushroom pasta",
+      "mushroom pasta",
+      "creamy spaghetti",
+      "sliced mushrooms",
+      "white sauce",
+      "parmesan shavings",
+      "fresh basil"
+    ]
   },
   {
     "id": "pasta-beef-strogonof-plate",
@@ -18668,22 +18814,54 @@
     "category_fa": "پاستا، استیک و غذای فرنگی",
     "tags_fa": [
       "پاستا",
-      "ایتالیایی"
+      "ایتالیایی",
+      "پاستا بیف",
+      "پاستا با گوشت گاو",
+      "پاستای خامه‌ای",
+      "تکه‌های گوشت",
+      "سس قارچ و خامه",
+      "پنیر رنده‌شده",
+      "پاستا در کاسه"
     ],
     "file": "images/pasta-steak-western/pasta-beef-strogonof-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "beef pasta",
+      "pasta with beef",
+      "creamy pasta",
+      "beef chunks",
+      "creamy mushroom sauce",
+      "grated cheese",
+      "pasta bowl"
+    ]
   },
   {
     "id": "lasagna-chicken",
     "title_fa": "لازانیا مرغ",
     "category_fa": "پاستا، استیک و غذای فرنگی",
     "tags_fa": [
-      "لازانیا"
+      "لازانیا",
+      "لازانیا مرغ",
+      "لازانیا لایه‌ای",
+      "مرغ ریش‌ریش",
+      "پنیر آب‌شده",
+      "لایه‌های پاستا",
+      "سطح برشته پنیر",
+      "غذای فرنگی"
     ],
     "file": "images/pasta-steak-western/lasagna-chicken.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken lasagna",
+      "layered lasagna",
+      "shredded chicken",
+      "melted cheese",
+      "pasta layers",
+      "golden baked cheese",
+      "baked pasta dish"
+    ]
   },
   {
     "id": "risotto-mushroom",
@@ -18691,11 +18869,27 @@
     "category_fa": "پاستا، استیک و غذای فرنگی",
     "tags_fa": [
       "ریزوتو",
-      "ایتالیایی"
+      "ایتالیایی",
+      "ریزوتو قارچ",
+      "برنج ایتالیایی",
+      "قارچ ورقه‌ای",
+      "ریزوتوی خامه‌ای",
+      "برنج دانه‌کوتاه",
+      "فلفل سیاه",
+      "سبزی معطر"
     ],
     "file": "images/pasta-steak-western/risotto-mushroom.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mushroom risotto",
+      "Italian rice",
+      "sliced mushrooms",
+      "creamy risotto",
+      "short grain rice",
+      "black pepper",
+      "fresh herbs"
+    ]
   },
   {
     "id": "steak-ribeye",
@@ -18703,11 +18897,27 @@
     "category_fa": "پاستا، استیک و غذای فرنگی",
     "tags_fa": [
       "استیک",
-      "گوشت"
+      "گوشت",
+      "استیک ریب‌آی",
+      "استیک گوشت گاو",
+      "استیک ضخیم",
+      "گریل‌شده",
+      "مغز صورتی استیک",
+      "سطح برشته",
+      "تخته سرو چوبی"
     ],
     "file": "images/pasta-steak-western/steak-ribeye.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "ribeye steak",
+      "beef steak",
+      "thick cut steak",
+      "grilled steak",
+      "pink steak center",
+      "seared crust",
+      "wooden serving board"
+    ]
   },
   {
     "id": "steak-sliced",
@@ -18715,11 +18925,27 @@
     "category_fa": "پاستا، استیک و غذای فرنگی",
     "tags_fa": [
       "استیک",
-      "گوشت"
+      "گوشت",
+      "استیک ورقه‌ای",
+      "استیک برش‌خورده",
+      "گوشت گاو گریل‌شده",
+      "برش‌های استیک",
+      "مغز صورتی گوشت",
+      "سطح برشته",
+      "بشقاب استیک"
     ],
     "file": "images/pasta-steak-western/steak-sliced.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "sliced steak",
+      "steak slices",
+      "grilled beef",
+      "cut steak pieces",
+      "pink beef center",
+      "seared crust",
+      "steak plate"
+    ]
   },
   {
     "id": "steak-mushroom",
@@ -18727,55 +18953,141 @@
     "category_fa": "پاستا، استیک و غذای فرنگی",
     "tags_fa": [
       "استیک",
-      "گوشت"
+      "گوشت",
+      "استیک با سس قارچ",
+      "استیک گوشت گاو",
+      "سس خامه‌ای قارچ",
+      "قارچ ورقه‌ای",
+      "استیک گریل‌شده",
+      "سس سفید",
+      "بشقاب استیک"
     ],
     "file": "images/pasta-steak-western/steak-mushroom.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "steak with mushroom sauce",
+      "beef steak",
+      "creamy mushroom sauce",
+      "sliced mushrooms",
+      "grilled steak",
+      "white sauce",
+      "steak plate"
+    ]
   },
   {
     "id": "strogonof-rice",
     "title_fa": "بیف استروگانف با برنج",
     "category_fa": "پاستا، استیک و غذای فرنگی",
     "tags_fa": [
-      "استروگانف"
+      "استروگانف",
+      "بیف استروگانف",
+      "گوشت گاو و قارچ",
+      "سس خامه‌ای",
+      "قارچ ورقه‌ای",
+      "برنج سفید",
+      "برنج دانه‌ای",
+      "خوراک با برنج"
     ],
     "file": "images/pasta-steak-western/strogonof-rice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "beef stroganoff",
+      "beef and mushrooms",
+      "creamy sauce",
+      "sliced mushrooms",
+      "white rice",
+      "steamed rice",
+      "stroganoff with rice"
+    ]
   },
   {
     "id": "chicken-plate-mushroom-sauce",
     "title_fa": "خوراک مرغ فرنگی سس قارچ",
     "category_fa": "پاستا، استیک و غذای فرنگی",
     "tags_fa": [
-      "مرغ"
+      "مرغ",
+      "سینه مرغ گریل‌شده",
+      "مرغ با سس قارچ",
+      "سس خامه‌ای قارچ",
+      "قارچ ورقه‌ای",
+      "پوره سیب‌زمینی",
+      "خوراک مرغ",
+      "بشقاب غذای فرنگی"
     ],
     "file": "images/pasta-steak-western/chicken-plate-mushroom-sauce.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "grilled chicken breast",
+      "chicken with mushroom sauce",
+      "creamy mushroom sauce",
+      "sliced mushrooms",
+      "mashed potatoes",
+      "chicken entree",
+      "Western style plate"
+    ]
   },
   {
     "id": "mexican-burrito",
     "title_fa": "غذای مکزیکی بوریتو",
     "category_fa": "پاستا، استیک و غذای فرنگی",
     "tags_fa": [
-      "مکزیکی"
+      "مکزیکی",
+      "بوریتو مکزیکی",
+      "تورتیلای رول‌شده",
+      "بوریتو برش‌خورده",
+      "گوشت چرخ‌کرده",
+      "برنج",
+      "لوبیا سیاه",
+      "فلفل دلمه‌ای",
+      "پنیر",
+      "غذای مکزیکی"
     ],
     "file": "images/pasta-steak-western/mexican-burrito.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Mexican burrito",
+      "rolled tortilla",
+      "cut burrito",
+      "ground beef",
+      "rice filling",
+      "black beans",
+      "bell peppers",
+      "cheese",
+      "Mexican food"
+    ]
   },
   {
     "id": "mexican-quesadilla",
     "title_fa": "غذای مکزیکی کسادیا",
     "category_fa": "پاستا، استیک و غذای فرنگی",
     "tags_fa": [
-      "مکزیکی"
+      "مکزیکی",
+      "کسادیا مکزیکی",
+      "تورتیلای پنیر",
+      "کسادیا برش‌خورده",
+      "نان تورتیلا گریل‌شده",
+      "پنیر ذوب‌شده",
+      "سس سالسا",
+      "سس خامه‌ای",
+      "پیش‌غذای مکزیکی"
     ],
     "file": "images/pasta-steak-western/mexican-quesadilla.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Mexican quesadilla",
+      "cheese tortilla",
+      "sliced quesadilla",
+      "grilled tortilla",
+      "melted cheese",
+      "salsa dip",
+      "creamy dip",
+      "Mexican appetizer"
+    ]
   },
   {
     "id": "asian-sushi-california-8pc",
@@ -18783,11 +19095,29 @@
     "category_fa": "غذای آسیایی",
     "tags_fa": [
       "آسیایی",
-      "سوشی کالیفرنیا رول"
+      "سوشی کالیفرنیا رول",
+      "کالیفرنیا رول",
+      "سوشی رول هشت تکه",
+      "سوشی برنجی",
+      "آووکادو",
+      "خیار",
+      "سوریمی",
+      "کنجد سیاه",
+      "رول اوراماکی"
     ],
     "file": "images/asian-food/asian-sushi-california-8pc.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "California roll",
+      "eight piece sushi roll",
+      "rice sushi",
+      "avocado",
+      "cucumber",
+      "surimi crab",
+      "black sesame",
+      "uramaki roll"
+    ]
   },
   {
     "id": "asian-sushi-salmon-nigiri",
@@ -18795,11 +19125,27 @@
     "category_fa": "غذای آسیایی",
     "tags_fa": [
       "آسیایی",
-      "سوشی سالمون"
+      "سوشی سالمون",
+      "سوشی سالمون نیگیری",
+      "نیگیری سالمون",
+      "برنج سوشی",
+      "فیله سالمون",
+      "ماهی سالمون خام",
+      "چهار تکه نیگیری",
+      "غذای ژاپنی"
     ],
     "file": "images/asian-food/asian-sushi-salmon-nigiri.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "salmon nigiri",
+      "salmon sushi",
+      "sushi rice",
+      "salmon fillet",
+      "raw salmon",
+      "four piece nigiri",
+      "Japanese food"
+    ]
   },
   {
     "id": "asian-sushi-platter-mix",
@@ -18807,11 +19153,30 @@
     "category_fa": "غذای آسیایی",
     "tags_fa": [
       "آسیایی",
-      "پلتر سوشی"
+      "پلتر سوشی",
+      "بشقاب سوشی ترکیبی",
+      "سوشی ماکی",
+      "سوشی نیگیری",
+      "نیگیری سالمون",
+      "نیگیری میگو",
+      "رول سوشی",
+      "واسابی",
+      "زنجبیل ترشی"
     ],
     "file": "images/asian-food/asian-sushi-platter-mix.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mixed sushi platter",
+      "sushi assortment",
+      "maki sushi",
+      "nigiri sushi",
+      "salmon nigiri",
+      "shrimp nigiri",
+      "sushi rolls",
+      "wasabi",
+      "pickled ginger"
+    ]
   },
   {
     "id": "asian-noodle-chicken-box",
@@ -18819,11 +19184,30 @@
     "category_fa": "غذای آسیایی",
     "tags_fa": [
       "آسیایی",
-      "نودل مرغ"
+      "نودل مرغ",
+      "نودل آسیایی",
+      "نودل تفت‌داده",
+      "تکه‌های مرغ",
+      "هویج خلالی",
+      "فلفل دلمه‌ای",
+      "سبزیجات تفت‌داده",
+      "باکس بیرون‌بر",
+      "چاپستیک"
     ],
     "file": "images/asian-food/asian-noodle-chicken-box.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken noodles",
+      "Asian noodles",
+      "stir fried noodles",
+      "chicken strips",
+      "julienned carrots",
+      "bell peppers",
+      "stir fried vegetables",
+      "takeout noodle box",
+      "chopsticks"
+    ]
   },
   {
     "id": "asian-noodle-beef-bowl",
@@ -18831,11 +19215,28 @@
     "category_fa": "غذای آسیایی",
     "tags_fa": [
       "آسیایی",
-      "نودل گوشت"
+      "نودل گوشت",
+      "نودل آسیایی",
+      "نودل تفت‌داده",
+      "نوارهای گوشت گاو",
+      "هویج خلالی",
+      "فلفل دلمه‌ای",
+      "سبزیجات تفت‌داده",
+      "کاسه نودل"
     ],
     "file": "images/asian-food/asian-noodle-beef-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "beef noodles",
+      "Asian noodles",
+      "stir fried noodles",
+      "sliced beef",
+      "julienned carrots",
+      "bell peppers",
+      "stir fried vegetables",
+      "noodle bowl"
+    ]
   },
   {
     "id": "asian-ramen-bowl",
