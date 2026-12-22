@@ -28665,7 +28665,15 @@
     ],
     "file": "images/pasta-steak-western/pasta-mushroom-bowl-garlic-bread.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Creamy mushroom pasta",
+      "sliced mushrooms",
+      "white cream sauce",
+      "ribbon pasta",
+      "garlic bread slices",
+      "parsley garnish"
+    ]
   },
   {
     "id": "pasta-pink-plate",
@@ -28677,7 +28685,14 @@
     ],
     "file": "images/pasta-steak-western/pasta-pink-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Pink sauce pasta",
+      "creamy tomato sauce",
+      "pasta noodles",
+      "grated parmesan",
+      "fresh basil garnish"
+    ]
   },
   {
     "id": "pasta-pink-bowl-garlic-bread",
@@ -28689,7 +28704,14 @@
     ],
     "file": "images/pasta-steak-western/pasta-pink-bowl-garlic-bread.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Pink sauce pasta",
+      "creamy rose sauce",
+      "pasta bowl",
+      "grated cheese",
+      "garlic bread slices"
+    ]
   },
   {
     "id": "pasta-vegetable-plate",
@@ -28701,7 +28723,15 @@
     ],
     "file": "images/pasta-steak-western/pasta-vegetable-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Vegetable pasta",
+      "zucchini strips",
+      "carrot strips",
+      "cherry tomatoes",
+      "ribbon pasta",
+      "fresh basil"
+    ]
   },
   {
     "id": "pasta-vegetable-bowl-garlic-bread",
@@ -28713,7 +28743,14 @@
     ],
     "file": "images/pasta-steak-western/pasta-vegetable-bowl-garlic-bread.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Vegetable pasta bowl",
+      "zucchini and bell peppers",
+      "cherry tomatoes",
+      "carrot pieces",
+      "garlic bread slices"
+    ]
   },
   {
     "id": "pasta-mac-cheese-plate",
@@ -28725,7 +28762,14 @@
     ],
     "file": "images/pasta-steak-western/pasta-mac-cheese-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Macaroni and cheese",
+      "elbow macaroni",
+      "creamy cheese sauce",
+      "grated cheese topping",
+      "pasta bowl"
+    ]
   },
   {
     "id": "pasta-mac-cheese-bowl-garlic-bread",
@@ -28737,7 +28781,14 @@
     ],
     "file": "images/pasta-steak-western/pasta-mac-cheese-bowl-garlic-bread.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Macaroni and cheese",
+      "elbow macaroni",
+      "cheese sauce",
+      "garlic bread slices",
+      "black pepper garnish"
+    ]
   },
   {
     "id": "pasta-beef-strogonof-bowl-garlic-bread",
@@ -28749,7 +28800,15 @@
     ],
     "file": "images/pasta-steak-western/pasta-beef-strogonof-bowl-garlic-bread.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Beef Stroganoff pasta",
+      "beef strips",
+      "mushrooms",
+      "creamy sauce",
+      "pasta bowl",
+      "garlic bread"
+    ]
   },
   {
     "id": "lasagna-tray",
@@ -28760,7 +28819,14 @@
     ],
     "file": "images/pasta-steak-western/lasagna-tray.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Baked lasagna",
+      "layered pasta casserole",
+      "tomato meat sauce",
+      "melted cheese topping",
+      "rectangular baking tray"
+    ]
   },
   {
     "id": "risotto-chicken",
@@ -28772,7 +28838,14 @@
     ],
     "file": "images/pasta-steak-western/risotto-chicken.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Chicken risotto",
+      "creamy rice",
+      "chicken breast pieces",
+      "parmesan rice dish",
+      "parsley garnish"
+    ]
   },
   {
     "id": "risotto-seafood",
@@ -28784,7 +28857,14 @@
     ],
     "file": "images/pasta-steak-western/risotto-seafood.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Seafood risotto",
+      "shrimp",
+      "mussels",
+      "creamy rice",
+      "parsley garnish"
+    ]
   },
   {
     "id": "steak-pepper",
@@ -28796,7 +28876,15 @@
     ],
     "file": "images/pasta-steak-western/steak-pepper.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Grilled beef steak",
+      "creamy peppercorn sauce",
+      "green peppercorns",
+      "roasted potatoes",
+      "asparagus",
+      "sauteed mushrooms"
+    ]
   },
   {
     "id": "strogonof-fries",
@@ -28807,7 +28895,14 @@
     ],
     "file": "images/pasta-steak-western/strogonof-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Beef Stroganoff",
+      "creamy mushroom beef sauce",
+      "sliced beef",
+      "French fries",
+      "parsley garnish"
+    ]
   },
   {
     "id": "chicken-plate-orange",
@@ -28818,7 +28913,14 @@
     ],
     "file": "images/pasta-steak-western/chicken-plate-orange.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Orange glazed chicken",
+      "roasted chicken breast",
+      "orange slices",
+      "citrus glaze",
+      "fresh thyme garnish"
+    ]
   },
   {
     "id": "mexican-taco",
@@ -28829,7 +28931,15 @@
     ],
     "file": "images/pasta-steak-western/mexican-taco.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Mexican chicken tacos",
+      "soft corn tortillas",
+      "seasoned chicken filling",
+      "diced tomato and onion",
+      "corn kernels",
+      "green sauce"
+    ]
   },
   {
     "id": "mexican-fajita",
@@ -28840,7 +28950,14 @@
     ],
     "file": "images/pasta-steak-western/mexican-fajita.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Beef fajitas",
+      "sliced beef strips",
+      "red green and yellow bell peppers",
+      "sauteed onions",
+      "cast iron skillet"
+    ]
   },
   {
     "id": "cafe-plate-ghaarch-mozzarella",
@@ -28852,7 +28969,14 @@
     ],
     "file": "images/pasta-steak-western/cafe-plate-ghaarch-mozzarella.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Baked mushrooms with mozzarella",
+      "sliced mushrooms",
+      "melted mozzarella cheese",
+      "golden cheese crust",
+      "herb garnish"
+    ]
   },
   {
     "id": "cafe-plate-potato-gratin",
@@ -28864,7 +28988,14 @@
     ],
     "file": "images/pasta-steak-western/cafe-plate-potato-gratin.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Potato gratin",
+      "layered sliced potatoes",
+      "baked cream sauce",
+      "golden melted cheese crust",
+      "round casserole"
+    ]
   },
   {
     "id": "asian-sushi-salmon-roll",
@@ -28876,7 +29007,15 @@
     ],
     "file": "images/asian-food/asian-sushi-salmon-roll.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Salmon sushi rolls",
+      "salmon sashimi topping",
+      "sushi rice",
+      "cucumber filling",
+      "avocado filling",
+      "black sesame seeds"
+    ]
   },
   {
     "id": "asian-sushi-fried-roll",
@@ -28888,7 +29027,15 @@
     ],
     "file": "images/asian-food/asian-sushi-fried-roll.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Fried sushi rolls",
+      "crispy breaded coating",
+      "sushi rice",
+      "cucumber filling",
+      "orange fish roe",
+      "sesame seeds"
+    ]
   },
   {
     "id": "asian-noodle-shrimp-bowl",
@@ -28900,7 +29047,15 @@
     ],
     "file": "images/asian-food/asian-noodle-shrimp-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Shrimp stir fry noodles",
+      "cooked shrimp",
+      "wheat noodles",
+      "carrot strips",
+      "bell pepper strips",
+      "sesame seeds"
+    ]
   },
   {
     "id": "asian-dim-sum-basket",
@@ -28912,7 +29067,14 @@
     ],
     "file": "images/asian-food/asian-dim-sum-basket.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Assorted dim sum",
+      "steamed dumplings",
+      "bamboo steamer basket",
+      "pleated dumpling wrappers",
+      "mixed dumpling fillings"
+    ]
   },
   {
     "id": "asian-curry-rice",
@@ -28924,7 +29086,14 @@
     ],
     "file": "images/asian-food/asian-curry-rice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Chicken curry",
+      "yellow curry sauce",
+      "chicken pieces",
+      "steamed white rice",
+      "cilantro garnish"
+    ]
   },
   {
     "id": "asian-tteokbokki-bowl",
@@ -28936,7 +29105,14 @@
     ],
     "file": "images/asian-food/asian-tteokbokki-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Korean tteokbokki",
+      "Korean rice cakes",
+      "spicy red gochujang sauce",
+      "sliced scallions",
+      "sesame seeds"
+    ]
   },
   {
     "id": "asian-kimbap-plate",
