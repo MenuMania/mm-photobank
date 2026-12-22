@@ -9270,11 +9270,31 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "چای",
-      "لیمو"
+      "لیمو",
+      "چای لیمو",
+      "چای سیاه با لیمو",
+      "برش لیموی تازه",
+      "لیمو داخل لیوان",
+      "چای کهربایی",
+      "لیوان شیشه‌ای",
+      "نوشیدنی گرم",
+      "سرو چای ساده",
+      "چای طعم‌دار"
     ],
     "file": "images/tea-herbal-infusions/tea-lemon-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "lemon tea",
+      "black tea with lemon",
+      "fresh lemon slice",
+      "lemon in glass",
+      "amber tea",
+      "clear glass",
+      "hot beverage",
+      "simple tea serving",
+      "flavored tea"
+    ]
   },
   {
     "id": "tea-masala-mug",
@@ -9283,11 +9303,33 @@
     "tags_fa": [
       "چای",
       "ماسالا",
-      "شیر"
+      "شیر",
+      "چای ماسالا",
+      "ماسالا چای",
+      "چای ادویه‌ای",
+      "چای شیری",
+      "نوشیدنی کرمی",
+      "پودر ادویه روی چای",
+      "دارچین آسیاب‌شده",
+      "ماگ سرامیکی",
+      "نوشیدنی گرم",
+      "چای هندی"
     ],
     "file": "images/tea-herbal-infusions/tea-masala-mug.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "masala chai",
+      "masala tea",
+      "spiced tea",
+      "milk tea",
+      "creamy tea",
+      "ground spice topping",
+      "ground cinnamon",
+      "ceramic mug",
+      "hot beverage",
+      "Indian spiced tea"
+    ]
   },
   {
     "id": "tea-chai-latte-cup",
@@ -9295,11 +9337,33 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "چای",
-      "لاته"
+      "لاته",
+      "چای لاته",
+      "چای شیری",
+      "چای ادویه‌ای",
+      "چای ماسالا لاته",
+      "فوم شیر",
+      "لاته آرت",
+      "طرح قلب و برگ",
+      "فنجان سرامیکی",
+      "نوشیدنی گرم",
+      "سرو کافه‌ای"
     ],
     "file": "images/tea-herbal-infusions/tea-chai-latte-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chai latte",
+      "milk tea",
+      "spiced tea",
+      "masala chai latte",
+      "milk foam",
+      "latte art",
+      "heart and leaf pattern",
+      "ceramic cup",
+      "hot beverage",
+      "cafe-style serving"
+    ]
   },
   {
     "id": "tea-fruit-cup",
@@ -9308,11 +9372,33 @@
     "tags_fa": [
       "چای",
       "میوه",
-      "دمنوش"
+      "دمنوش",
+      "چای میوه‌ای",
+      "دمنوش میوه‌ای",
+      "چای قرمزرنگ",
+      "تکه‌های میوه خشک",
+      "میوه خشک داخل دمنوش",
+      "برش پرتقال خشک",
+      "کاسه فنجانی سرامیکی",
+      "نعلبکی",
+      "نوشیدنی گرم",
+      "دمنوش میوه"
     ],
     "file": "images/tea-herbal-infusions/tea-fruit-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fruit tea",
+      "fruit infusion",
+      "red herbal tea",
+      "dried fruit pieces",
+      "dried fruit in infusion",
+      "dried orange slice",
+      "ceramic tea cup",
+      "saucer",
+      "hot beverage",
+      "fruit tisane"
+    ]
   },
   {
     "id": "tea-french-press-flower",
@@ -9320,11 +9406,33 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "چای",
-      "فرنچ پرس"
+      "فرنچ پرس",
+      "دمنوش گل",
+      "دمنوش گل‌های آبی",
+      "گل خشک",
+      "گلبرگ خوراکی",
+      "فرنچ‌پرس",
+      "قوری فرنچ‌پرس شیشه‌ای",
+      "دم‌آوری گل",
+      "نوشیدنی بنفش",
+      "دسته و درب فلزی",
+      "سرو دمنوش"
     ],
     "file": "images/tea-herbal-infusions/tea-french-press-flower.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "floral infusion",
+      "blue flower tea",
+      "dried flowers",
+      "edible flower petals",
+      "French press",
+      "glass French press",
+      "flower infusion brewing",
+      "purple herbal drink",
+      "metal plunger lid",
+      "herbal tea service"
+    ]
   },
   {
     "id": "herbal-borage-cup",
@@ -9332,11 +9440,32 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "دمنوش",
-      "گل‌گاوزبان"
+      "گل‌گاوزبان",
+      "دمنوش گل‌گاوزبان",
+      "دمنوش بنفش",
+      "گل‌های بنفش",
+      "گلبرگ گل‌گاوزبان",
+      "فنجان شیشه‌ای",
+      "نعلبکی شیشه‌ای",
+      "گیاه خشک",
+      "دمنوش گیاهی",
+      "سرو دمنوش"
     ],
     "file": "images/tea-herbal-infusions/herbal-borage-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "borage tea",
+      "borage flower infusion",
+      "purple herbal tea",
+      "purple flowers",
+      "borage petals",
+      "glass cup",
+      "glass saucer",
+      "dried herb",
+      "herbal infusion",
+      "herbal tea serving"
+    ]
   },
   {
     "id": "herbal-chamomile-cup",
@@ -9344,11 +9473,32 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "دمنوش",
-      "بابونه"
+      "بابونه",
+      "دمنوش بابونه",
+      "گل بابونه خشک",
+      "گل‌های بابونه",
+      "دمنوش زردرنگ",
+      "فنجان شیشه‌ای",
+      "نعلبکی شیشه‌ای",
+      "گل خشک کنار فنجان",
+      "گیاه دارویی",
+      "نوشیدنی گرم"
     ],
     "file": "images/tea-herbal-infusions/herbal-chamomile-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chamomile tea",
+      "chamomile infusion",
+      "dried chamomile flowers",
+      "chamomile blossoms",
+      "golden herbal tea",
+      "glass cup",
+      "glass saucer",
+      "dried flowers beside cup",
+      "herbal infusion",
+      "hot beverage"
+    ]
   },
   {
     "id": "herbal-lemon-verbena-cup",
@@ -9356,11 +9506,32 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "دمنوش",
-      "به‌لیمو"
+      "به‌لیمو",
+      "دمنوش به‌لیمو",
+      "برگ به‌لیمو",
+      "دمنوش برگ",
+      "برگ خشک گیاهی",
+      "فنجان شیشه‌ای",
+      "نعلبکی سرامیکی",
+      "برگ گیاه کنار فنجان",
+      "دمنوش زردرنگ",
+      "نوشیدنی گرم"
     ],
     "file": "images/tea-herbal-infusions/herbal-lemon-verbena-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "lemon verbena tea",
+      "lemon verbena infusion",
+      "lemon verbena leaves",
+      "leaf infusion",
+      "dried herbal leaves",
+      "glass cup",
+      "ceramic saucer",
+      "herb leaves beside cup",
+      "golden herbal tea",
+      "hot beverage"
+    ]
   },
   {
     "id": "herbal-mint-teapot",
