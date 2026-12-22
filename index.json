@@ -4164,11 +4164,29 @@
     "category_fa": "کیک و دسر کافه",
     "tags_fa": [
       "کوکی",
-      "شیرینی"
+      "شیرینی",
+      "کوکی نیویورکی",
+      "کوکی ضخیم",
+      "کوکی شکلات چیپسی",
+      "تکه‌های شکلات تلخ",
+      "مغز نرم و مرطوب",
+      "سطح طلایی برشته",
+      "کوکی نصف‌شده",
+      "بشقاب سرو"
     ],
     "file": "images/cafe-cakes-desserts/dessert-cookie-ny.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "New York-style cookie",
+      "thick bakery cookie",
+      "chocolate chip cookie",
+      "dark chocolate chunks",
+      "soft gooey center",
+      "golden baked exterior",
+      "broken cookie halves",
+      "plated cookie"
+    ]
   },
   {
     "id": "pastry-naan-khamei-round",
@@ -4177,11 +4195,29 @@
     "tags_fa": [
       "شیرینی",
       "قنادی",
-      "نان خامه‌ای"
+      "نان خامه‌ای",
+      "نان خامه‌ای گرد",
+      "شیرینی خامه‌ای",
+      "خمیر شو",
+      "دو نیمه خمیر پف‌دار",
+      "مغز خامه فرم‌گرفته",
+      "خامه فراوان",
+      "پودر قند",
+      "شیرینی تک‌نفره"
     ],
     "file": "images/iranian-sweets-desserts/pastry-naan-khamei-round.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian cream puff",
+      "round cream puff pastry",
+      "choux pastry",
+      "split puffed pastry shell",
+      "whipped cream filling",
+      "generous cream filling",
+      "powdered sugar dusting",
+      "single-serving pastry"
+    ]
   },
   {
     "id": "pastry-napoleoni-single",
@@ -4190,11 +4226,29 @@
     "tags_fa": [
       "شیرینی",
       "قنادی",
-      "ناپلئونی"
+      "ناپلئونی",
+      "شیرینی ناپلئونی",
+      "برش مثلثی ناپلئونی",
+      "لایه‌های خمیر هزارلا",
+      "خمیر پفکی ترد",
+      "کرم قنادی",
+      "لایه‌های خامه‌ای",
+      "پودر قند",
+      "شیرینی لایه‌ای"
     ],
     "file": "images/iranian-sweets-desserts/pastry-napoleoni-single.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Napoleon pastry",
+      "Napoleon cake slice",
+      "puff pastry layers",
+      "crisp flaky pastry",
+      "pastry cream",
+      "cream filling layers",
+      "powdered sugar",
+      "layered pastry dessert"
+    ]
   },
   {
     "id": "pastry-roulette-chocolate",
@@ -4203,11 +4257,29 @@
     "tags_fa": [
       "شیرینی",
       "قنادی",
-      "رولت"
+      "رولت",
+      "رولت شکلاتی",
+      "رول کیک شکلاتی",
+      "کیک اسفنجی شکلاتی",
+      "مغز خامه‌ای",
+      "مارپیچ خامه در برش",
+      "روکش شکلاتی",
+      "خرده شکلات",
+      "دو برش رولت"
     ],
     "file": "images/iranian-sweets-desserts/pastry-roulette-chocolate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chocolate Swiss roll",
+      "chocolate cake roll",
+      "chocolate sponge cake",
+      "cream filling",
+      "spiral cream center",
+      "chocolate coating",
+      "chocolate crumbs",
+      "two Swiss roll slices"
+    ]
   },
   {
     "id": "pastry-mixed-cream-box",
@@ -4216,11 +4288,33 @@
     "tags_fa": [
       "شیرینی",
       "قنادی",
-      "شیرینی تر مخلوط"
+      "شیرینی تر مخلوط",
+      "جعبه شیرینی تر مخلوط",
+      "شیرینی خامه‌ای متنوع",
+      "شیرینی‌های تک‌نفره",
+      "ماکارون",
+      "شیرینی لایه‌ای مربعی",
+      "مینی شیرینی خامه‌ای",
+      "خامه فرم‌گرفته",
+      "شکلات رنده‌شده",
+      "پسته خردشده",
+      "جعبه مقوایی شیرینی"
     ],
     "file": "images/iranian-sweets-desserts/pastry-mixed-cream-box.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "assorted cream pastry box",
+      "mixed mini pastries",
+      "individual pastries",
+      "macarons",
+      "square layered pastries",
+      "mini cream cakes",
+      "whipped cream swirls",
+      "chocolate shavings",
+      "chopped pistachios",
+      "cardboard pastry box"
+    ]
   },
   {
     "id": "pastry-yazdi-cake-plate",
@@ -4229,11 +4323,28 @@
     "tags_fa": [
       "شیرینی",
       "قنادی",
-      "کیک یزدی"
+      "کیک یزدی",
+      "شیرینی سنتی یزد",
+      "کیک فنجانی کوچک",
+      "کیک‌های گرد گنبدی",
+      "بافت اسفنجی",
+      "سطح طلایی",
+      "چند عدد کیک یزدی",
+      "سرو در بشقاب"
     ],
     "file": "images/iranian-sweets-desserts/pastry-yazdi-cake-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Yazdi cake",
+      "traditional Persian Yazdi cupcake",
+      "small individual cakes",
+      "round domed cakes",
+      "sponge-like crumb",
+      "golden baked tops",
+      "multiple mini cakes",
+      "plated pastries"
+    ]
   },
   {
     "id": "pastry-baklava-turkish",
@@ -4242,11 +4353,31 @@
     "tags_fa": [
       "شیرینی",
       "قنادی",
-      "باقلوا"
+      "باقلوا",
+      "باقلوا ترکی",
+      "باقلوا پسته‌ای",
+      "قطعات مربعی باقلوا",
+      "لایه‌های خمیر فیلو",
+      "مغز پسته خردشده",
+      "شربت براق",
+      "پسته آسیاب‌شده رویه",
+      "بافت لایه‌ای ترد",
+      "سرو در بشقاب"
     ],
     "file": "images/iranian-sweets-desserts/pastry-baklava-turkish.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Turkish baklava",
+      "pistachio baklava",
+      "square baklava pieces",
+      "phyllo pastry layers",
+      "chopped pistachio filling",
+      "glossy syrup glaze",
+      "ground pistachio topping",
+      "crisp layered texture",
+      "plated pastry"
+    ]
   },
   {
     "id": "pastry-cake-birthday-cream",
@@ -4255,11 +4386,41 @@
     "tags_fa": [
       "شیرینی",
       "قنادی",
-      "کیک تولد"
+      "کیک تولد",
+      "کیک تولد خامه‌ای",
+      "کیک گرد چندلایه",
+      "روکش خامه سفید",
+      "خامه‌کشی صاف",
+      "شکوفه‌های خامه‌ای",
+      "تزیین میوه تازه",
+      "توت‌فرنگی",
+      "تمشک",
+      "بلوبری",
+      "شاه‌توت",
+      "کیوی",
+      "پرتقال یا نارنگی",
+      "برگ نعناع",
+      "کیک میوه‌ای"
     ],
     "file": "images/iranian-sweets-desserts/pastry-cake-birthday-cream.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cream birthday cake",
+      "round layered cake",
+      "white whipped cream frosting",
+      "smooth cream coating",
+      "piped cream rosettes",
+      "fresh fruit decoration",
+      "strawberries",
+      "raspberries",
+      "blueberries",
+      "blackberries",
+      "kiwi slices",
+      "mandarin segments",
+      "mint leaves",
+      "fresh fruit cake"
+    ]
   },
   {
     "id": "pastry-cake-birthday-chocolate",
