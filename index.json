@@ -23620,7 +23620,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-date-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "whole date walnut cake",
+      "date cake",
+      "walnut cake",
+      "chopped walnuts",
+      "dried dates",
+      "brown spiced cake",
+      "round cake",
+      "cake stand"
+    ]
   },
   {
     "id": "dessert-cake-date-with-coffee",
@@ -23632,7 +23642,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-date-with-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "date walnut cake slice",
+      "date cake",
+      "walnut pieces",
+      "date chunks",
+      "moist brown cake",
+      "coffee cup",
+      "coffee and cake",
+      "cafe dessert plate"
+    ]
   },
   {
     "id": "dessert-cake-banana-slice",
@@ -23644,7 +23664,16 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-banana-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "banana cake slice",
+      "banana layer cake",
+      "banana slices",
+      "cream frosting",
+      "walnut topping",
+      "moist sponge cake",
+      "layered cake slice"
+    ]
   },
   {
     "id": "dessert-cake-banana-whole",
@@ -23656,7 +23685,16 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-banana-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "whole banana cake",
+      "banana cake",
+      "banana slices topping",
+      "chopped nuts",
+      "round cake",
+      "golden brown sponge",
+      "cake stand"
+    ]
   },
   {
     "id": "dessert-cake-banana-with-coffee",
@@ -23668,7 +23706,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-banana-with-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "banana cake slice",
+      "banana pieces",
+      "white cream topping",
+      "banana garnish",
+      "moist sponge cake",
+      "coffee cup",
+      "coffee pairing",
+      "cafe dessert"
+    ]
   },
   {
     "id": "dessert-cake-saffron-whole",
@@ -23680,7 +23728,16 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-saffron-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "whole saffron cake",
+      "Persian saffron cake",
+      "golden yellow sponge cake",
+      "saffron threads",
+      "almond slivers",
+      "round cake",
+      "cake stand"
+    ]
   },
   {
     "id": "dessert-cake-saffron-with-coffee",
@@ -23692,7 +23749,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-saffron-with-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "saffron cake slice",
+      "Persian saffron cake",
+      "yellow sponge cake",
+      "saffron cream topping",
+      "saffron strands",
+      "coffee cup",
+      "coffee and cake",
+      "cafe dessert plate"
+    ]
   },
   {
     "id": "dessert-cake-baklava-whole",
@@ -23704,7 +23771,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-baklava-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "whole baklava cake",
+      "baklava layer cake",
+      "filo pastry layers",
+      "chopped nuts",
+      "pistachios",
+      "almond pieces",
+      "round nut cake",
+      "cake stand"
+    ]
   },
   {
     "id": "dessert-cake-baklava-with-coffee",
@@ -23716,7 +23793,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-baklava-with-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "baklava cake slice",
+      "layered filo pastry",
+      "pistachio nut filling",
+      "chopped nuts",
+      "syrup soaked pastry",
+      "coffee cup",
+      "coffee pairing",
+      "cafe dessert"
+    ]
   },
   {
     "id": "dessert-cake-honey-whole",
@@ -23728,7 +23815,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-honey-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Medovik honey cake",
+      "Russian honey layer cake",
+      "whole honey cake",
+      "multiple thin cake layers",
+      "cream filling",
+      "honey crumb coating",
+      "round cake",
+      "cake stand"
+    ]
   },
   {
     "id": "dessert-cake-honey-with-coffee",
@@ -23740,7 +23837,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-honey-with-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Medovik honey cake slice",
+      "Russian honey cake",
+      "thin cake layers",
+      "cream filling",
+      "honey crumb coating",
+      "coffee cup",
+      "coffee and cake",
+      "cafe dessert plate"
+    ]
   },
   {
     "id": "dessert-cake-lemon-slice",
@@ -23752,7 +23859,16 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-lemon-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "lemon cake slice",
+      "lemon layer cake",
+      "lemon curd filling",
+      "white lemon frosting",
+      "lemon zest",
+      "yellow sponge cake",
+      "citrus dessert"
+    ]
   },
   {
     "id": "dessert-cake-lemon-whole",
@@ -23764,7 +23880,16 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-lemon-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "whole lemon cake",
+      "lemon drizzle cake",
+      "white lemon glaze",
+      "lemon slices",
+      "lemon zest",
+      "round sponge cake",
+      "cake stand"
+    ]
   },
   {
     "id": "dessert-cake-lemon-with-coffee",
@@ -23776,7 +23901,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-lemon-with-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "lemon cake slice",
+      "lemon cream filling",
+      "white lemon frosting",
+      "lemon slice garnish",
+      "lemon zest",
+      "coffee cup",
+      "coffee and cake",
+      "cafe dessert plate"
+    ]
   },
   {
     "id": "dessert-cake-pistachio-rose-whole",
@@ -23788,7 +23923,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-pistachio-rose-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "whole pistachio rose cake",
+      "pistachio cake",
+      "rose petal garnish",
+      "dried rose petals",
+      "chopped pistachios",
+      "green cream frosting",
+      "round celebration cake",
+      "cake stand"
+    ]
   },
   {
     "id": "dessert-cake-pistachio-rose-with-coffee",
@@ -23800,7 +23945,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-pistachio-rose-with-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pistachio rose cake slice",
+      "pistachio sponge cake",
+      "green pistachio frosting",
+      "dried rose petals",
+      "chopped pistachios",
+      "coffee cup",
+      "coffee pairing",
+      "cafe dessert plate"
+    ]
   },
   {
     "id": "dessert-cake-coffee-whole",
@@ -23812,7 +23967,16 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-coffee-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "whole coffee chocolate cake",
+      "coffee flavored cake",
+      "chocolate coffee frosting",
+      "coffee bean garnish",
+      "chocolate sponge",
+      "round cake",
+      "cake stand"
+    ]
   },
   {
     "id": "dessert-cake-coffee-with-coffee",
@@ -23824,7 +23988,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-coffee-with-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "coffee chocolate cake slice",
+      "mocha cake",
+      "chocolate sponge layers",
+      "coffee cream filling",
+      "cocoa dusting",
+      "coffee cup",
+      "coffee and cake",
+      "cafe dessert"
+    ]
   },
   {
     "id": "dessert-cake-opera-slice",
@@ -23836,7 +24010,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-opera-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Opera cake slice",
+      "French opera pastry",
+      "almond sponge layers",
+      "coffee buttercream",
+      "chocolate ganache",
+      "glossy chocolate glaze",
+      "coffee bean garnish",
+      "layered French cake"
+    ]
   },
   {
     "id": "dessert-cake-opera-whole",
@@ -23848,7 +24032,16 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-opera-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "whole Opera cake",
+      "French opera cake",
+      "alternating sponge and cream layers",
+      "coffee buttercream",
+      "dark chocolate glaze",
+      "layered rectangular cake",
+      "cake stand"
+    ]
   },
   {
     "id": "dessert-cake-opera-with-coffee",
@@ -23860,7 +24053,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-opera-with-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Opera cake slice",
+      "French layered pastry",
+      "almond sponge layers",
+      "coffee buttercream",
+      "chocolate ganache glaze",
+      "coffee cup",
+      "coffee pairing",
+      "cafe dessert"
+    ]
   },
   {
     "id": "dessert-tiramisu-tray",
@@ -23872,7 +24075,16 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-tiramisu-tray.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tiramisu dessert tray",
+      "Italian tiramisu",
+      "mascarpone cream",
+      "ladyfinger biscuits",
+      "cocoa powder topping",
+      "layered coffee dessert",
+      "rectangular ceramic dish"
+    ]
   },
   {
     "id": "dessert-cup-mousse-berry",
@@ -23884,7 +24096,18 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cup-mousse-berry.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mixed berry mousse",
+      "berry mousse cup",
+      "pink fruit mousse",
+      "strawberries",
+      "blueberries",
+      "raspberries",
+      "blackberries",
+      "fresh mint garnish",
+      "clear dessert cup"
+    ]
   },
   {
     "id": "dessert-waffle-x2",
@@ -23896,7 +24119,18 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-waffle-x2.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Belgian waffles",
+      "two stacked waffles",
+      "waffle squares",
+      "fresh strawberries",
+      "blueberries",
+      "raspberries",
+      "maple syrup",
+      "golden crisp waffles",
+      "berry topped breakfast dessert"
+    ]
   },
   {
     "id": "dessert-pancake-mini",
