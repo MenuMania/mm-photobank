@@ -5623,11 +5623,31 @@
     "tags_fa": [
       "پلو",
       "برنج",
-      "ته‌چین"
+      "ته‌چین",
+      "ته‌چین مرغ",
+      "برش ته‌چین",
+      "برنج زعفرانی قالبی",
+      "لایه مرغ ریش‌ریش",
+      "پوسته طلایی برشته",
+      "زرشک قرمز",
+      "پسته خردشده",
+      "بافت لایه‌ای برنج",
+      "سرو در بشقاب"
     ],
     "file": "images/persian-rice-stews/polo-tahchin-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken tahchin",
+      "tahchin slice",
+      "molded saffron rice",
+      "shredded chicken filling",
+      "golden crispy rice crust",
+      "red barberries",
+      "chopped pistachios",
+      "layered rice texture",
+      "plated Persian rice dish"
+    ]
   },
   {
     "id": "polo-tahdig-rice",
@@ -5636,11 +5656,27 @@
     "tags_fa": [
       "پلو",
       "برنج",
-      "ته‌دیگ"
+      "ته‌دیگ",
+      "ته‌دیگ برنج",
+      "ته‌دیگ زعفرانی",
+      "لایه برشته برنج",
+      "پوسته طلایی ترد",
+      "برنج سفید و زعفرانی",
+      "تکه ته‌دیگ روی چلو",
+      "بشقاب سرو"
     ],
     "file": "images/persian-rice-stews/polo-tahdig-rice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian rice tahdig",
+      "saffron tahdig",
+      "crispy rice crust",
+      "golden crunchy bottom layer",
+      "white and saffron rice",
+      "tahdig piece served over rice",
+      "plated rice dish"
+    ]
   },
   {
     "id": "dizi-stone",
@@ -5648,11 +5684,31 @@
     "category_fa": "آش، سوپ و دیزی",
     "tags_fa": [
       "دیزی",
-      "آبگوشت"
+      "آبگوشت",
+      "دیزی سنگی",
+      "آبگوشت ایرانی",
+      "گوشت پخته",
+      "نخود",
+      "لوبیا",
+      "سیب‌زمینی",
+      "آبگوشت غلیظ",
+      "دیگ سنگی",
+      "گوشت و حبوبات"
     ],
     "file": "images/ash-soup-dizi/dizi-stone.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian dizi",
+      "traditional abgoosht stew",
+      "cooked meat",
+      "chickpeas",
+      "beans",
+      "potato",
+      "rich meat broth",
+      "stone cooking pot",
+      "meat and legumes stew"
+    ]
   },
   {
     "id": "dizi-served",
@@ -5660,11 +5716,37 @@
     "category_fa": "آش، سوپ و دیزی",
     "tags_fa": [
       "دیزی",
-      "آبگوشت"
+      "آبگوشت",
+      "دیزی سنگی سرو کامل",
+      "آبگوشت ایرانی",
+      "گوشت و حبوبات",
+      "نخود و لوبیا",
+      "سیب‌زمینی پخته",
+      "نان سنگک",
+      "نان تخت سنتی",
+      "سبزی خوردن",
+      "پیاز سفید",
+      "خیارشور",
+      "کاسه دیزی",
+      "سینی سرو چوبی"
     ],
     "file": "images/ash-soup-dizi/dizi-served.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "complete Persian dizi service",
+      "abgoosht stew",
+      "meat and legumes",
+      "chickpeas and beans",
+      "cooked potato",
+      "Sangak bread",
+      "traditional flatbread",
+      "fresh herbs",
+      "white onion",
+      "pickled cucumber",
+      "stoneware stew pot",
+      "wooden serving tray"
+    ]
   },
   {
     "id": "ash-reshteh-bowl",
@@ -5672,33 +5754,95 @@
     "category_fa": "آش، سوپ و دیزی",
     "tags_fa": [
       "آش",
-      "رشته"
+      "رشته",
+      "آش رشته",
+      "آش ایرانی",
+      "رشته آش",
+      "سبزی آش",
+      "حبوبات پخته",
+      "کشک سفید",
+      "نعناع داغ",
+      "پیاز داغ",
+      "تزیین کشک روی آش",
+      "کاسه سرامیکی"
     ],
     "file": "images/ash-soup-dizi/ash-reshteh-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Ash Reshteh",
+      "Persian noodle and herb soup",
+      "Persian soup noodles",
+      "mixed soup herbs",
+      "cooked legumes",
+      "kashk whey topping",
+      "fried mint oil",
+      "crispy fried onions",
+      "kashk garnish",
+      "ceramic bowl"
+    ]
   },
   {
     "id": "soup-jo-bowl",
     "title_fa": "سوپ جو",
     "category_fa": "آش، سوپ و دیزی",
     "tags_fa": [
-      "سوپ"
+      "سوپ",
+      "سوپ جو",
+      "سوپ جو خامه‌ای",
+      "جو پرک یا دانه جو",
+      "هویج خردشده",
+      "جعفری خردشده",
+      "بافت غلیظ و روشن",
+      "قاچ لیمو",
+      "نان روستایی کنار سوپ",
+      "کاسه سفید"
     ],
     "file": "images/ash-soup-dizi/soup-jo-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "barley soup",
+      "creamy barley soup",
+      "pearl barley",
+      "diced carrots",
+      "chopped parsley",
+      "thick pale soup",
+      "lemon wedge",
+      "rustic bread on the side",
+      "white soup bowl"
+    ]
   },
   {
     "id": "soup-ghaarch-bowl",
     "title_fa": "سوپ قارچ (خامه‌ای)",
     "category_fa": "آش، سوپ و دیزی",
     "tags_fa": [
-      "سوپ"
+      "سوپ",
+      "سوپ قارچ خامه‌ای",
+      "سوپ قارچ",
+      "قارچ ورقه‌ای",
+      "خامه",
+      "سوپ سفید و کرمی",
+      "فلفل سیاه",
+      "نان برشته کنار سوپ",
+      "قاچ لیمو",
+      "کاسه سوپ سفید"
     ],
     "file": "images/ash-soup-dizi/soup-ghaarch-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "creamy mushroom soup",
+      "mushroom soup",
+      "sliced mushrooms",
+      "cream",
+      "pale creamy soup",
+      "black pepper",
+      "rustic bread on the side",
+      "lemon wedge",
+      "white soup bowl"
+    ]
   },
   {
     "id": "fish-ghezel-fried-polo",
@@ -5706,11 +5850,31 @@
     "category_fa": "ماهی و غذای دریایی",
     "tags_fa": [
       "ماهی",
-      "قزل‌آلا"
+      "قزل‌آلا",
+      "ماهی قزل‌آلای سرخ‌شده",
+      "قزل‌آلای کامل",
+      "ماهی با پوست برشته",
+      "ماهی سرخ‌شده",
+      "سبزی‌پلو",
+      "برنج سبزی‌دار",
+      "سبزی خردشده در برنج",
+      "قاچ لیموترش",
+      "بشقاب ماهی و برنج"
     ],
     "file": "images/seafood/fish-ghezel-fried-polo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fried rainbow trout",
+      "whole trout",
+      "crispy-skinned fish",
+      "pan-fried fish",
+      "sabzi polo",
+      "Persian herbed rice",
+      "chopped herbs in rice",
+      "lemon wedges",
+      "fish and rice plate"
+    ]
   },
   {
     "id": "fish-ghezel-grilled",
