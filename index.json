@@ -5045,11 +5045,35 @@
       "قلیون",
       "قلیان",
       "تک‌نفره",
-      "چایخانه"
+      "چایخانه",
+      "قلیان کلاسیک",
+      "قلیان تک‌نفره",
+      "بدنه فلزی سنتی",
+      "تنه برنجی یا برنزی",
+      "پایه شیشه‌ای شفاف",
+      "کاسه تنباکو",
+      "فویل آلومینیومی",
+      "زغال روی سری",
+      "یک شلنگ",
+      "شلنگ چرمی یا روکش‌دار",
+      "دهانه فلزی"
     ],
     "file": "images/hookah-service/hookah-classic-single.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "classic hookah",
+      "single-hose hookah",
+      "traditional metal stem",
+      "brass or bronze body",
+      "clear glass base",
+      "tobacco bowl",
+      "aluminum foil cover",
+      "charcoal pieces on bowl",
+      "single hose",
+      "textured hookah hose",
+      "metal mouthpiece"
+    ]
   },
   {
     "id": "hookah-modern-glass",
@@ -5058,11 +5082,31 @@
     "tags_fa": [
       "قلیون",
       "شیشه‌ای",
-      "مدرن"
+      "مدرن",
+      "قلیان مدرن",
+      "قلیان شیشه‌ای",
+      "بدنه شفاف",
+      "پایه شیشه‌ای شفاف",
+      "تنه فلزی براق",
+      "سینی فلزی",
+      "کاسه سری",
+      "یک شلنگ مشکی",
+      "طراحی مینیمال"
     ],
     "file": "images/hookah-service/hookah-modern-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "modern hookah",
+      "glass hookah",
+      "transparent body",
+      "clear glass base",
+      "polished metal stem",
+      "metal tray",
+      "hookah bowl",
+      "single black hose",
+      "minimalist design"
+    ]
   },
   {
     "id": "hookah-double-hose",
@@ -5071,11 +5115,28 @@
     "tags_fa": [
       "قلیون",
       "دو شلنگ",
-      "دونفره"
+      "دونفره",
+      "قلیان دو شلنگه",
+      "قلیان سنتی",
+      "دو خروجی شلنگ",
+      "پایه شیشه‌ای",
+      "تنه فلزی",
+      "کاسه تنباکو",
+      "فویل روی سری"
     ],
     "file": "images/hookah-service/hookah-double-hose.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "double-hose hookah",
+      "traditional hookah",
+      "two hose ports",
+      "two hookah hoses",
+      "glass base",
+      "metal stem",
+      "tobacco bowl",
+      "foil-covered bowl"
+    ]
   },
   {
     "id": "hookah-service-tray-tea",
@@ -5085,11 +5146,31 @@
       "قلیون",
       "سینی",
       "چای",
-      "سرویس"
+      "سرویس",
+      "سینی سرو قلیان",
+      "قلیان سنتی",
+      "شلنگ قلیان",
+      "استکان چای",
+      "چای سیاه",
+      "آجیل مخلوط",
+      "ظرف آجیل",
+      "سینی فلزی گرد",
+      "سرو کافه‌ای"
     ],
     "file": "images/hookah-service/hookah-service-tray-tea.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "hookah service tray",
+      "traditional hookah",
+      "hookah hose",
+      "Persian tea glass",
+      "black tea",
+      "mixed nuts",
+      "small nut bowl",
+      "round metal tray",
+      "cafe service presentation"
+    ]
   },
   {
     "id": "hookah-mini-table",
@@ -5098,11 +5179,29 @@
     "tags_fa": [
       "قلیون",
       "رومیزی",
-      "کوچک"
+      "کوچک",
+      "قلیان رومیزی",
+      "قلیان کوچک",
+      "قلیان فلزی سنتی",
+      "بدنه فلزی حکاکی‌شده",
+      "پایه کوتاه",
+      "یک شلنگ",
+      "سری فلزی",
+      "میز گرد سنگی"
     ],
     "file": "images/hookah-service/hookah-mini-table.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tabletop hookah",
+      "mini hookah",
+      "traditional metal hookah",
+      "engraved metal body",
+      "short base",
+      "single hose",
+      "metal bowl assembly",
+      "round stone table"
+    ]
   },
   {
     "id": "coffee-espresso-glass",
