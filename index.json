@@ -29504,7 +29504,15 @@
     ],
     "file": "images/western-appetizers-snacks/snack-fries-crinkle.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "crinkle cut fries",
+      "crinkle-cut potato fries",
+      "ridged french fries",
+      "golden fried potatoes",
+      "crispy potato snack",
+      "plain potato fries"
+    ]
   },
   {
     "id": "snack-potato-cheese-balls-plate",
@@ -29517,7 +29525,15 @@
     ],
     "file": "images/western-appetizers-snacks/snack-potato-cheese-balls-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "potato croquettes",
+      "breaded potato balls",
+      "crispy potato bites",
+      "fried appetizer",
+      "creamy dipping sauce",
+      "golden breadcrumb coating"
+    ]
   },
   {
     "id": "snack-bruschetta-plate",
@@ -29530,7 +29546,16 @@
     ],
     "file": "images/western-appetizers-snacks/snack-bruschetta-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tomato bruschetta",
+      "toasted bread slices",
+      "diced tomatoes",
+      "fresh basil leaves",
+      "olive oil",
+      "Italian appetizer",
+      "tomato basil topping"
+    ]
   },
   {
     "id": "snack-chicken-wings-dip-plate",
@@ -29543,7 +29568,15 @@
     ],
     "file": "images/western-appetizers-snacks/snack-chicken-wings-dip-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "glazed chicken wings",
+      "sticky chicken wings",
+      "chicken wing platter",
+      "creamy dipping sauce",
+      "crispy chicken appetizer",
+      "chopped herb garnish"
+    ]
   },
   {
     "id": "snack-pirashki-sweet",
@@ -29556,7 +29589,15 @@
     ],
     "file": "images/western-appetizers-snacks/snack-pirashki-sweet.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "sweet fried pastries",
+      "filled pastry pockets",
+      "powdered sugar topping",
+      "golden fried dough",
+      "sweet snack",
+      "pastry assortment"
+    ]
   },
   {
     "id": "snack-popcorn-bowl",
@@ -29569,7 +29610,15 @@
     ],
     "file": "images/western-appetizers-snacks/snack-popcorn-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "popcorn",
+      "buttered popcorn",
+      "popped corn kernels",
+      "salty snack",
+      "popcorn bowl",
+      "movie night snack"
+    ]
   },
   {
     "id": "pack-water-large-with-ice",
@@ -29581,7 +29630,15 @@
     ],
     "file": "images/packaged-drinks/pack-water-large-with-ice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "bottled mineral water",
+      "clear plastic water bottle",
+      "chilled drinking water",
+      "ice cubes",
+      "cold beverage",
+      "water bottle condensation"
+    ]
   },
   {
     "id": "pack-delester-bottle-with-ice",
@@ -29593,7 +29650,16 @@
     ],
     "file": "images/packaged-drinks/pack-delester-bottle-with-ice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "non-alcoholic malt beverage",
+      "malt drink bottle",
+      "amber malt beverage",
+      "chilled bottled drink",
+      "glass of malt drink",
+      "ice cubes",
+      "beverage serving"
+    ]
   },
   {
     "id": "pack-soda-water-with-ice",
@@ -29605,7 +29671,16 @@
     ],
     "file": "images/packaged-drinks/pack-soda-water-with-ice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "sparkling water",
+      "carbonated water bottle",
+      "soda water",
+      "clear fizzy drink",
+      "glass with ice cubes",
+      "chilled beverage",
+      "water condensation"
+    ]
   },
   {
     "id": "pack-energy-drink-with-ice",
@@ -29617,7 +29692,15 @@
     ],
     "file": "images/packaged-drinks/pack-energy-drink-with-ice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "energy drink can",
+      "canned energy beverage",
+      "unbranded aluminum can",
+      "glass with ice cubes",
+      "chilled energy drink",
+      "cold beverage presentation"
+    ]
   },
   {
     "id": "pack-ice-tea-bottle-with-ice",
@@ -29629,7 +29712,15 @@
     ],
     "file": "images/packaged-drinks/pack-ice-tea-bottle-with-ice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "iced tea",
+      "bottled iced tea",
+      "amber tea drink",
+      "glass of iced tea",
+      "ice cubes",
+      "chilled tea beverage"
+    ]
   },
   {
     "id": "pack-juice-box-with-ice",
@@ -29641,7 +29732,15 @@
     ],
     "file": "images/packaged-drinks/pack-juice-box-with-ice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "juice carton",
+      "boxed fruit drink",
+      "beverage carton with cap",
+      "chilled packaged drink",
+      "ice cubes",
+      "single serve juice packaging"
+    ]
   },
   {
     "id": "pack-dough-can-with-ice",
@@ -29653,7 +29752,16 @@
     ],
     "file": "images/packaged-drinks/pack-dough-can-with-ice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "doogh",
+      "Persian yogurt drink",
+      "savory yogurt beverage",
+      "canned doogh",
+      "glass of yogurt drink",
+      "ice cubes",
+      "chilled dairy beverage"
+    ]
   },
   {
     "id": "group-breakfast-buffet",
@@ -29665,7 +29773,19 @@
     ],
     "file": "images/platters-group-service/group-breakfast-buffet.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "breakfast buffet platter",
+      "continental breakfast spread",
+      "assorted bread rolls",
+      "fresh fruit platter",
+      "cheese selection",
+      "yogurt bowls",
+      "scrambled eggs",
+      "boiled eggs",
+      "berries and granola",
+      "breakfast catering"
+    ]
   },
   {
     "id": "group-kids-menu",
@@ -29677,7 +29797,17 @@
     ],
     "file": "images/platters-group-service/group-kids-menu.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "kids meal tray",
+      "children's combo meal",
+      "mini cheeseburger",
+      "french fries",
+      "breaded chicken bites",
+      "fresh fruit pieces",
+      "pink drink",
+      "compartment serving tray"
+    ]
   },
   {
     "id": "group-couple-dinner",
@@ -29689,6 +29819,17 @@
     ],
     "file": "images/platters-group-service/group-couple-dinner.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "dinner for two",
+      "two person dinner set",
+      "grilled salmon fillet",
+      "grilled chicken breast",
+      "vegetable side dishes",
+      "two plated entrees",
+      "romantic table setting",
+      "candlelit dinner",
+      "table for two"
+    ]
   }
 ]
