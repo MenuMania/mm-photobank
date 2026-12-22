@@ -5882,11 +5882,29 @@
     "category_fa": "ماهی و غذای دریایی",
     "tags_fa": [
       "ماهی",
-      "قزل‌آلا"
+      "قزل‌آلا",
+      "ماهی قزل‌آلای کبابی",
+      "قزل‌آلای کامل گریل‌شده",
+      "پوست برشته ماهی",
+      "رد گریل روی ماهی",
+      "برش‌های لیمو",
+      "جعفری تازه",
+      "سبزی خردشده روی ماهی",
+      "سرو ماهی کامل در بشقاب"
     ],
     "file": "images/seafood/fish-ghezel-grilled.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "grilled rainbow trout",
+      "whole grilled trout",
+      "crispy fish skin",
+      "grill marks on fish",
+      "lemon slices",
+      "fresh parsley",
+      "chopped herbs on fish",
+      "whole fish plated"
+    ]
   },
   {
     "id": "fish-sabzi-polo-white-fish",
@@ -5895,22 +5913,58 @@
     "tags_fa": [
       "ماهی",
       "سبزی پلو",
-      "نوروز"
+      "نوروز",
+      "سبزی‌پلو با ماهی سفید",
+      "فیله ماهی سفید",
+      "ماهی سرخ‌شده یا تابه‌ای",
+      "سبزی‌پلو",
+      "برنج با سبزی معطر",
+      "قاچ لیموترش",
+      "سرو ماهی و برنج"
     ],
     "file": "images/seafood/fish-sabzi-polo-white-fish.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "sabzi polo with white fish",
+      "white fish fillet",
+      "pan-cooked fish",
+      "Persian herbed rice",
+      "rice with fresh herbs",
+      "lemon wedges",
+      "fish and rice plate"
+    ]
   },
   {
     "id": "shrimp-sokhari",
     "title_fa": "میگو سوخاری",
     "category_fa": "ماهی و غذای دریایی",
     "tags_fa": [
-      "میگو"
+      "میگو",
+      "میگو سوخاری",
+      "میگوی پاک‌شده با دم",
+      "روکش سوخاری ترد",
+      "پودر سوخاری",
+      "میگو سرخ‌شده",
+      "سس دیپ کرمی",
+      "سس کنار غذا",
+      "شوید تازه",
+      "بشقاب میگو"
     ],
     "file": "images/seafood/shrimp-sokhari.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "breaded fried shrimp",
+      "peeled tail-on shrimp",
+      "crispy breading",
+      "breadcrumb coating",
+      "deep-fried shrimp",
+      "creamy dipping sauce",
+      "side dipping sauce",
+      "fresh dill garnish",
+      "plated shrimp appetizer"
+    ]
   },
   {
     "id": "side-mirza-ghasemi-plate",
@@ -5919,11 +5973,32 @@
     "tags_fa": [
       "پیش‌غذا",
       "مخلفات",
-      "میرزا قاسمی"
+      "میرزا قاسمی",
+      "خوراک بادمجان شمالی",
+      "بادمجان کبابی",
+      "بادمجان دودی",
+      "گوجه‌فرنگی پخته",
+      "تخم‌مرغ",
+      "سیر",
+      "نان پیتا یا نان تخت",
+      "گوجه کبابی",
+      "سرو در بشقاب"
     ],
     "file": "images/persian-appetizers-sides/side-mirza-ghasemi-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Mirza Ghasemi",
+      "Northern Iranian eggplant dish",
+      "grilled eggplant",
+      "smoky eggplant",
+      "cooked tomatoes",
+      "eggs",
+      "garlic",
+      "pita or flatbread",
+      "grilled tomato",
+      "plated Persian appetizer"
+    ]
   },
   {
     "id": "side-kashk-bademjan-plate",
@@ -5932,11 +6007,30 @@
     "tags_fa": [
       "پیش‌غذا",
       "مخلفات",
-      "کشک بادمجان"
+      "کشک بادمجان",
+      "بادمجان له‌شده",
+      "کشک سفید",
+      "سس کشک",
+      "نعناع داغ",
+      "نعناع سرخ‌شده",
+      "گردوی خردشده",
+      "روغن روی سطح",
+      "سرو در بشقاب"
     ],
     "file": "images/persian-appetizers-sides/side-kashk-bademjan-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Kashk Bademjan",
+      "mashed eggplant dip",
+      "kashk whey",
+      "white whey sauce",
+      "fried mint",
+      "crispy mint garnish",
+      "chopped walnuts",
+      "oil drizzle",
+      "plated Persian dip"
+    ]
   },
   {
     "id": "side-salad-shirazi-bowl",
@@ -5945,11 +6039,28 @@
     "tags_fa": [
       "پیش‌غذا",
       "مخلفات",
-      "سالاد شیرازی"
+      "سالاد شیرازی",
+      "خیار نگینی",
+      "گوجه‌فرنگی نگینی",
+      "پیاز قرمز خردشده",
+      "سبزی معطر خردشده",
+      "آب‌لیمو یا لیموترش",
+      "سالاد سبزیجات تازه",
+      "کاسه سالاد"
     ],
     "file": "images/persian-appetizers-sides/side-salad-shirazi-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Shirazi salad",
+      "diced cucumber",
+      "diced tomato",
+      "chopped red onion",
+      "chopped fresh herbs",
+      "lime or lemon juice",
+      "fresh vegetable salad",
+      "salad bowl"
+    ]
   },
   {
     "id": "side-mast-khiar-bowl",
@@ -5958,11 +6069,28 @@
     "tags_fa": [
       "پیش‌غذا",
       "مخلفات",
-      "ماست و خیار"
+      "ماست و خیار",
+      "ماست چکیده",
+      "خیار خردشده",
+      "گردو",
+      "مغز گردو",
+      "گلبرگ گل محمدی خشک",
+      "دیپ ماستی",
+      "کاسه سرامیکی"
     ],
     "file": "images/persian-appetizers-sides/side-mast-khiar-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mast o khiar",
+      "Persian yogurt and cucumber dip",
+      "thick yogurt",
+      "chopped cucumber",
+      "walnuts",
+      "dried rose petals",
+      "yogurt dip",
+      "ceramic bowl"
+    ]
   },
   {
     "id": "side-mast-musir-bowl",
@@ -5971,11 +6099,28 @@
     "tags_fa": [
       "پیش‌غذا",
       "مخلفات",
-      "ماست موسیر"
+      "ماست موسیر",
+      "ماست چکیده",
+      "موسیر خردشده",
+      "تکه‌های موسیر",
+      "پیاز ریز خردشده",
+      "سبزی خردشده",
+      "دیپ ماستی سفید",
+      "کاسه سرامیکی"
     ],
     "file": "images/persian-appetizers-sides/side-mast-musir-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mast o musir",
+      "Persian shallot yogurt",
+      "thick yogurt",
+      "chopped Persian shallots",
+      "small diced shallot pieces",
+      "chopped herbs",
+      "white yogurt dip",
+      "ceramic bowl"
+    ]
   },
   {
     "id": "side-zeytoon-parvardeh-bowl",
