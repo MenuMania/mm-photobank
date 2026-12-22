@@ -3407,11 +3407,35 @@
     "category_fa": "آبمیوه، معجون و شربت سنتی",
     "tags_fa": [
       "معجون",
-      "آبمیوه‌فروشی"
+      "آبمیوه‌فروشی",
+      "معجون سنتی",
+      "دسر مقوی مغزها",
+      "مخلوط مغزها و موز",
+      "موز برش‌خورده",
+      "گردو",
+      "مغز گردوی خردشده",
+      "پودر نارگیل",
+      "بستنی اسکوپی",
+      "عسل",
+      "جام پایه‌دار شیشه‌ای",
+      "لایه‌های مغزی"
     ],
     "file": "images/juices-traditional-syrups/majoon-classic.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "traditional majoon",
+      "Persian nut and banana shake bowl",
+      "mixed nuts and banana",
+      "sliced banana",
+      "walnuts",
+      "chopped walnuts",
+      "shredded coconut",
+      "scoop of ice cream",
+      "honey",
+      "stemmed glass dessert bowl",
+      "layered nut mixture"
+    ]
   },
   {
     "id": "sharbat-sekanjebin-glass",
@@ -3421,11 +3445,25 @@
       "شربت",
       "سنتی",
       "سکنجبین",
-      "خیار"
+      "خیار",
+      "شربت سکنجبین",
+      "نوشیدنی سنتی ایرانی",
+      "شربت سبز روشن",
+      "یخ قالبی",
+      "لیوان بلند شیشه‌ای",
+      "نوشیدنی خنک"
     ],
     "file": "images/juices-traditional-syrups/sharbat-sekanjebin-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "sekanjebin sharbat",
+      "traditional Persian drink",
+      "pale green syrup drink",
+      "ice cubes",
+      "tall clear glass",
+      "chilled beverage"
+    ]
   },
   {
     "id": "sharbat-khakshir-glass",
@@ -3434,11 +3472,27 @@
     "tags_fa": [
       "شربت",
       "سنتی",
-      "خاکشیر"
+      "خاکشیر",
+      "شربت خاکشیر",
+      "دانه‌های خاکشیر",
+      "دانه‌های ریز معلق",
+      "نوشیدنی سنتی ایرانی",
+      "یخ قالبی",
+      "لیوان بلند شیشه‌ای",
+      "شربت روشن"
     ],
     "file": "images/juices-traditional-syrups/sharbat-khakshir-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "khakshir seed drink",
+      "flixweed seed drink",
+      "tiny suspended seeds",
+      "traditional Persian sharbat",
+      "ice cubes",
+      "tall clear glass",
+      "pale drink"
+    ]
   },
   {
     "id": "sharbat-tokhm-sharbati-glass",
@@ -3447,11 +3501,27 @@
     "tags_fa": [
       "شربت",
       "سنتی",
-      "تخم شربتی"
+      "تخم شربتی",
+      "شربت تخم شربتی",
+      "دانه‌های تخم شربتی",
+      "دانه‌های سیاه لعاب‌دار",
+      "نوشیدنی سنتی ایرانی",
+      "یخ قالبی",
+      "لیوان بلند شیشه‌ای",
+      "شربت روشن"
     ],
     "file": "images/juices-traditional-syrups/sharbat-tokhm-sharbati-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "basil seed drink",
+      "tokhm sharbati sharbat",
+      "black gelatinous basil seeds",
+      "traditional Persian drink",
+      "ice cubes",
+      "tall clear glass",
+      "pale sharbat"
+    ]
   },
   {
     "id": "doogh-glass",
@@ -3459,11 +3529,29 @@
     "category_fa": "آبمیوه، معجون و شربت سنتی",
     "tags_fa": [
       "دوغ",
-      "لبنیات"
+      "لبنیات",
+      "دوغ سنتی",
+      "نوشیدنی ماستی",
+      "دوغ سفید",
+      "کف دوغ",
+      "نعناع خشک خردشده",
+      "پودر نعناع روی سطح",
+      "لیوان کوتاه شیشه‌ای",
+      "نوشیدنی لبنی خنک"
     ],
     "file": "images/juices-traditional-syrups/doogh-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "traditional doogh",
+      "yogurt drink",
+      "white doogh",
+      "foamy yogurt drink",
+      "dried mint",
+      "mint garnish on top",
+      "short clear glass",
+      "chilled dairy beverage"
+    ]
   },
   {
     "id": "doogh-bottle",
@@ -3471,11 +3559,27 @@
     "category_fa": "آبمیوه، معجون و شربت سنتی",
     "tags_fa": [
       "دوغ",
-      "لبنیات"
+      "لبنیات",
+      "دوغ بطری",
+      "دوغ سفید",
+      "نوشیدنی لبنی",
+      "بطری شیشه‌ای",
+      "بطری باریک گردن‌دار",
+      "قطرات آب روی بطری",
+      "نوشیدنی خنک"
     ],
     "file": "images/juices-traditional-syrups/doogh-bottle.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "bottled doogh",
+      "white yogurt drink",
+      "dairy beverage",
+      "glass bottle",
+      "narrow-neck bottle",
+      "condensation on bottle",
+      "chilled drink"
+    ]
   },
   {
     "id": "icecream-saffron-cup",
@@ -3483,11 +3587,29 @@
     "category_fa": "بستنی و فالوده",
     "tags_fa": [
       "بستنی سنتی",
-      "زعفران"
+      "زعفران",
+      "بستنی سنتی زعفرانی",
+      "بستنی زعفرانی",
+      "اسکوپ بستنی",
+      "رنگ زرد زعفرانی",
+      "پسته خردشده",
+      "خرده پسته روی بستنی",
+      "ظرف کاغذی بستنی",
+      "سرو تک‌اسکوپ"
     ],
     "file": "images/ice-cream-faloodeh/icecream-saffron-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian saffron ice cream",
+      "saffron ice cream",
+      "ice cream scoop",
+      "saffron yellow color",
+      "chopped pistachios",
+      "pistachio topping",
+      "paper ice cream cup",
+      "single scoop serving"
+    ]
   },
   {
     "id": "icecream-saffron-wafer-sandwich",
@@ -3495,11 +3617,29 @@
     "category_fa": "بستنی و فالوده",
     "tags_fa": [
       "بستنی سنتی",
-      "زعفران"
+      "زعفران",
+      "بستنی سنتی زعفرانی نونی",
+      "ساندویچ بستنی",
+      "بستنی زعفرانی",
+      "دو لایه ویفر",
+      "بیسکویت ویفری مستطیلی",
+      "رشته زعفران داخل بستنی",
+      "بافت خامه‌ای بستنی",
+      "دسر دستی"
     ],
     "file": "images/ice-cream-faloodeh/icecream-saffron-wafer-sandwich.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian saffron ice cream sandwich",
+      "ice cream sandwich",
+      "saffron ice cream",
+      "two wafer layers",
+      "rectangular wafer biscuits",
+      "saffron threads in ice cream",
+      "creamy ice cream texture",
+      "handheld frozen dessert"
+    ]
   },
   {
     "id": "icecream-scoop-vanilla",
