@@ -23076,7 +23076,18 @@
     ],
     "file": "images/ice-cream-faloodeh/paloodeh-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian fruit faloodeh",
+      "fruit granita",
+      "shaved ice dessert",
+      "diced melon",
+      "cantaloupe cubes",
+      "green melon",
+      "fresh mint leaves",
+      "chilled fruit dessert",
+      "ceramic serving bowl"
+    ]
   },
   {
     "id": "bastani-chubi-stick",
@@ -23088,7 +23099,16 @@
     ],
     "file": "images/ice-cream-faloodeh/bastani-chubi-stick.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chocolate coated ice cream bar",
+      "chocolate shell",
+      "chocolate covered popsicle",
+      "ice cream on a stick",
+      "frozen dessert",
+      "crunchy chocolate coating",
+      "wooden popsicle stick"
+    ]
   },
   {
     "id": "dessert-cheesecake-ny-with-coffee",
@@ -23101,7 +23121,18 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cheesecake-ny-with-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "New York cheesecake",
+      "classic baked cheesecake",
+      "cheesecake slice",
+      "graham cracker crust",
+      "berry compote",
+      "red berry topping",
+      "coffee cup",
+      "espresso coffee",
+      "cafe dessert plate"
+    ]
   },
   {
     "id": "dessert-cheesecake-berry-with-coffee",
@@ -23114,7 +23145,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cheesecake-berry-with-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "strawberry cheesecake",
+      "berry cheesecake slice",
+      "fresh strawberry topping",
+      "strawberry glaze",
+      "cream cheese filling",
+      "biscuit crumb crust",
+      "coffee pairing",
+      "cafe dessert"
+    ]
   },
   {
     "id": "dessert-cheesecake-blueberry-whole",
@@ -23127,7 +23168,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cheesecake-blueberry-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "whole blueberry cheesecake",
+      "blueberry topped cheesecake",
+      "fresh blueberries",
+      "baked cheesecake",
+      "cream cheese cake",
+      "crumb crust",
+      "round celebration cake",
+      "cake stand"
+    ]
   },
   {
     "id": "dessert-cheesecake-blueberry-with-coffee",
@@ -23140,7 +23191,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cheesecake-blueberry-with-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "blueberry cheesecake slice",
+      "blueberry compote",
+      "fresh blueberries",
+      "cream cheese filling",
+      "biscuit crust",
+      "coffee cup",
+      "coffee and cake",
+      "cafe dessert plate"
+    ]
   },
   {
     "id": "dessert-cheesecake-lotus-with-coffee",
@@ -23153,7 +23214,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cheesecake-lotus-with-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Lotus Biscoff cheesecake",
+      "cookie butter cheesecake",
+      "caramelized biscuit topping",
+      "Biscoff cookie garnish",
+      "cream cheese filling",
+      "biscuit crumb base",
+      "coffee cup",
+      "coffee pairing"
+    ]
   },
   {
     "id": "dessert-cheesecake-nutella-whole",
@@ -23166,7 +23237,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cheesecake-nutella-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "whole Nutella cheesecake",
+      "chocolate hazelnut cheesecake",
+      "chocolate spread topping",
+      "chopped hazelnuts",
+      "piped chocolate cream",
+      "chocolate crumb crust",
+      "round celebration cake",
+      "cake stand"
+    ]
   },
   {
     "id": "dessert-cheesecake-nutella-with-coffee",
@@ -23179,7 +23260,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cheesecake-nutella-with-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Nutella cheesecake slice",
+      "chocolate hazelnut spread",
+      "glossy chocolate topping",
+      "chopped hazelnuts",
+      "chocolate cookie crust",
+      "coffee cup",
+      "coffee and cake",
+      "cafe dessert"
+    ]
   },
   {
     "id": "dessert-cheesecake-san-sebastian-with-coffee",
@@ -23192,7 +23283,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cheesecake-san-sebastian-with-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "San Sebastian cheesecake",
+      "Basque burnt cheesecake",
+      "burnt caramelized top",
+      "crustless cheesecake",
+      "creamy cheesecake slice",
+      "coffee cup",
+      "coffee pairing",
+      "cafe dessert plate"
+    ]
   },
   {
     "id": "dessert-cheesecake-oreo-whole",
@@ -23205,7 +23306,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cheesecake-oreo-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "whole Oreo cheesecake",
+      "cookies and cream cheesecake",
+      "Oreo cookie topping",
+      "crushed chocolate sandwich cookies",
+      "speckled cream filling",
+      "chocolate cookie crust",
+      "round cheesecake",
+      "cake stand"
+    ]
   },
   {
     "id": "dessert-cheesecake-oreo-with-coffee",
@@ -23218,7 +23329,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cheesecake-oreo-with-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Oreo cheesecake slice",
+      "cookies and cream dessert",
+      "crushed Oreo topping",
+      "chocolate cookie base",
+      "cream cheese filling",
+      "coffee cup",
+      "coffee and cake",
+      "cafe dessert"
+    ]
   },
   {
     "id": "dessert-cheesecake-pistachio-whole",
@@ -23231,7 +23352,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cheesecake-pistachio-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "whole pistachio cheesecake",
+      "pistachio topping",
+      "chopped pistachios",
+      "green pistachio glaze",
+      "cream cheese filling",
+      "biscuit crumb crust",
+      "round cheesecake",
+      "cake stand"
+    ]
   },
   {
     "id": "dessert-cheesecake-pistachio-with-coffee",
@@ -23244,7 +23375,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cheesecake-pistachio-with-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pistachio cheesecake slice",
+      "chopped pistachio topping",
+      "green pistachio cream",
+      "cream cheese filling",
+      "biscuit crust",
+      "coffee cup",
+      "coffee and cake",
+      "cafe dessert"
+    ]
   },
   {
     "id": "dessert-cake-chocolate-wet-with-coffee",
@@ -23256,7 +23397,18 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-chocolate-wet-with-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "moist chocolate cake",
+      "chocolate fudge cake",
+      "chocolate ganache",
+      "dark chocolate shavings",
+      "rich chocolate sponge",
+      "cake slice",
+      "coffee cup",
+      "coffee pairing",
+      "cafe dessert"
+    ]
   },
   {
     "id": "dessert-cake-carrot-with-coffee",
@@ -23268,7 +23420,18 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-carrot-with-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "carrot cake slice",
+      "layered carrot cake",
+      "cream cheese frosting",
+      "grated carrot",
+      "walnut garnish",
+      "spiced cake layers",
+      "coffee cup",
+      "coffee and cake",
+      "cafe dessert"
+    ]
   },
   {
     "id": "dessert-cake-tres-leches-with-coffee",
@@ -23280,7 +23443,18 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-tres-leches-with-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tres leches cake",
+      "three milk cake",
+      "milk soaked sponge cake",
+      "white cream topping",
+      "cinnamon dusting",
+      "moist milk cake slice",
+      "coffee cup",
+      "coffee pairing",
+      "cafe dessert"
+    ]
   },
   {
     "id": "dessert-cake-red-velvet-whole",
@@ -23292,7 +23466,16 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-red-velvet-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "whole red velvet cake",
+      "red velvet layer cake",
+      "deep red sponge layers",
+      "white cream cheese frosting",
+      "red cake crumbs",
+      "layered celebration cake",
+      "round cake stand"
+    ]
   },
   {
     "id": "dessert-cake-red-velvet-with-coffee",
@@ -23304,7 +23487,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-red-velvet-with-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "red velvet cake slice",
+      "red sponge layers",
+      "cream cheese frosting",
+      "white frosting topping",
+      "red cake crumb garnish",
+      "coffee cup",
+      "coffee and cake",
+      "cafe dessert"
+    ]
   },
   {
     "id": "dessert-cake-mocha-mousse-whole",
@@ -23316,7 +23509,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-mocha-mousse-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "whole mocha mousse cake",
+      "coffee chocolate cake",
+      "chocolate mousse frosting",
+      "cocoa powder dusting",
+      "piped chocolate rosettes",
+      "chocolate shavings",
+      "round celebration cake",
+      "cake stand"
+    ]
   },
   {
     "id": "dessert-cake-mocha-mousse-with-coffee",
@@ -23328,7 +23531,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-mocha-mousse-with-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mocha mousse cake slice",
+      "coffee flavored mousse",
+      "chocolate sponge base",
+      "cocoa dusted topping",
+      "chocolate cream garnish",
+      "coffee cup",
+      "coffee pairing",
+      "cafe dessert"
+    ]
   },
   {
     "id": "dessert-cake-black-forest-slice",
@@ -23340,7 +23553,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-black-forest-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Black Forest cake slice",
+      "chocolate sponge layers",
+      "whipped cream layers",
+      "cherry filling",
+      "maraschino cherries",
+      "chocolate shavings",
+      "layered chocolate cherry cake",
+      "cafe dessert"
+    ]
   },
   {
     "id": "dessert-cake-black-forest-whole",
@@ -23352,7 +23575,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-black-forest-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "whole Black Forest cake",
+      "chocolate sponge layers",
+      "whipped cream frosting",
+      "cherry topping",
+      "whole cherries",
+      "chocolate flakes",
+      "round celebration cake",
+      "cake stand"
+    ]
   },
   {
     "id": "dessert-cake-black-forest-with-coffee",
@@ -23364,7 +23597,18 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-black-forest-with-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Black Forest cake slice",
+      "chocolate cake layers",
+      "whipped cream filling",
+      "cherry pieces",
+      "chocolate curls",
+      "cherry garnish",
+      "coffee cup",
+      "coffee and cake",
+      "cafe dessert"
+    ]
   },
   {
     "id": "dessert-cake-date-whole",
