@@ -26609,7 +26609,17 @@
     ],
     "file": "images/seafood/seafood-mix-tray.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mixed seafood platter",
+      "whole grilled fish",
+      "grilled shrimp",
+      "calamari rings",
+      "lemon wedges",
+      "cherry tomatoes",
+      "parsley garnish",
+      "seafood medley"
+    ]
   },
   {
     "id": "calamari-plate",
@@ -26620,7 +26630,15 @@
     ],
     "file": "images/seafood/calamari-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fried calamari rings",
+      "breaded squid rings",
+      "crispy seafood appetizer",
+      "golden fried squid",
+      "dipping sauce",
+      "crunchy coating"
+    ]
   },
   {
     "id": "side-mirza-ghasemi-pan",
@@ -26633,7 +26651,16 @@
     ],
     "file": "images/persian-appetizers-sides/side-mirza-ghasemi-pan.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian mirza ghasemi",
+      "smoky eggplant dip",
+      "tomato and eggplant",
+      "garlic slices",
+      "tomato garlic eggplant",
+      "cast iron skillet",
+      "Persian appetizer"
+    ]
   },
   {
     "id": "side-kashk-bademjan-bowl",
@@ -26646,7 +26673,16 @@
     ],
     "file": "images/persian-appetizers-sides/side-kashk-bademjan-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian kashk bademjan",
+      "mashed eggplant dip",
+      "whey topping",
+      "fried onions",
+      "dried mint garnish",
+      "creamy eggplant appetizer",
+      "earthenware bowl"
+    ]
   },
   {
     "id": "side-borani-esfenaj",
@@ -26659,7 +26695,16 @@
     ],
     "file": "images/persian-appetizers-sides/side-borani-esfenaj.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian spinach borani",
+      "spinach yogurt dip",
+      "eggplant pieces",
+      "walnut pieces",
+      "garlic yogurt",
+      "herbed yogurt appetizer",
+      "olive oil drizzle"
+    ]
   },
   {
     "id": "side-zeytoon-bowl",
@@ -26672,7 +26717,16 @@
     ],
     "file": "images/persian-appetizers-sides/side-zeytoon-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian marinated olives",
+      "green olives",
+      "olive brine",
+      "marinated green olives",
+      "lemon peel",
+      "chili pieces",
+      "olive appetizer"
+    ]
   },
   {
     "id": "side-sir-torshi-bowl",
@@ -26685,7 +26739,15 @@
     ],
     "file": "images/persian-appetizers-sides/side-sir-torshi-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian pickled garlic",
+      "garlic cloves in vinegar",
+      "garlic pickle",
+      "whole peeled garlic cloves",
+      "traditional Persian condiment",
+      "pickled garlic bowl"
+    ]
   },
   {
     "id": "side-pickled-onion-plate",
@@ -26698,7 +26760,15 @@
     ],
     "file": "images/persian-appetizers-sides/side-pickled-onion-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian sumac onions",
+      "sliced red onion",
+      "sumac seasoning",
+      "raw onion salad",
+      "purple onion rings",
+      "Persian kebab accompaniment"
+    ]
   },
   {
     "id": "side-kookoo-bademjan-plate",
@@ -26711,7 +26781,16 @@
     ],
     "file": "images/persian-appetizers-sides/side-kookoo-bademjan-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian eggplant kuku",
+      "eggplant frittata",
+      "pan fried eggplant omelet",
+      "sliced herb omelet",
+      "pomegranate seed garnish",
+      "fresh herb garnish",
+      "Persian appetizer"
+    ]
   },
   {
     "id": "side-salad-makaroni-bowl",
@@ -26724,7 +26803,17 @@
     ],
     "file": "images/persian-appetizers-sides/side-salad-makaroni-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian macaroni salad",
+      "creamy pasta salad",
+      "short tube pasta",
+      "diced carrots",
+      "green peas",
+      "corn kernels",
+      "red onion slices",
+      "mayonnaise dressing"
+    ]
   },
   {
     "id": "side-doymaj-bowl",
@@ -26737,7 +26826,16 @@
     ],
     "file": "images/persian-appetizers-sides/side-doymaj-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian dooymaj",
+      "Azerbaijani bread and cheese dish",
+      "crumbled flatbread",
+      "white cheese",
+      "fresh chopped herbs",
+      "walnut pieces",
+      "savory bread salad"
+    ]
   },
   {
     "id": "side-nan-panir-sabzi-roll",
@@ -26750,7 +26848,16 @@
     ],
     "file": "images/persian-appetizers-sides/side-nan-panir-sabzi-roll.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian bread cheese herb wraps",
+      "lavash wraps",
+      "white cheese filling",
+      "fresh leafy herbs",
+      "walnut pieces",
+      "Persian herb and cheese sandwich",
+      "rolled flatbread"
+    ]
   },
   {
     "id": "pizza-supreme-slice",
@@ -26762,7 +26869,18 @@
     ],
     "file": "images/pizza/pizza-supreme-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "supreme pizza slice",
+      "ground beef topping",
+      "black olives",
+      "green bell pepper",
+      "red bell pepper",
+      "mushroom slices",
+      "melted mozzarella",
+      "tomato sauce",
+      "thick pizza crust"
+    ]
   },
   {
     "id": "pizza-beef-alfredo-slice",
@@ -26774,7 +26892,16 @@
     ],
     "file": "images/pizza/pizza-beef-alfredo-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "beef alfredo pizza",
+      "creamy white sauce",
+      "beef strips",
+      "melted mozzarella",
+      "garlic cream sauce",
+      "pizza slice",
+      "herb seasoning"
+    ]
   },
   {
     "id": "pizza-roast-beef-slice",
@@ -26786,7 +26913,15 @@
     ],
     "file": "images/pizza/pizza-roast-beef-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "roast beef pizza slice",
+      "shredded roast beef",
+      "melted mozzarella",
+      "tomato pizza sauce",
+      "beef topping",
+      "thick crust pizza"
+    ]
   },
   {
     "id": "pizza-four-seasons-slice",
@@ -26798,7 +26933,16 @@
     ],
     "file": "images/pizza/pizza-four-seasons-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "four seasons pizza",
+      "mushroom topping",
+      "black olives",
+      "bell pepper",
+      "ham topping",
+      "melted mozzarella",
+      "mixed pizza toppings"
+    ]
   },
   {
     "id": "pizza-bbq-chicken-slice",
@@ -26810,7 +26954,16 @@
     ],
     "file": "images/pizza/pizza-bbq-chicken-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "barbecue chicken pizza",
+      "grilled chicken pieces",
+      "barbecue sauce",
+      "red onion",
+      "melted mozzarella",
+      "sweet smoky topping",
+      "pizza slice"
+    ]
   },
   {
     "id": "pizza-hot-mexican-slice",
@@ -26822,7 +26975,16 @@
     ],
     "file": "images/pizza/pizza-hot-mexican-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "spicy Mexican pizza",
+      "seasoned ground meat",
+      "red and green bell peppers",
+      "corn kernels",
+      "chili seasoning",
+      "melted cheese",
+      "spicy pizza slice"
+    ]
   },
   {
     "id": "pizza-filetto-slice",
@@ -26834,7 +26996,16 @@
     ],
     "file": "images/pizza/pizza-filetto-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "filetto steak pizza",
+      "beef steak strips",
+      "garlic topping",
+      "minced garlic",
+      "melted mozzarella",
+      "white cheese sauce",
+      "pizza slice"
+    ]
   },
   {
     "id": "pizza-mushroom-slice",
@@ -26846,7 +27017,15 @@
     ],
     "file": "images/pizza/pizza-mushroom-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mushroom cheese pizza",
+      "sliced mushrooms",
+      "melted mozzarella",
+      "tomato pizza sauce",
+      "stretchy cheese",
+      "pizza slice"
+    ]
   },
   {
     "id": "pizza-sausage-slice",
@@ -26858,7 +27037,15 @@
     ],
     "file": "images/pizza/pizza-sausage-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "sausage and ham pizza",
+      "hot dog sausage pieces",
+      "ham slices",
+      "melted mozzarella",
+      "tomato pizza sauce",
+      "meat lover pizza slice"
+    ]
   },
   {
     "id": "pizza-four-cheese-whole",
@@ -26902,7 +27089,15 @@
     ],
     "file": "images/pizza/pizza-four-cheese-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "four cheese pizza",
+      "melted cheese blend",
+      "golden browned cheese",
+      "stretchy mozzarella",
+      "cheese pizza slice",
+      "thick pizza crust"
+    ]
   },
   {
     "id": "pizza-italian-thin-slice",
@@ -26914,7 +27109,16 @@
     ],
     "file": "images/pizza/pizza-italian-thin-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Italian thin crust pizza",
+      "thin pizza crust",
+      "melted mozzarella",
+      "tomato sauce",
+      "herb seasoning",
+      "simple cheese pizza",
+      "crispy edge"
+    ]
   },
   {
     "id": "pizza-shrimp-whole",
@@ -26926,7 +27130,17 @@
     ],
     "file": "images/pizza/pizza-shrimp-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "whole shrimp pizza",
+      "shrimp topping",
+      "peeled shrimp",
+      "melted mozzarella",
+      "tomato pizza sauce",
+      "fresh herb garnish",
+      "round pizza",
+      "seafood pizza"
+    ]
   },
   {
     "id": "pizza-shrimp-slice",
