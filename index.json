@@ -7390,11 +7390,33 @@
     "tags_fa": [
       "ساندویچ",
       "دونر",
-      "کباب ترکی"
+      "کباب ترکی",
+      "ساندویچ دونر گوشت",
+      "گوشت دونر برش‌خورده",
+      "ورقه‌های نازک گوشت گریل‌شده",
+      "نان باگت",
+      "کاهو سبز",
+      "گوجه‌فرنگی حلقه‌ای",
+      "پیاز قرمز حلقه‌ای",
+      "خیارشور حلقه‌ای",
+      "سس سفید",
+      "ساندویچ گوشت و سبزیجات"
     ],
     "file": "images/sandwiches/sandwich-doner-beef-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "beef doner sandwich",
+      "sliced beef doner",
+      "thin grilled meat slices",
+      "baguette bread",
+      "green lettuce",
+      "tomato slices",
+      "red onion rings",
+      "pickle slices",
+      "white sauce",
+      "beef and vegetable sandwich"
+    ]
   },
   {
     "id": "sandwich-doner-chicken-baguette",
@@ -7403,11 +7425,33 @@
     "tags_fa": [
       "ساندویچ",
       "دونر",
-      "مرغ"
+      "مرغ",
+      "ساندویچ دونر مرغ",
+      "مرغ دونر ورقه‌ای",
+      "تکه‌های مرغ گریل‌شده",
+      "نان باگت",
+      "کاهو سبز",
+      "گوجه‌فرنگی حلقه‌ای",
+      "پیاز قرمز حلقه‌ای",
+      "خیارشور",
+      "سس سفید",
+      "ساندویچ مرغ و سبزیجات"
     ],
     "file": "images/sandwiches/sandwich-doner-chicken-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken doner sandwich",
+      "sliced chicken doner",
+      "grilled chicken strips",
+      "baguette bread",
+      "green lettuce",
+      "tomato slices",
+      "red onion rings",
+      "pickles",
+      "white sauce",
+      "chicken and vegetable sandwich"
+    ]
   },
   {
     "id": "jegar-jegar-skewer",
@@ -7415,11 +7459,29 @@
     "category_fa": "جگرکی و کباب سیخی",
     "tags_fa": [
       "جگرکی",
-      "جگر"
+      "جگر",
+      "سیخ جگر",
+      "جگر گوسفندی کبابی",
+      "قطعات مکعبی جگر",
+      "جگر روی سیخ فلزی",
+      "کباب روی منقل زغالی",
+      "زغال سرخ",
+      "رد برشته گریل",
+      "کباب جگر"
     ],
     "file": "images/jigar-kebab-skewers/jegar-jegar-skewer.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "liver kebab skewer",
+      "grilled lamb liver",
+      "cubed liver pieces",
+      "liver on metal skewers",
+      "charcoal grilled kebab",
+      "glowing charcoal",
+      "browned grill marks",
+      "Persian liver kebab"
+    ]
   },
   {
     "id": "jegar-jegar-plate",
@@ -7427,11 +7489,33 @@
     "category_fa": "جگرکی و کباب سیخی",
     "tags_fa": [
       "جگرکی",
-      "جگر"
+      "جگر",
+      "خوراک جگر",
+      "جگر کبابی خردشده",
+      "تکه‌های جگر گریل‌شده",
+      "نان تخت ایرانی",
+      "گوجه کبابی",
+      "پیاز قرمز خلالی",
+      "ریحان تازه",
+      "سبزی تازه",
+      "سماق روی پیاز",
+      "بشقاب خوراک جگر"
     ],
     "file": "images/jigar-kebab-skewers/jegar-jegar-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "grilled liver plate",
+      "chopped grilled liver",
+      "grilled liver pieces",
+      "Persian flatbread",
+      "grilled tomato",
+      "sliced red onion",
+      "fresh basil",
+      "fresh herbs",
+      "sumac on onion",
+      "Persian liver kebab plate"
+    ]
   },
   {
     "id": "jegar-del-skewer",
@@ -7439,11 +7523,29 @@
     "category_fa": "جگرکی و کباب سیخی",
     "tags_fa": [
       "جگرکی",
-      "دل"
+      "دل",
+      "سیخ دل",
+      "دل گوسفندی کبابی",
+      "قطعات مکعبی دل",
+      "دل روی سیخ فلزی",
+      "کباب روی منقل زغالی",
+      "زغال سرخ",
+      "رد برشته گریل",
+      "کباب دل"
     ],
     "file": "images/jigar-kebab-skewers/jegar-del-skewer.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "heart kebab skewer",
+      "grilled lamb heart",
+      "cubed heart pieces",
+      "heart on metal skewers",
+      "charcoal grilled kebab",
+      "glowing charcoal",
+      "browned grill marks",
+      "Persian heart kebab"
+    ]
   },
   {
     "id": "jegar-del-plate",
@@ -7451,11 +7553,31 @@
     "category_fa": "جگرکی و کباب سیخی",
     "tags_fa": [
       "جگرکی",
-      "دل"
+      "دل",
+      "خوراک دل کبابی",
+      "تکه‌های دل گریل‌شده",
+      "دل گوسفندی",
+      "نان تخت ایرانی",
+      "گوجه کبابی",
+      "پیاز قرمز خلالی",
+      "ریحان تازه",
+      "سبزی تازه",
+      "بشقاب خوراک کباب"
     ],
     "file": "images/jigar-kebab-skewers/jegar-del-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "grilled heart plate",
+      "grilled heart pieces",
+      "lamb heart",
+      "Persian flatbread",
+      "grilled tomato",
+      "sliced red onion",
+      "fresh basil",
+      "fresh herbs",
+      "Persian kebab plate"
+    ]
   },
   {
     "id": "jegar-gholveh-skewer",
@@ -7463,11 +7585,29 @@
     "category_fa": "جگرکی و کباب سیخی",
     "tags_fa": [
       "جگرکی",
-      "قلوه"
+      "قلوه",
+      "سیخ قلوه",
+      "قلوه گوسفندی کبابی",
+      "قطعات قلوه روی سیخ",
+      "قلوه گریل‌شده",
+      "کباب روی منقل زغالی",
+      "زغال سرخ",
+      "رد برشته گریل",
+      "کباب قلوه"
     ],
     "file": "images/jigar-kebab-skewers/jegar-gholveh-skewer.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "kidney kebab skewer",
+      "grilled lamb kidney",
+      "kidney pieces on skewers",
+      "grilled kidney",
+      "charcoal grilled kebab",
+      "glowing charcoal",
+      "browned grill marks",
+      "Persian kidney kebab"
+    ]
   },
   {
     "id": "jegar-gholveh-plate",
@@ -7475,11 +7615,31 @@
     "category_fa": "جگرکی و کباب سیخی",
     "tags_fa": [
       "جگرکی",
-      "قلوه"
+      "قلوه",
+      "خوراک قلوه کبابی",
+      "تکه‌های قلوه گریل‌شده",
+      "قلوه گوسفندی",
+      "نان تخت ایرانی",
+      "گوجه کبابی",
+      "پیاز قرمز خلالی",
+      "ریحان تازه",
+      "سبزی تازه",
+      "بشقاب خوراک کباب"
     ],
     "file": "images/jigar-kebab-skewers/jegar-gholveh-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "grilled kidney plate",
+      "grilled kidney pieces",
+      "lamb kidney",
+      "Persian flatbread",
+      "grilled tomato",
+      "sliced red onion",
+      "fresh basil",
+      "fresh herbs",
+      "Persian kebab plate"
+    ]
   },
   {
     "id": "jegar-mix-tray",
