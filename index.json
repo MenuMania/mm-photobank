@@ -10647,11 +10647,33 @@
       "شیک",
       "میلک‌شیک",
       "نوتلا",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "شیک نوتلا",
+      "میلک‌شیک شکلات فندقی",
+      "شیک شکلاتی",
+      "کرم کاکائو و فندق",
+      "سس شکلات",
+      "رگه‌های شکلات",
+      "بافت غلیظ و کف‌دار",
+      "لیوان پلاستیکی بیرون‌بر",
+      "درب گنبدی",
+      "نی روشن"
     ],
     "file": "images/shakes-smoothies-frappe/shake-nutella-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Nutella shake",
+      "chocolate hazelnut milkshake",
+      "chocolate shake",
+      "cocoa hazelnut spread",
+      "chocolate sauce",
+      "chocolate drizzle",
+      "thick frothy texture",
+      "takeaway plastic cup",
+      "dome lid",
+      "light-colored straw"
+    ]
   },
   {
     "id": "shake-caramel-glass",
@@ -10660,11 +10682,31 @@
     "tags_fa": [
       "شیک",
       "میلک‌شیک",
-      "کارامل"
+      "کارامل",
+      "شیک کارامل",
+      "میلک‌شیک کاراملی",
+      "نوشیدنی شیری غلیظ",
+      "خامه زده‌شده",
+      "سس کارامل",
+      "رگه‌های کارامل",
+      "تاپینگ خامه",
+      "جام شیشه‌ای پایه‌دار",
+      "نوشیدنی دسرگونه"
     ],
     "file": "images/shakes-smoothies-frappe/shake-caramel-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "caramel shake",
+      "caramel milkshake",
+      "thick milky drink",
+      "whipped cream",
+      "caramel sauce",
+      "caramel drizzle",
+      "whipped topping",
+      "stemmed milkshake glass",
+      "dessert-style beverage"
+    ]
   },
   {
     "id": "shake-peanut-butter-glass",
@@ -10673,11 +10715,30 @@
     "tags_fa": [
       "شیک",
       "میلک‌شیک",
-      "کره بادام‌زمینی"
+      "کره بادام‌زمینی",
+      "شیک کره بادام‌زمینی",
+      "میلک‌شیک بادام‌زمینی",
+      "بادام‌زمینی خردشده",
+      "خامه زده‌شده",
+      "سس کارامل یا کره بادام‌زمینی",
+      "نوشیدنی شیری غلیظ",
+      "جام شیشه‌ای بلند",
+      "شیک مغزدار"
     ],
     "file": "images/shakes-smoothies-frappe/shake-peanut-butter-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "peanut butter shake",
+      "peanut butter milkshake",
+      "peanut butter",
+      "chopped peanuts",
+      "whipped cream",
+      "caramel or peanut butter drizzle",
+      "thick milkshake",
+      "tall glass",
+      "nutty milkshake"
+    ]
   },
   {
     "id": "shake-oreo-takeaway",
@@ -10687,11 +10748,33 @@
       "شیک",
       "میلک‌شیک",
       "اورئو",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "شیک اورئو",
+      "میلک‌شیک بیسکویتی",
+      "شیک کوکی و خامه",
+      "بیسکویت شکلاتی کرم‌دار",
+      "خرده بیسکویت",
+      "پودر بیسکویت روی شیک",
+      "شیک سفید و شکلاتی",
+      "لیوان پلاستیکی بیرون‌بر",
+      "درب گنبدی",
+      "نی مشکی"
     ],
     "file": "images/shakes-smoothies-frappe/shake-oreo-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Oreo shake",
+      "cookie milkshake",
+      "cookies and cream shake",
+      "chocolate sandwich cookies",
+      "cookie crumbs",
+      "crushed cookie topping",
+      "cookies and cream drink",
+      "takeaway plastic cup",
+      "dome lid",
+      "black straw"
+    ]
   },
   {
     "id": "shake-lotus-glass",
@@ -10700,11 +10783,33 @@
     "tags_fa": [
       "شیک",
       "میلک‌شیک",
-      "لوتوس"
+      "لوتوس",
+      "شیک لوتوس",
+      "میلک‌شیک بیسکویت لوتوس",
+      "شیک بیسکویتی",
+      "بیسکویت کاراملی",
+      "بیسکویت لوتوس",
+      "خرده بیسکویت",
+      "خامه زده‌شده",
+      "سس کارامل",
+      "رگه‌های سس",
+      "جام شیشه‌ای بلند"
     ],
     "file": "images/shakes-smoothies-frappe/shake-lotus-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Lotus shake",
+      "Lotus Biscoff milkshake",
+      "cookie milkshake",
+      "caramelized biscuit",
+      "Biscoff biscuit",
+      "cookie crumbs",
+      "whipped cream",
+      "caramel sauce",
+      "sauce drizzle",
+      "tall glass"
+    ]
   },
   {
     "id": "shake-pistachio-takeaway",
@@ -10714,11 +10819,33 @@
       "شیک",
       "میلک‌شیک",
       "پسته",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "شیک پسته",
+      "میلک‌شیک پسته",
+      "نوشیدنی پسته‌ای",
+      "مغز پسته خردشده",
+      "پسته روی نوشیدنی",
+      "شیک سبزرنگ",
+      "لیوان پلاستیکی بیرون‌بر",
+      "درب گنبدی",
+      "نی شفاف",
+      "نوشیدنی غلیظ"
     ],
     "file": "images/shakes-smoothies-frappe/shake-pistachio-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pistachio shake",
+      "pistachio milkshake",
+      "pistachio drink",
+      "chopped pistachios",
+      "pistachio garnish",
+      "green milkshake",
+      "takeaway plastic cup",
+      "dome lid",
+      "clear straw",
+      "thick beverage"
+    ]
   },
   {
     "id": "shake-banana-takeaway",
@@ -10728,11 +10855,32 @@
       "شیک",
       "میلک‌شیک",
       "موز",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "شیک موز",
+      "میلک‌شیک موز",
+      "نوشیدنی موزی",
+      "شیک شیری",
+      "بافت غلیظ و یکدست",
+      "لیوان پلاستیکی بیرون‌بر",
+      "درب تخت",
+      "نی کاغذی",
+      "نوشیدنی میوه‌ای"
     ],
     "file": "images/shakes-smoothies-frappe/shake-banana-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "banana shake",
+      "banana milkshake",
+      "banana drink",
+      "banana",
+      "milky shake",
+      "thick smooth texture",
+      "takeaway plastic cup",
+      "flat lid",
+      "paper straw",
+      "fruit milkshake"
+    ]
   },
   {
     "id": "shake-mango-glass",
@@ -10741,11 +10889,33 @@
     "tags_fa": [
       "شیک",
       "میلک‌شیک",
-      "انبه"
+      "انبه",
+      "شیک انبه",
+      "میلک‌شیک انبه",
+      "نوشیدنی انبه‌ای",
+      "انبه تازه",
+      "برش انبه",
+      "تکه‌های مکعبی انبه",
+      "خامه زده‌شده",
+      "تاپینگ خامه",
+      "جام شیشه‌ای بلند",
+      "شیک میوه‌ای"
     ],
     "file": "images/shakes-smoothies-frappe/shake-mango-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mango shake",
+      "mango milkshake",
+      "mango drink",
+      "fresh mango",
+      "mango slices",
+      "diced mango pieces",
+      "whipped cream",
+      "cream topping",
+      "tall glass",
+      "fruit milkshake"
+    ]
   },
   {
     "id": "shake-mulberry-glass",
