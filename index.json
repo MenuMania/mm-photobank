@@ -8483,11 +8483,32 @@
     "category_fa": "قهوه گرم",
     "tags_fa": [
       "قهوه",
-      "ماکیاتو"
+      "ماکیاتو",
+      "اسپرسو ماکیاتو",
+      "اسپرسو",
+      "قهوه غلیظ",
+      "لکه شیر",
+      "فوم شیر",
+      "خامه شیر",
+      "فنجان سرامیکی",
+      "نعلبکی",
+      "قهوه داغ"
     ],
     "file": "images/hot-coffee/coffee-macchiato-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "espresso macchiato",
+      "macchiato",
+      "espresso",
+      "strong coffee",
+      "milk mark",
+      "milk foam",
+      "dollop of milk foam",
+      "ceramic cup",
+      "saucer",
+      "hot coffee"
+    ]
   },
   {
     "id": "coffee-mocha-plain",
@@ -8496,11 +8517,30 @@
     "tags_fa": [
       "قهوه",
       "موکا",
-      "شکلات"
+      "شکلات",
+      "قهوه موکا",
+      "قهوه شکلاتی",
+      "اسپرسو و شیر",
+      "فوم شیر",
+      "پودر کاکائو",
+      "رویه شکلاتی",
+      "فنجان سرامیکی",
+      "نوشیدنی گرم"
     ],
     "file": "images/hot-coffee/coffee-mocha-plain.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mocha",
+      "mocha coffee",
+      "chocolate coffee",
+      "espresso and milk",
+      "milk foam",
+      "cocoa powder",
+      "chocolate topping",
+      "ceramic cup",
+      "hot beverage"
+    ]
   },
   {
     "id": "coffee-mocha-glass",
@@ -8509,11 +8549,31 @@
     "tags_fa": [
       "قهوه",
       "موکا",
-      "شکلات"
+      "شکلات",
+      "موکا شکلاتی",
+      "قهوه شکلاتی",
+      "لیوان شیشه‌ای",
+      "سس شکلات",
+      "رگه‌های شکلات",
+      "فوم قهوه",
+      "پودر کاکائو",
+      "نوشیدنی شیری",
+      "قهوه سرد؟"
     ],
     "file": "images/hot-coffee/coffee-mocha-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mocha",
+      "chocolate mocha",
+      "chocolate coffee",
+      "glass serving",
+      "chocolate sauce",
+      "chocolate drizzle",
+      "coffee foam",
+      "cocoa powder",
+      "milk coffee"
+    ]
   },
   {
     "id": "coffee-caramel-macchiato-cup",
@@ -8521,11 +8581,33 @@
     "category_fa": "قهوه گرم",
     "tags_fa": [
       "قهوه",
-      "کارامل"
+      "کارامل",
+      "کارامل ماکیاتو",
+      "ماکیاتو کارامل",
+      "قهوه اسپرسو",
+      "شیر بخار داده",
+      "فوم شیر",
+      "سس کارامل",
+      "طرح شبکه‌ای کارامل",
+      "فنجان سرامیکی",
+      "نعلبکی",
+      "نوشیدنی گرم"
     ],
     "file": "images/hot-coffee/coffee-caramel-macchiato-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "caramel macchiato",
+      "caramel macchiato coffee",
+      "espresso",
+      "steamed milk",
+      "milk foam",
+      "caramel sauce",
+      "caramel lattice drizzle",
+      "ceramic cup",
+      "saucer",
+      "hot beverage"
+    ]
   },
   {
     "id": "coffee-spanish-latte-glass",
@@ -8534,11 +8616,31 @@
     "tags_fa": [
       "قهوه",
       "لاته",
-      "شیر عسل"
+      "شیر عسل",
+      "اسپانیش لاته",
+      "لاته اسپانیایی",
+      "قهوه شیری",
+      "اسپرسو و شیر",
+      "لایه شیر",
+      "لایه قهوه",
+      "فوم سطحی",
+      "لیوان شیشه‌ای",
+      "نوشیدنی گرم"
     ],
     "file": "images/hot-coffee/coffee-spanish-latte-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Spanish latte",
+      "Spanish-style latte",
+      "milky coffee",
+      "espresso and milk",
+      "milk layer",
+      "coffee layer",
+      "surface foam",
+      "glass tumbler",
+      "hot beverage"
+    ]
   },
   {
     "id": "coffee-turkish-tray",
@@ -8546,11 +8648,35 @@
     "category_fa": "قهوه گرم",
     "tags_fa": [
       "قهوه",
-      "ترک"
+      "ترک",
+      "قهوه ترک",
+      "سرو قهوه ترک",
+      "جذوه مسی",
+      "قهوه‌جوش مسی",
+      "فنجان قهوه",
+      "سینی مسی",
+      "آب کنار قهوه",
+      "شیرینی لوکوم",
+      "راحت‌الحلقوم",
+      "سرو سنتی",
+      "قهوه آسیاب‌ریز"
     ],
     "file": "images/hot-coffee/coffee-turkish-tray.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Turkish coffee",
+      "Turkish coffee service",
+      "copper cezve",
+      "copper coffee pot",
+      "coffee cup",
+      "copper serving tray",
+      "glass of water",
+      "Turkish delight",
+      "lokum",
+      "traditional coffee service",
+      "finely ground coffee"
+    ]
   },
   {
     "id": "coffee-nescafe-cup",
@@ -8559,11 +8685,30 @@
     "tags_fa": [
       "قهوه",
       "نسکافه",
-      "فوری"
+      "فوری",
+      "قهوه فوری",
+      "قهوه فوری فومی",
+      "نوشیدنی قهوه",
+      "فنجان سرامیکی",
+      "فوم سطحی",
+      "کف قهوه",
+      "قهوه با شیر",
+      "نوشیدنی گرم"
     ],
     "file": "images/hot-coffee/coffee-nescafe-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "instant coffee",
+      "Nescafe-style coffee",
+      "foamy instant coffee",
+      "coffee beverage",
+      "ceramic mug",
+      "surface foam",
+      "coffee froth",
+      "milk coffee",
+      "hot drink"
+    ]
   },
   {
     "id": "coffee-affogato-hot-cup",
@@ -8572,11 +8717,32 @@
     "tags_fa": [
       "قهوه",
       "بستنی",
-      "آفوگاتو"
+      "آفوگاتو",
+      "آفوگاتو با بستنی",
+      "بستنی وانیلی",
+      "اسپرسو",
+      "شات اسپرسو",
+      "قهوه داغ و بستنی",
+      "فنجان سرامیکی",
+      "نعلبکی",
+      "دسر قهوه",
+      "دسر ایتالیایی"
     ],
     "file": "images/hot-coffee/coffee-affogato-hot-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "affogato",
+      "ice cream affogato",
+      "vanilla ice cream",
+      "espresso",
+      "espresso shot",
+      "hot coffee and ice cream",
+      "ceramic cup",
+      "saucer",
+      "coffee dessert",
+      "Italian dessert"
+    ]
   },
   {
     "id": "coffee-saffron-latte-cup",
