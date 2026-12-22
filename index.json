@@ -22536,7 +22536,17 @@
     ],
     "file": "images/juices-traditional-syrups/juice-banana-milk-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "banana milk",
+      "banana milkshake",
+      "creamy banana drink",
+      "banana smoothie",
+      "takeaway milk drink",
+      "plastic bottle",
+      "single serve bottle",
+      "pale creamy beverage"
+    ]
   },
   {
     "id": "juice-strawberry-milk-takeaway",
@@ -22549,7 +22559,17 @@
     ],
     "file": "images/juices-traditional-syrups/juice-strawberry-milk-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "strawberry milk",
+      "strawberry milkshake",
+      "pink creamy drink",
+      "strawberry smoothie",
+      "takeaway milk drink",
+      "plastic bottle",
+      "single serve bottle",
+      "fresh strawberries"
+    ]
   },
   {
     "id": "juice-cocktail-takeaway",
@@ -22562,7 +22582,17 @@
     ],
     "file": "images/juices-traditional-syrups/juice-cocktail-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mixed fruit juice",
+      "fruit cocktail juice",
+      "blended fruit drink",
+      "orange pink juice",
+      "visible fruit pulp",
+      "takeaway juice",
+      "plastic bottle",
+      "single serve bottle"
+    ]
   },
   {
     "id": "juice-carrot-icecream-mug",
@@ -22574,7 +22604,17 @@
     ],
     "file": "images/juices-traditional-syrups/juice-carrot-icecream-mug.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "carrot juice with ice cream",
+      "carrot juice",
+      "vanilla ice cream scoop",
+      "carrot drink",
+      "glass pitcher",
+      "orange beverage",
+      "creamy topping",
+      "carrot garnish"
+    ]
   },
   {
     "id": "juice-orange-icecream-glass",
@@ -22586,7 +22626,16 @@
     ],
     "file": "images/juices-traditional-syrups/juice-orange-icecream-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "orange juice with ice cream",
+      "orange juice float",
+      "vanilla ice cream scoop",
+      "orange drink",
+      "tall sundae glass",
+      "creamy topping",
+      "chilled fruit drink"
+    ]
   },
   {
     "id": "sharbat-sekanjebin-pitcher",
@@ -22600,7 +22649,17 @@
     ],
     "file": "images/juices-traditional-syrups/sharbat-sekanjebin-pitcher.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "sekangabin syrup drink",
+      "Persian mint vinegar syrup",
+      "mint drink",
+      "fresh mint leaves",
+      "glass pitcher",
+      "ice cubes",
+      "drinking glasses",
+      "traditional Persian sherbet"
+    ]
   },
   {
     "id": "sharbat-khakshir-pitcher",
@@ -22613,7 +22672,17 @@
     ],
     "file": "images/juices-traditional-syrups/sharbat-khakshir-pitcher.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "khakshir drink",
+      "Persian flixweed seed drink",
+      "seeded sherbet",
+      "tiny brown seeds",
+      "glass pitcher",
+      "drinking glasses",
+      "traditional Persian beverage",
+      "light brown drink"
+    ]
   },
   {
     "id": "sharbat-tokhm-sharbati-pitcher",
@@ -22626,7 +22695,17 @@
     ],
     "file": "images/juices-traditional-syrups/sharbat-tokhm-sharbati-pitcher.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tokhm sharbati drink",
+      "basil seed drink",
+      "Persian basil seed sherbet",
+      "black basil seeds",
+      "glass pitcher",
+      "drinking glasses",
+      "iced traditional drink",
+      "seeded beverage"
+    ]
   },
   {
     "id": "sharbat-bidmeshk-pitcher",
@@ -22639,7 +22718,17 @@
     ],
     "file": "images/juices-traditional-syrups/sharbat-bidmeshk-pitcher.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "bidmeshk sherbet",
+      "willow flower drink",
+      "Persian herbal syrup drink",
+      "pale pink beverage",
+      "glass pitcher",
+      "ice cubes",
+      "drinking glasses",
+      "traditional Persian sherbet"
+    ]
   },
   {
     "id": "sharbat-rose-pitcher",
@@ -22652,7 +22741,17 @@
     ],
     "file": "images/juices-traditional-syrups/sharbat-rose-pitcher.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "rosewater sherbet",
+      "rose syrup drink",
+      "Persian rose drink",
+      "pink beverage",
+      "rose petals",
+      "glass pitcher",
+      "drinking glasses",
+      "traditional Persian sherbet"
+    ]
   },
   {
     "id": "sharbat-saffron-pitcher",
@@ -22665,7 +22764,16 @@
     ],
     "file": "images/juices-traditional-syrups/sharbat-saffron-pitcher.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "saffron sherbet",
+      "Persian saffron drink",
+      "golden saffron beverage",
+      "saffron threads",
+      "glass pitcher",
+      "drinking glasses",
+      "traditional Persian syrup drink"
+    ]
   },
   {
     "id": "sharbat-sour-cherry-pitcher",
@@ -22678,7 +22786,17 @@
     ],
     "file": "images/juices-traditional-syrups/sharbat-sour-cherry-pitcher.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "sour cherry sherbet",
+      "cherry syrup drink",
+      "dark red fruit drink",
+      "sour cherries",
+      "glass pitcher",
+      "drinking glasses",
+      "traditional Persian sharbat",
+      "iced cherry beverage"
+    ]
   },
   {
     "id": "sharbat-lemon-pitcher",
@@ -22691,7 +22809,17 @@
     ],
     "file": "images/juices-traditional-syrups/sharbat-lemon-pitcher.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "lemon sherbet",
+      "lemonade",
+      "fresh lemon slices",
+      "lemon drink",
+      "glass pitcher",
+      "drinking glasses",
+      "ice cubes",
+      "citrus beverage"
+    ]
   },
   {
     "id": "sharbat-tamarind-glass",
@@ -22704,7 +22832,16 @@
     ],
     "file": "images/juices-traditional-syrups/sharbat-tamarind-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tamarind sherbet",
+      "tamarind drink",
+      "brown tamarind beverage",
+      "ice cubes",
+      "tall drinking glass",
+      "tamarind fruit",
+      "Persian summer drink"
+    ]
   },
   {
     "id": "sharbat-tamarind-pitcher",
@@ -22717,7 +22854,17 @@
     ],
     "file": "images/juices-traditional-syrups/sharbat-tamarind-pitcher.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tamarind sherbet",
+      "tamarind drink",
+      "brown tamarind beverage",
+      "glass pitcher",
+      "drinking glasses",
+      "ice cubes",
+      "tamarind pods",
+      "Persian summer drink"
+    ]
   },
   {
     "id": "sharbat-rhubarb-glass",
@@ -22730,7 +22877,16 @@
     ],
     "file": "images/juices-traditional-syrups/sharbat-rhubarb-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "rhubarb sherbet",
+      "rhubarb drink",
+      "pink rhubarb beverage",
+      "ice cubes",
+      "tall drinking glass",
+      "rhubarb stalks",
+      "fruit syrup drink"
+    ]
   },
   {
     "id": "sharbat-rhubarb-pitcher",
@@ -22743,7 +22899,16 @@
     ],
     "file": "images/juices-traditional-syrups/sharbat-rhubarb-pitcher.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "rhubarb sherbet",
+      "rhubarb drink",
+      "pink rhubarb beverage",
+      "glass pitcher",
+      "rhubarb pieces",
+      "drinking glasses",
+      "traditional fruit drink"
+    ]
   },
   {
     "id": "sharbat-bahar-narenj-glass",
@@ -22756,7 +22921,16 @@
     ],
     "file": "images/juices-traditional-syrups/sharbat-bahar-narenj-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "orange blossom sherbet",
+      "bitter orange blossom drink",
+      "orange flower beverage",
+      "pale golden drink",
+      "orange blossom flower",
+      "ice cubes",
+      "tall drinking glass"
+    ]
   },
   {
     "id": "sharbat-bahar-narenj-pitcher",
@@ -22769,7 +22943,16 @@
     ],
     "file": "images/juices-traditional-syrups/sharbat-bahar-narenj-pitcher.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "orange blossom sherbet",
+      "bitter orange blossom drink",
+      "orange flower beverage",
+      "glass pitcher",
+      "orange blossom flowers",
+      "drinking glasses",
+      "pale golden Persian drink"
+    ]
   },
   {
     "id": "doogh-kooze",
@@ -22781,7 +22964,16 @@
     ],
     "file": "images/juices-traditional-syrups/doogh-kooze.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian doogh",
+      "traditional yogurt drink",
+      "savory yogurt beverage",
+      "earthenware jug",
+      "clay pot",
+      "dried mint garnish",
+      "white cultured drink"
+    ]
   },
   {
     "id": "icecream-saffron-kilo",
@@ -22793,7 +22985,16 @@
     ],
     "file": "images/ice-cream-faloodeh/icecream-saffron-kilo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian saffron ice cream",
+      "traditional Iranian ice cream",
+      "saffron gelato",
+      "pistachio garnish",
+      "saffron strands",
+      "bulk ice cream tub",
+      "creamy yellow dessert"
+    ]
   },
   {
     "id": "icecream-sundae-banana-split",
@@ -22805,7 +23006,20 @@
     ],
     "file": "images/ice-cream-faloodeh/icecream-sundae-banana-split.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "banana split sundae",
+      "three scoop ice cream",
+      "banana halves",
+      "chocolate ice cream",
+      "vanilla ice cream",
+      "strawberry ice cream",
+      "whipped cream",
+      "maraschino cherry",
+      "chocolate sauce",
+      "chopped nuts",
+      "glass dessert dish"
+    ]
   },
   {
     "id": "icecream-gelato-cup",
@@ -22817,7 +23031,17 @@
     ],
     "file": "images/ice-cream-faloodeh/icecream-gelato-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "gelato cup",
+      "three flavor gelato",
+      "pink green vanilla scoops",
+      "mixed berry garnish",
+      "pistachio garnish",
+      "plastic dessert cup",
+      "ice cream spoon",
+      "Italian style ice cream"
+    ]
   },
   {
     "id": "faloodeh-shirazi-takeaway",
@@ -22829,7 +23053,17 @@
     ],
     "file": "images/ice-cream-faloodeh/faloodeh-shirazi-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Shirazi faloodeh",
+      "Persian frozen dessert",
+      "rosewater vermicelli dessert",
+      "thin frozen noodles",
+      "lime wedges",
+      "fresh mint leaves",
+      "takeaway dessert cup",
+      "traditional Iranian dessert"
+    ]
   },
   {
     "id": "paloodeh-bowl",
