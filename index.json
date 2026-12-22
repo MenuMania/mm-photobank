@@ -15592,11 +15592,28 @@
     "category_fa": "پلو و خورش ایرانی",
     "tags_fa": [
       "غذای ایرانی",
-      "کوکو سبزی"
+      "کوکو سبزی",
+      "کوکوی سبزیجات",
+      "کوکو ایرانی",
+      "سبزی معطر",
+      "تخم مرغ",
+      "بافت برشته",
+      "ماست چکیده",
+      "جعفری تازه"
     ],
     "file": "images/persian-rice-stews/irani-kookoo-sabzi-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "kuku sabzi",
+      "Persian herb frittata",
+      "Iranian herb omelette",
+      "fresh herbs",
+      "egg dish",
+      "golden pan-fried crust",
+      "yogurt garnish",
+      "parsley"
+    ]
   },
   {
     "id": "irani-rolet-morgh-chelo",
@@ -15604,11 +15621,28 @@
     "category_fa": "پلو و خورش ایرانی",
     "tags_fa": [
       "غذای ایرانی",
-      "رولت مرغ"
+      "رولت مرغ",
+      "رولت مرغ شکم‌پر",
+      "سینه مرغ رول‌شده",
+      "مرغ برش‌خورده",
+      "چلو",
+      "برنج سفید",
+      "سس خامه‌ای",
+      "جعفری خردشده"
     ],
     "file": "images/persian-rice-stews/irani-rolet-morgh-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken roulade",
+      "stuffed chicken roll",
+      "rolled chicken breast",
+      "sliced chicken",
+      "Persian rice",
+      "white rice",
+      "creamy sauce",
+      "chopped parsley"
+    ]
   },
   {
     "id": "irani-khorak-morgh-plate",
@@ -15616,11 +15650,28 @@
     "category_fa": "پلو و خورش ایرانی",
     "tags_fa": [
       "غذای ایرانی",
-      "خوراک مرغ"
+      "خوراک مرغ",
+      "مرغ با سیب زمینی",
+      "ران مرغ",
+      "مرغ پخته",
+      "سیب زمینی",
+      "سس قهوه‌ای",
+      "جعفری خردشده",
+      "خوراک ایرانی"
     ],
     "file": "images/persian-rice-stews/irani-khorak-morgh-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian chicken stew",
+      "chicken and potatoes",
+      "chicken thigh",
+      "braised chicken",
+      "potatoes",
+      "brown sauce",
+      "chopped parsley",
+      "Iranian chicken dish"
+    ]
   },
   {
     "id": "irani-beryani-plate",
@@ -15628,11 +15679,28 @@
     "category_fa": "پلو و خورش ایرانی",
     "tags_fa": [
       "غذای ایرانی",
-      "بریانی اصفهان"
+      "بریانی اصفهان",
+      "بریانی اصفهانی",
+      "گوشت چرخ‌کرده",
+      "نان تخت",
+      "پیاز داغ",
+      "ماست نعنا",
+      "نعناع تازه",
+      "غذای سنتی اصفهان"
     ],
     "file": "images/persian-rice-stews/irani-beryani-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Isfahan biryani",
+      "Beryani Esfahani",
+      "spiced minced meat",
+      "flatbread",
+      "fried onions",
+      "mint yogurt drink",
+      "fresh mint",
+      "traditional Isfahan food"
+    ]
   },
   {
     "id": "rice-plain-plate",
@@ -15640,11 +15708,29 @@
     "category_fa": "پلو و خورش ایرانی",
     "tags_fa": [
       "برنج",
-      "چلو"
+      "چلو",
+      "چلو ساده",
+      "برنج سفید",
+      "برنج ایرانی",
+      "برنج دانه بلند",
+      "برنج آبکش",
+      "برنج زعفرانی",
+      "زعفران دم‌کرده",
+      "دورچین برنج"
     ],
     "file": "images/persian-rice-stews/rice-plain-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "plain chelow",
+      "Persian steamed rice",
+      "white long-grain rice",
+      "basmati-style rice",
+      "steamed rice",
+      "saffron rice garnish",
+      "saffron-tinted rice",
+      "rice side dish"
+    ]
   },
   {
     "id": "dizi-tilit",
@@ -15652,11 +15738,28 @@
     "category_fa": "آش، سوپ و دیزی",
     "tags_fa": [
       "دیزی",
-      "آبگوشت"
+      "آبگوشت",
+      "دیزی سنگی",
+      "تلیت آبگوشت",
+      "آبگوشت با نخود",
+      "گوشت پخته",
+      "نان تریدشده",
+      "نخود",
+      "کاسه آبگوشت"
     ],
     "file": "images/ash-soup-dizi/dizi-tilit.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "dizi",
+      "Persian abgoosht",
+      "traditional meat and chickpea stew",
+      "bread-soaked broth",
+      "cooked meat",
+      "chickpeas",
+      "Persian stew bowl",
+      "tilit"
+    ]
   },
   {
     "id": "dizi-goosht-koobideh",
@@ -15664,11 +15767,30 @@
     "category_fa": "آش، سوپ و دیزی",
     "tags_fa": [
       "دیزی",
-      "آبگوشت"
+      "آبگوشت",
+      "دیزی سنگی",
+      "گوشت‌کوبیده",
+      "گوشت کوبیده",
+      "نخود",
+      "نان سنگک",
+      "پیاز قرمز",
+      "سبزی خوردن",
+      "ظرف سفالی"
     ],
     "file": "images/ash-soup-dizi/dizi-goosht-koobideh.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian dizi",
+      "abgoosht",
+      "mashed meat and chickpeas",
+      "pounded stew",
+      "chickpeas",
+      "Persian flatbread",
+      "red onion",
+      "fresh herbs",
+      "clay pot"
+    ]
   },
   {
     "id": "ash-doogh-bowl",
@@ -15676,11 +15798,28 @@
     "category_fa": "آش، سوپ و دیزی",
     "tags_fa": [
       "آش",
-      "دوغ"
+      "دوغ",
+      "آش دوغ",
+      "آش ایرانی",
+      "آش سفید",
+      "نخود",
+      "سبزی آش",
+      "نعناع خشک",
+      "کاسه آش"
     ],
     "file": "images/ash-soup-dizi/ash-doogh-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "ash doogh",
+      "Persian yogurt soup",
+      "Azeri yogurt soup",
+      "yogurt broth",
+      "chickpeas",
+      "herbs",
+      "dried mint",
+      "soup bowl"
+    ]
   },
   {
     "id": "ash-anar-bowl",
@@ -15688,11 +15827,29 @@
     "category_fa": "آش، سوپ و دیزی",
     "tags_fa": [
       "آش",
-      "انار"
+      "انار",
+      "آش انار",
+      "آش ایرانی",
+      "آش سبزی",
+      "دانه انار",
+      "انار تازه",
+      "سبزی خردشده",
+      "حبوبات",
+      "کاسه آش"
     ],
     "file": "images/ash-soup-dizi/ash-anar-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "ash anar",
+      "Persian pomegranate soup",
+      "Iranian herb soup",
+      "pomegranate seeds",
+      "fresh pomegranate",
+      "chopped herbs",
+      "legumes",
+      "soup bowl"
+    ]
   },
   {
     "id": "ash-jo-bowl",
@@ -15700,11 +15857,31 @@
     "category_fa": "آش، سوپ و دیزی",
     "tags_fa": [
       "آش",
-      "جو"
+      "جو",
+      "آش جو",
+      "آش جو ایرانی",
+      "سوپ جو غلیظ",
+      "جو پخته",
+      "سبزی آش",
+      "کشک",
+      "پیاز داغ",
+      "نعناع داغ",
+      "کاسه آش"
     ],
     "file": "images/ash-soup-dizi/ash-jo-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "ash jo",
+      "Persian barley soup",
+      "thick barley soup",
+      "cooked barley",
+      "soup herbs",
+      "kashk",
+      "fried onions",
+      "mint oil garnish",
+      "soup bowl"
+    ]
   },
   {
     "id": "ash-sholeh-ghalamkar-bowl",
@@ -15712,22 +15889,62 @@
     "category_fa": "آش، سوپ و دیزی",
     "tags_fa": [
       "آش",
-      "شله‌قلمکار"
+      "شله‌قلمکار",
+      "آش شله قلمکار",
+      "شله قلمکار",
+      "آش سنتی ایرانی",
+      "حبوبات",
+      "گوشت ریش‌ریش",
+      "سبزی آش",
+      "کشک",
+      "پیاز داغ",
+      "کاسه آش"
     ],
     "file": "images/ash-soup-dizi/ash-sholeh-ghalamkar-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "ash sholeh ghalamkar",
+      "Persian thick stew soup",
+      "traditional Iranian ash",
+      "mixed legumes",
+      "shredded meat",
+      "herbs",
+      "kashk",
+      "fried onions",
+      "soup bowl"
+    ]
   },
   {
     "id": "soup-morgh-bowl",
     "title_fa": "سوپ مرغ",
     "category_fa": "آش، سوپ و دیزی",
     "tags_fa": [
-      "سوپ"
+      "سوپ",
+      "سوپ مرغ",
+      "سوپ مرغ و سبزیجات",
+      "مرغ ریش‌ریش",
+      "هویج",
+      "آب مرغ",
+      "جعفری",
+      "برش لیمو",
+      "نان تست",
+      "کاسه سوپ"
     ],
     "file": "images/ash-soup-dizi/soup-morgh-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken soup",
+      "chicken vegetable soup",
+      "shredded chicken",
+      "carrots",
+      "chicken broth",
+      "parsley",
+      "lemon slice",
+      "bread accompaniment",
+      "soup bowl"
+    ]
   },
   {
     "id": "fish-ghezel-stuffed",
@@ -15735,11 +15952,29 @@
     "category_fa": "ماهی و غذای دریایی",
     "tags_fa": [
       "ماهی",
-      "قزل‌آلا"
+      "قزل‌آلا",
+      "ماهی قزل آلا شکم پر",
+      "قزل‌آلای کامل",
+      "ماهی شکم‌پر",
+      "ماهی تنوری",
+      "برش لیمو",
+      "سبزی معطر",
+      "مواد میانی کوسکوس",
+      "بشقاب غذا"
     ],
     "file": "images/seafood/fish-ghezel-stuffed.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "stuffed trout",
+      "whole rainbow trout",
+      "stuffed whole fish",
+      "baked fish",
+      "lemon slices",
+      "fresh herbs",
+      "couscous stuffing",
+      "fish entree"
+    ]
   },
   {
     "id": "fish-ghezel-sokhari",
@@ -15747,11 +15982,29 @@
     "category_fa": "ماهی و غذای دریایی",
     "tags_fa": [
       "ماهی",
-      "قزل‌آلا"
+      "قزل‌آلا",
+      "ماهی قزل آلا سوخاری",
+      "فیله ماهی سوخاری",
+      "ماهی سوخاری",
+      "پودر سوخاری",
+      "سیب زمینی سرخ کرده",
+      "لیمو",
+      "جعفری",
+      "غذای دریایی"
     ],
     "file": "images/seafood/fish-ghezel-sokhari.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "breaded trout",
+      "fried trout fillet",
+      "crispy fried fish",
+      "breadcrumb coating",
+      "French fries",
+      "lemon wedge",
+      "parsley garnish",
+      "seafood plate"
+    ]
   },
   {
     "id": "fish-sabzi-polo-plate",
@@ -15760,11 +16013,28 @@
     "tags_fa": [
       "ماهی",
       "سبزی پلو",
-      "نوروز"
+      "نوروز",
+      "سبزی پلو با ماهی",
+      "ماهی سرخ‌شده",
+      "فیله ماهی",
+      "برنج سبزی‌دار",
+      "شوید و سبزی معطر",
+      "غذای ایرانی",
+      "بشقاب ماهی"
     ],
     "file": "images/seafood/fish-sabzi-polo-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "sabzi polo ba mahi",
+      "Persian herb rice with fish",
+      "pan-fried fish fillet",
+      "herbed rice",
+      "dill rice",
+      "fresh herbs",
+      "Iranian cuisine",
+      "fish and rice"
+    ]
   },
   {
     "id": "fish-salmon-grilled",
@@ -15772,11 +16042,31 @@
     "category_fa": "ماهی و غذای دریایی",
     "tags_fa": [
       "سالمون",
-      "ماهی"
+      "ماهی",
+      "ماهی سالمون گریل",
+      "فیله سالمون",
+      "ماهی کبابی",
+      "سالمون برشته",
+      "بروکلی",
+      "کدو سبز گریل",
+      "فلفل دلمه‌ای کبابی",
+      "گوجه کبابی",
+      "سبزیجات گریل"
     ],
     "file": "images/seafood/fish-salmon-grilled.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "grilled salmon",
+      "salmon fillet",
+      "grilled fish",
+      "seared salmon",
+      "broccoli",
+      "grilled zucchini",
+      "grilled bell pepper",
+      "grilled tomato",
+      "roasted vegetables"
+    ]
   },
   {
     "id": "fish-kabab-skewer",
@@ -15784,11 +16074,29 @@
     "category_fa": "ماهی و غذای دریایی",
     "tags_fa": [
       "ماهی",
-      "کباب"
+      "کباب",
+      "کباب ماهی",
+      "ماهی سیخی",
+      "تکه‌های ماهی کبابی",
+      "سیخ فلزی",
+      "فلفل دلمه‌ای",
+      "پیاز کبابی",
+      "سبزیجات گریل",
+      "رد زغال"
     ],
     "file": "images/seafood/fish-kabab-skewer.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fish kebab",
+      "grilled fish skewers",
+      "skewered fish chunks",
+      "metal skewers",
+      "bell pepper",
+      "grilled onion",
+      "grilled vegetables",
+      "char marks"
+    ]
   },
   {
     "id": "fish-ghalieh-chelo",
@@ -15796,11 +16104,29 @@
     "category_fa": "ماهی و غذای دریایی",
     "tags_fa": [
       "قلیه",
-      "جنوبی"
+      "جنوبی",
+      "قلیه ماهی",
+      "چلو قلیه ماهی",
+      "خورش جنوبی",
+      "ماهی در سس سبزی",
+      "سبزی معطر",
+      "برنج سفید",
+      "برنج زعفرانی",
+      "غذای دریایی ایرانی"
     ],
     "file": "images/seafood/fish-ghalieh-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "ghalieh mahi",
+      "Persian spicy fish stew",
+      "Southern Iranian fish stew",
+      "fish in herb sauce",
+      "aromatic herbs",
+      "white rice",
+      "saffron rice",
+      "Iranian seafood"
+    ]
   },
   {
     "id": "shrimp-ghalieh-chelo",
@@ -15808,33 +16134,85 @@
     "category_fa": "ماهی و غذای دریایی",
     "tags_fa": [
       "میگو",
-      "قلیه"
+      "قلیه",
+      "قلیه میگو",
+      "چلو قلیه میگو",
+      "خورش جنوبی میگو",
+      "میگو در سس سبزی",
+      "سبزی معطر",
+      "برنج سفید",
+      "برنج زعفرانی",
+      "غذای دریایی"
     ],
     "file": "images/seafood/shrimp-ghalieh-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "ghalieh meygoo",
+      "Persian shrimp stew",
+      "Southern Iranian shrimp stew",
+      "shrimp in herb sauce",
+      "aromatic herbs",
+      "white rice",
+      "saffron rice",
+      "seafood and rice"
+    ]
   },
   {
     "id": "shrimp-pofaki",
     "title_fa": "میگو پفکی",
     "category_fa": "ماهی و غذای دریایی",
     "tags_fa": [
-      "میگو"
+      "میگو",
+      "میگو پفکی",
+      "میگو سوخاری",
+      "میگو با خمیر",
+      "میگو سرخ‌شده",
+      "روکش ترد",
+      "غذای دریایی",
+      "کاسه میگو"
     ],
     "file": "images/seafood/shrimp-pofaki.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "crispy shrimp",
+      "battered shrimp",
+      "fried shrimp",
+      "puffy batter coating",
+      "crunchy seafood",
+      "seafood appetizer",
+      "shrimp bowl"
+    ]
   },
   {
     "id": "shrimp-grilled",
     "title_fa": "میگو کبابی",
     "category_fa": "ماهی و غذای دریایی",
     "tags_fa": [
-      "میگو"
+      "میگو",
+      "میگو کبابی",
+      "میگو سیخی",
+      "میگوی گریل‌شده",
+      "سیخ میگو",
+      "فلفل کبابی",
+      "پیاز کبابی",
+      "جعفری",
+      "رد گریل"
     ],
     "file": "images/seafood/shrimp-grilled.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "grilled shrimp",
+      "shrimp skewers",
+      "barbecued prawns",
+      "grilled prawns",
+      "grilled peppers",
+      "grilled onion",
+      "parsley garnish",
+      "grill marks"
+    ]
   },
   {
     "id": "fish-and-chips-plate",
@@ -15842,11 +16220,29 @@
     "category_fa": "ماهی و غذای دریایی",
     "tags_fa": [
       "ماهی",
-      "سیب‌زمینی"
+      "سیب‌زمینی",
+      "فیش اند چیپس",
+      "ماهی سوخاری",
+      "فیله ماهی سوخاری",
+      "سیب زمینی سرخ کرده",
+      "سس تارتار",
+      "لیمو",
+      "غذای دریایی",
+      "غذای انگلیسی"
     ],
     "file": "images/seafood/fish-and-chips-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fish and chips",
+      "battered fish",
+      "breaded fish fillet",
+      "French fries",
+      "tartar sauce",
+      "lemon wedge",
+      "seafood meal",
+      "British food"
+    ]
   },
   {
     "id": "side-borani-bowl",
@@ -15855,11 +16251,28 @@
     "tags_fa": [
       "پیش‌غذا",
       "مخلفات",
-      "بورانی بادمجان"
+      "بورانی بادمجان",
+      "بورانی بادمجان و ماست",
+      "ماست و بادمجان",
+      "بادمجان کبابی",
+      "ماست",
+      "نعناع",
+      "سیر",
+      "روغن زیتون"
     ],
     "file": "images/persian-appetizers-sides/side-borani-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "borani bademjan",
+      "Persian eggplant yogurt dip",
+      "eggplant and yogurt",
+      "roasted eggplant",
+      "yogurt dip",
+      "mint garnish",
+      "garlic yogurt",
+      "olive oil"
+    ]
   },
   {
     "id": "side-torshi-liteh-bowl",
@@ -15868,11 +16281,28 @@
     "tags_fa": [
       "پیش‌غذا",
       "مخلفات",
-      "ترشی لیته"
+      "ترشی لیته",
+      "ترشی مخلوط",
+      "ترشی بادمجان",
+      "سبزیجات خردشده",
+      "ترشی خانگی",
+      "فلفل رنگی",
+      "سرکه",
+      "چاشنی ایرانی"
     ],
     "file": "images/persian-appetizers-sides/side-torshi-liteh-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "torshi liteh",
+      "Persian mixed pickle",
+      "chopped vegetable pickle",
+      "eggplant pickle",
+      "homemade pickles",
+      "mixed peppers",
+      "vinegar pickle",
+      "Iranian condiment"
+    ]
   },
   {
     "id": "side-torshi-makhloot-bowl",
