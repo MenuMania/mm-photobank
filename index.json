@@ -6129,11 +6129,30 @@
     "tags_fa": [
       "پیش‌غذا",
       "مخلفات",
-      "زیتون پرورده"
+      "زیتون پرورده",
+      "زیتون سبز خردشده",
+      "گردوی خردشده",
+      "دانه انار",
+      "رب انار",
+      "سبزی معطر",
+      "مزه شمالی ایرانی",
+      "دیپ زیتون سبز",
+      "کاسه سرامیکی"
     ],
     "file": "images/persian-appetizers-sides/side-zeytoon-parvardeh-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Zeytoon Parvardeh",
+      "Persian marinated olives",
+      "chopped green olives",
+      "chopped walnuts",
+      "pomegranate arils",
+      "pomegranate molasses",
+      "fresh herbs",
+      "Northern Iranian olive relish",
+      "ceramic bowl"
+    ]
   },
   {
     "id": "side-sabzi-khordan-plate",
@@ -6142,11 +6161,28 @@
     "tags_fa": [
       "پیش‌غذا",
       "مخلفات",
-      "سبزی خوردن"
+      "سبزی خوردن",
+      "سبزی تازه ایرانی",
+      "تربچه قرمز",
+      "ریحان تازه",
+      "نعناع تازه",
+      "ترخون",
+      "سبزی معطر دسته‌ای",
+      "سبد حصیری"
     ],
     "file": "images/persian-appetizers-sides/side-sabzi-khordan-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Sabzi Khordan",
+      "Persian fresh herb platter",
+      "red radishes",
+      "fresh basil",
+      "fresh mint",
+      "tarragon",
+      "mixed fresh herbs",
+      "woven wicker basket"
+    ]
   },
   {
     "id": "side-salad-fasl-plate",
@@ -6155,11 +6191,30 @@
     "tags_fa": [
       "پیش‌غذا",
       "مخلفات",
-      "سالاد فصل"
+      "سالاد فصل",
+      "کاهو",
+      "خیار حلقه‌ای",
+      "گوجه‌فرنگی",
+      "پیاز قرمز",
+      "تربچه حلقه‌ای",
+      "کلم قرمز",
+      "سبزیجات برگ‌دار",
+      "سالاد مخلوط در بشقاب"
     ],
     "file": "images/persian-appetizers-sides/side-salad-fasl-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "seasonal garden salad",
+      "lettuce",
+      "cucumber slices",
+      "tomato wedges",
+      "red onion",
+      "radish slices",
+      "red cabbage",
+      "mixed leafy greens",
+      "plated mixed salad"
+    ]
   },
   {
     "id": "side-salad-olivieh-plate",
@@ -6168,11 +6223,30 @@
     "tags_fa": [
       "پیش‌غذا",
       "مخلفات",
-      "سالاد الویه"
+      "سالاد الویه",
+      "سالاد سیب‌زمینی",
+      "سیب‌زمینی پخته",
+      "سس مایونز",
+      "خیارشور",
+      "خیارشور حلقه‌ای",
+      "فلفل سیاه",
+      "نان تخت کنار سالاد",
+      "بشقاب سالاد"
     ],
     "file": "images/persian-appetizers-sides/side-salad-olivieh-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian Olivier salad",
+      "potato salad",
+      "cooked potatoes",
+      "mayonnaise dressing",
+      "pickled cucumbers",
+      "pickle slices",
+      "black pepper",
+      "flatbread on the side",
+      "plated salad"
+    ]
   },
   {
     "id": "pizza-margherita-slice",
@@ -6206,11 +6280,31 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "پیتزا",
-      "پپرونی"
+      "پپرونی",
+      "اسلایس پیتزا پپرونی",
+      "برش مثلثی پیتزا",
+      "پپرونی حلقه‌ای",
+      "پنیر موزارلا",
+      "پنیر کش‌دار",
+      "کشسانی پنیر",
+      "سس گوجه‌فرنگی",
+      "لبه برشته پیتزا",
+      "برش بلندشده"
     ],
     "file": "images/pizza/pizza-pepperoni-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pepperoni pizza slice",
+      "triangular pizza slice",
+      "pepperoni rounds",
+      "mozzarella cheese",
+      "melted cheese",
+      "cheese pull",
+      "tomato sauce",
+      "browned pizza crust",
+      "lifted pizza slice"
+    ]
   },
   {
     "id": "pizza-mixed-whole",
@@ -6218,11 +6312,35 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "پیتزا",
-      "مخلوط"
+      "مخلوط",
+      "پیتزای مخلوط",
+      "پیتزای کامل گرد",
+      "پنیر موزارلا",
+      "سوسیس حلقه‌ای",
+      "کالباس",
+      "گوشت چرخ‌کرده",
+      "قارچ ورقه‌ای",
+      "فلفل دلمه‌ای قرمز و سبز",
+      "پیاز قرمز",
+      "زیتون سیاه حلقه‌ای",
+      "خمیر تنوری"
     ],
     "file": "images/pizza/pizza-mixed-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mixed topping pizza",
+      "whole round pizza",
+      "mozzarella cheese",
+      "sausage slices",
+      "deli meat",
+      "ground meat",
+      "sliced mushrooms",
+      "red and green bell peppers",
+      "red onion",
+      "black olive rings",
+      "oven-baked crust"
+    ]
   },
   {
     "id": "pizza-chicken-whole",
@@ -6230,11 +6348,31 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "پیتزا",
-      "مرغ و قارچ"
+      "مرغ و قارچ",
+      "پیتزا مرغ و قارچ",
+      "پیتزای کامل گرد",
+      "تکه‌های مرغ پخته",
+      "قارچ ورقه‌ای",
+      "پیاز قرمز",
+      "پنیر موزارلا",
+      "پنیر ذوب‌شده",
+      "جعفری خردشده",
+      "خمیر برشته"
     ],
     "file": "images/pizza/pizza-chicken-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken and mushroom pizza",
+      "whole round pizza",
+      "cooked chicken pieces",
+      "sliced mushrooms",
+      "red onion",
+      "mozzarella cheese",
+      "melted cheese",
+      "chopped parsley",
+      "browned pizza crust"
+    ]
   },
   {
     "id": "pizza-chicken-slice",
@@ -6242,11 +6380,31 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "پیتزا",
-      "مرغ و قارچ"
+      "مرغ و قارچ",
+      "اسلایس پیتزا مرغ و قارچ",
+      "برش مثلثی پیتزا",
+      "مرغ ریش‌ریش یا تکه‌ای",
+      "قارچ ورقه‌ای",
+      "پنیر کش‌دار",
+      "موزارلای ذوب‌شده",
+      "سس گوجه‌فرنگی",
+      "لبه برشته",
+      "برش بلندشده پیتزا"
     ],
     "file": "images/pizza/pizza-chicken-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken mushroom pizza slice",
+      "triangular pizza slice",
+      "shredded or chopped chicken",
+      "sliced mushrooms",
+      "cheese pull",
+      "melted mozzarella",
+      "tomato sauce",
+      "browned crust",
+      "lifted pizza slice"
+    ]
   },
   {
     "id": "pizza-beef-whole",
