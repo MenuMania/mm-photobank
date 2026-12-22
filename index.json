@@ -27686,7 +27686,18 @@
     ],
     "file": "images/sandwiches/sandwich-hotdog-mexican-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Mexican hot dog",
+      "hot dog sandwich",
+      "frankfurter sausage",
+      "jalapeno slices",
+      "diced tomato",
+      "red onion",
+      "sweet corn",
+      "melted cheese",
+      "crusty baguette"
+    ]
   },
   {
     "id": "sandwich-hotdog-mexican-cut",
@@ -27699,7 +27710,18 @@
     ],
     "file": "images/sandwiches/sandwich-hotdog-mexican-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Mexican hot dog halves",
+      "hot dog sandwich",
+      "sausage filling",
+      "jalapeno peppers",
+      "diced tomato",
+      "red onion",
+      "sweet corn",
+      "melted cheese",
+      "toasted bread"
+    ]
   },
   {
     "id": "sandwich-krakow-cut",
@@ -27711,7 +27733,16 @@
     ],
     "file": "images/sandwiches/sandwich-krakow-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Krakow sausage sandwich",
+      "smoked sausage",
+      "sliced sausage",
+      "melted cheese",
+      "crusty bread",
+      "cut sandwich",
+      "stuffed baguette"
+    ]
   },
   {
     "id": "sandwich-bandari-fries",
@@ -27724,7 +27755,17 @@
     ],
     "file": "images/sandwiches/sandwich-bandari-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Iranian bandari sandwich",
+      "spicy sausage sandwich",
+      "sausage slices",
+      "tomato based sauce",
+      "fried potatoes",
+      "French fries",
+      "sub sandwich",
+      "soft drink"
+    ]
   },
   {
     "id": "sandwich-falafel-fries",
@@ -27736,7 +27777,18 @@
     ],
     "file": "images/sandwiches/sandwich-falafel-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "falafel sandwich",
+      "fried falafel balls",
+      "pita bread",
+      "lettuce",
+      "tomato slices",
+      "red onion",
+      "tahini sauce",
+      "French fries",
+      "dipping sauce"
+    ]
   },
   {
     "id": "sandwich-olivieh-fries",
@@ -27748,7 +27800,16 @@
     ],
     "file": "images/sandwiches/sandwich-olivieh-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Olivier salad sandwich",
+      "Russian salad sandwich",
+      "creamy potato salad",
+      "diced vegetables",
+      "soft bread roll",
+      "French fries",
+      "takeaway meal"
+    ]
   },
   {
     "id": "sandwich-maghz-cut",
@@ -27760,7 +27821,15 @@
     ],
     "file": "images/sandwiches/sandwich-maghz-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Iranian brain sandwich",
+      "cooked brain filling",
+      "stuffed bread roll",
+      "cut sandwich halves",
+      "soft bread",
+      "savory sandwich"
+    ]
   },
   {
     "id": "sandwich-zaban-cut",
@@ -27772,7 +27841,15 @@
     ],
     "file": "images/sandwiches/sandwich-zaban-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "beef tongue sandwich",
+      "sliced beef tongue",
+      "layered meat sandwich",
+      "lettuce leaves",
+      "crusty bread",
+      "cut sandwich halves"
+    ]
   },
   {
     "id": "sandwich-roast-beef-fries",
@@ -27784,7 +27861,17 @@
     ],
     "file": "images/sandwiches/sandwich-roast-beef-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "roast beef sandwich",
+      "sliced roast beef",
+      "beef baguette",
+      "lettuce",
+      "creamy sandwich sauce",
+      "French fries",
+      "soft drink",
+      "sandwich combo"
+    ]
   },
   {
     "id": "sandwich-chicken-grill-fries",
@@ -27796,7 +27883,17 @@
     ],
     "file": "images/sandwiches/sandwich-chicken-grill-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "grilled chicken sandwich",
+      "grilled chicken breast",
+      "ciabatta sandwich",
+      "lettuce",
+      "tomato slices",
+      "French fries",
+      "soft drink",
+      "sandwich combo"
+    ]
   },
   {
     "id": "sandwich-steak-cut",
@@ -27808,7 +27905,16 @@
     ],
     "file": "images/sandwiches/sandwich-steak-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "steak sandwich",
+      "sliced grilled beef steak",
+      "medium cooked beef",
+      "melted cheese",
+      "crusty bread",
+      "cut sandwich halves",
+      "beef sandwich"
+    ]
   },
   {
     "id": "sandwich-doner-beef-fries",
@@ -27821,7 +27927,19 @@
     ],
     "file": "images/sandwiches/sandwich-doner-beef-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "beef doner wrap",
+      "Turkish doner kebab",
+      "sliced beef",
+      "flatbread wrap",
+      "lettuce",
+      "tomato",
+      "onion",
+      "French fries",
+      "soft drink",
+      "takeaway meal"
+    ]
   },
   {
     "id": "sandwich-doner-chicken-fries",
@@ -27834,7 +27952,19 @@
     ],
     "file": "images/sandwiches/sandwich-doner-chicken-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken doner wrap",
+      "chicken shawarma",
+      "grilled chicken strips",
+      "flatbread wrap",
+      "lettuce",
+      "tomato",
+      "red onion",
+      "French fries",
+      "soft drink",
+      "combo meal"
+    ]
   },
   {
     "id": "sandwich-gyro-cut",
@@ -27846,7 +27976,17 @@
     ],
     "file": "images/sandwiches/sandwich-gyro-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Greek gyro sandwich",
+      "gyro meat",
+      "sliced beef",
+      "pita bread",
+      "tomato slices",
+      "red onion",
+      "tzatziki sauce",
+      "cut sandwich halves"
+    ]
   },
   {
     "id": "sandwich-club-fries",
@@ -27858,7 +27998,18 @@
     ],
     "file": "images/sandwiches/sandwich-club-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "club sandwich",
+      "triple decker sandwich",
+      "chicken breast",
+      "bacon strips",
+      "lettuce",
+      "tomato",
+      "toasted bread",
+      "French fries",
+      "soft drink"
+    ]
   },
   {
     "id": "sandwich-panini-cut",
@@ -27870,7 +28021,16 @@
     ],
     "file": "images/sandwiches/sandwich-panini-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "grilled panini sandwich",
+      "pressed sandwich",
+      "ham slices",
+      "melted cheese",
+      "grill marks",
+      "toasted bread",
+      "cut sandwich halves"
+    ]
   },
   {
     "id": "sandwich-baguette-chicken-cut",
@@ -27882,7 +28042,15 @@
     ],
     "file": "images/sandwiches/sandwich-baguette-chicken-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken baguette sandwich",
+      "grilled chicken breast",
+      "crusty baguette",
+      "lettuce",
+      "creamy sauce",
+      "cut sandwich halves"
+    ]
   },
   {
     "id": "sandwich-wrap-chicken-cut",
@@ -27895,7 +28063,16 @@
     ],
     "file": "images/sandwiches/sandwich-wrap-chicken-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken wrap",
+      "chicken breast strips",
+      "flour tortilla",
+      "lettuce",
+      "tomato",
+      "creamy dressing",
+      "cut wrap halves"
+    ]
   },
   {
     "id": "sandwich-tuna-baguette",
@@ -27907,7 +28084,16 @@
     ],
     "file": "images/sandwiches/sandwich-tuna-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tuna salad sandwich",
+      "canned tuna",
+      "tuna mayonnaise filling",
+      "diced celery",
+      "diced red onion",
+      "crusty baguette",
+      "paper sandwich wrap"
+    ]
   },
   {
     "id": "sandwich-tuna-cut",
@@ -27919,7 +28105,16 @@
     ],
     "file": "images/sandwiches/sandwich-tuna-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tuna salad sandwich",
+      "tuna mayonnaise filling",
+      "white sandwich bread",
+      "diced celery",
+      "red onion",
+      "cut sandwich halves",
+      "layered sandwich"
+    ]
   },
   {
     "id": "sandwich-egg-baguette",
@@ -27931,7 +28126,15 @@
     ],
     "file": "images/sandwiches/sandwich-egg-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "egg salad sandwich",
+      "chopped boiled eggs",
+      "egg mayonnaise filling",
+      "fresh herbs",
+      "crusty bread roll",
+      "baguette sandwich"
+    ]
   },
   {
     "id": "sandwich-egg-cut",
@@ -27943,7 +28146,15 @@
     ],
     "file": "images/sandwiches/sandwich-egg-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "egg salad sandwich",
+      "chopped boiled eggs",
+      "white sandwich bread",
+      "creamy egg filling",
+      "cut sandwich halves",
+      "tea sandwich"
+    ]
   },
   {
     "id": "sandwich-kotlet-cut",
@@ -27955,7 +28166,16 @@
     ],
     "file": "images/sandwiches/sandwich-kotlet-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Iranian kotlet sandwich",
+      "potato meat patty",
+      "fried cutlet",
+      "lettuce",
+      "tomato slices",
+      "soft bread roll",
+      "cut sandwich halves"
+    ]
   },
   {
     "id": "sandwich-kookoo-baguette",
@@ -27967,7 +28187,15 @@
     ],
     "file": "images/sandwiches/sandwich-kookoo-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "kuku sabzi sandwich",
+      "Persian herb frittata",
+      "herb omelette",
+      "fresh herb filling",
+      "crusty baguette",
+      "Iranian sandwich"
+    ]
   },
   {
     "id": "sandwich-kookoo-cut",
