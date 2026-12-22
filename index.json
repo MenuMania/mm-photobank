@@ -14893,11 +14893,29 @@
     "category_fa": "کباب و چلوکباب",
     "tags_fa": [
       "کباب",
-      "مرغ"
+      "مرغ",
+      "مرغ سرخ‌شده",
+      "چلو مرغ",
+      "برنج سفید",
+      "برنج زعفرانی",
+      "مرغ طلایی",
+      "غذای ایرانی",
+      "بشقاب غذا",
+      "ران مرغ"
     ],
     "file": "images/kebab-chelowkebab/kebab-chicken-fried-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fried chicken",
+      "Persian chicken and rice",
+      "chelow",
+      "white rice",
+      "saffron rice",
+      "golden chicken",
+      "Iranian food",
+      "chicken leg"
+    ]
   },
   {
     "id": "kebab-wings-plain",
@@ -14906,11 +14924,27 @@
     "tags_fa": [
       "کباب",
       "بال",
-      "مرغ"
+      "مرغ",
+      "بال مرغ کبابی",
+      "بال گریل‌شده",
+      "مرغ مزه‌دار",
+      "رد گریل",
+      "لیمو ترش",
+      "جعفری خردشده",
+      "غذای کبابی"
     ],
     "file": "images/kebab-chelowkebab/kebab-wings-plain.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "grilled chicken wings",
+      "chicken wings",
+      "grilled poultry",
+      "grill marks",
+      "lime",
+      "chopped parsley",
+      "barbecue"
+    ]
   },
   {
     "id": "kebab-wings-mexican",
@@ -14919,11 +14953,27 @@
     "tags_fa": [
       "کباب",
       "بال",
-      "مرغ"
+      "مرغ",
+      "بال مرغ مکزیکی",
+      "بال کبابی تند",
+      "بال مرغ مزه‌دار",
+      "سس قرمز",
+      "ادویه",
+      "رد گریل",
+      "جعفری"
     ],
     "file": "images/kebab-chelowkebab/kebab-wings-mexican.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Mexican chicken wings",
+      "spicy wings",
+      "seasoned chicken",
+      "red glaze",
+      "spiced chicken",
+      "grill marks",
+      "parsley"
+    ]
   },
   {
     "id": "kebab-akbar-joojeh-chelo",
@@ -14933,11 +14983,27 @@
       "کباب",
       "اکبر جوجه",
       "مرغ",
-      "شمالی"
+      "شمالی",
+      "جوجه سرخ‌شده",
+      "مرغ تکه‌ای",
+      "چلو",
+      "برنج سفید",
+      "سس انار",
+      "دانه انار",
+      "غذای شمالی"
     ],
     "file": "images/kebab-chelowkebab/kebab-akbar-joojeh-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Akbar Joojeh",
+      "fried chicken pieces",
+      "Persian chicken and rice",
+      "white rice",
+      "pomegranate sauce",
+      "pomegranate seeds",
+      "Northern Iranian cuisine"
+    ]
   },
   {
     "id": "kebab-family-tray-bowl",
@@ -14946,11 +15012,32 @@
     "tags_fa": [
       "کباب",
       "سینی",
-      "خانواده"
+      "خانواده",
+      "سینی کباب",
+      "کاسه کباب",
+      "کباب مخلوط",
+      "کباب کوبیده",
+      "گوجه کبابی",
+      "فلفل کبابی",
+      "نان لواش",
+      "پیاز خلالی",
+      "برنج زعفرانی",
+      "سینی خانواده"
     ],
     "file": "images/kebab-chelowkebab/kebab-family-tray-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian kebab platter",
+      "mixed kebab",
+      "koobideh kebab",
+      "grilled tomato",
+      "grilled peppers",
+      "lavash bread",
+      "sliced onion",
+      "saffron rice",
+      "family platter"
+    ]
   },
   {
     "id": "kebab-tomato-skewer",
@@ -14958,11 +15045,27 @@
     "category_fa": "کباب و چلوکباب",
     "tags_fa": [
       "گوجه",
-      "کبابی"
+      "کبابی",
+      "گوجه کبابی",
+      "گوجه فرنگی گریل‌شده",
+      "سیخ گوجه",
+      "کباب سبزیجات",
+      "پوست برشته",
+      "رد زغال",
+      "دورچین کباب"
     ],
     "file": "images/kebab-chelowkebab/kebab-tomato-skewer.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "grilled tomatoes",
+      "tomato skewer",
+      "charred tomato",
+      "vegetable kebab",
+      "blistered tomato skin",
+      "charcoal grill marks",
+      "kebab side dish"
+    ]
   },
   {
     "id": "khoresh-ghormeh-sabzi-bowl",
@@ -14970,11 +15073,28 @@
     "category_fa": "پلو و خورش ایرانی",
     "tags_fa": [
       "خورش",
-      "قورمه سبزی"
+      "قورمه سبزی",
+      "خورش قورمه سبزی",
+      "خورش سبزی ایرانی",
+      "لوبیا قرمز",
+      "گوشت خورشتی",
+      "سبزی سرخ‌شده",
+      "خورش تیره",
+      "کاسه خورش"
     ],
     "file": "images/persian-rice-stews/khoresh-ghormeh-sabzi-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "ghormeh sabzi",
+      "Persian herb stew",
+      "red kidney beans",
+      "stewed meat",
+      "fried herbs",
+      "dark green stew",
+      "Iranian stew",
+      "stew bowl"
+    ]
   },
   {
     "id": "khoresh-gheymeh-bowl",
@@ -14982,11 +15102,27 @@
     "category_fa": "پلو و خورش ایرانی",
     "tags_fa": [
       "خورش",
-      "قیمه سیب‌زمینی"
+      "قیمه سیب‌زمینی",
+      "خورش قیمه",
+      "قیمه سیب زمینی",
+      "لپه",
+      "سیب زمینی خلالی",
+      "خورش گوجه‌ای",
+      "خورش ایرانی",
+      "کاسه خورش"
     ],
     "file": "images/persian-rice-stews/khoresh-gheymeh-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "gheymeh stew",
+      "Persian split pea stew",
+      "yellow split peas",
+      "potato fries",
+      "tomato-based stew",
+      "Iranian cuisine",
+      "stew bowl"
+    ]
   },
   {
     "id": "khoresh-gheymeh-bademjan-bowl",
@@ -14994,11 +15130,26 @@
     "category_fa": "پلو و خورش ایرانی",
     "tags_fa": [
       "خورش",
-      "قیمه بادمجان"
+      "قیمه بادمجان",
+      "خورش قیمه بادمجان",
+      "بادمجان پخته",
+      "لپه",
+      "خورش گوجه‌ای",
+      "بادمجان",
+      "خورش ایرانی"
     ],
     "file": "images/persian-rice-stews/khoresh-gheymeh-bademjan-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "gheymeh bademjan",
+      "Persian eggplant stew",
+      "cooked eggplant",
+      "yellow split peas",
+      "tomato stew",
+      "Iranian stew",
+      "eggplant khoresh"
+    ]
   },
   {
     "id": "khoresh-fesenjan-bowl",
@@ -15006,11 +15157,27 @@
     "category_fa": "پلو و خورش ایرانی",
     "tags_fa": [
       "خورش",
-      "فسنجان"
+      "فسنجان",
+      "خورش فسنجان",
+      "خورش گردو",
+      "گردوی خردشده",
+      "دانه انار",
+      "سس غلیظ قهوه‌ای",
+      "خورش ایرانی",
+      "کاسه خورش"
     ],
     "file": "images/persian-rice-stews/khoresh-fesenjan-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fesenjan",
+      "Persian walnut stew",
+      "walnut pieces",
+      "pomegranate seeds",
+      "thick brown sauce",
+      "Iranian cuisine",
+      "Persian stew"
+    ]
   },
   {
     "id": "khoresh-bademjan-chelo",
@@ -15018,11 +15185,26 @@
     "category_fa": "پلو و خورش ایرانی",
     "tags_fa": [
       "خورش",
-      "بادمجان"
+      "بادمجان",
+      "چلو خورش بادمجان",
+      "خورش بادمجان",
+      "برنج زعفرانی",
+      "گوجه فرنگی",
+      "خورش ایرانی",
+      "غذای برنجی"
     ],
     "file": "images/persian-rice-stews/khoresh-bademjan-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian eggplant stew with rice",
+      "bademjan khoresh",
+      "eggplant",
+      "saffron rice",
+      "tomatoes",
+      "Iranian rice dish",
+      "Persian cuisine"
+    ]
   },
   {
     "id": "khoresh-karafs-chelo",
@@ -15030,11 +15212,28 @@
     "category_fa": "پلو و خورش ایرانی",
     "tags_fa": [
       "خورش",
-      "کرفس"
+      "کرفس",
+      "چلو خورش کرفس",
+      "خورش کرفس",
+      "گوشت خورشتی",
+      "سبزی خورش",
+      "برنج سفید",
+      "برنج زعفرانی",
+      "غذای ایرانی"
     ],
     "file": "images/persian-rice-stews/khoresh-karafs-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "celery stew with rice",
+      "khoresh karafs",
+      "celery",
+      "stewed meat",
+      "herb stew",
+      "white rice",
+      "saffron rice",
+      "Persian cuisine"
+    ]
   },
   {
     "id": "khoresh-aloo-esfenaj-chelo",
@@ -15042,11 +15241,29 @@
     "category_fa": "پلو و خورش ایرانی",
     "tags_fa": [
       "خورش",
-      "آلو اسفناج"
+      "آلو اسفناج",
+      "چلو خورش آلو اسفناج",
+      "خورش آلو اسفناج",
+      "اسفناج",
+      "آلو سیاه",
+      "گوشت خورشتی",
+      "برنج زعفرانی",
+      "خورش سبز",
+      "غذای ایرانی"
     ],
     "file": "images/persian-rice-stews/khoresh-aloo-esfenaj-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "aloo esfenaj stew",
+      "Persian spinach and prune stew",
+      "spinach",
+      "dried plums",
+      "stewed meat",
+      "saffron rice",
+      "green stew",
+      "Iranian cuisine"
+    ]
   },
   {
     "id": "polo-zereshk-morgh-breast",
@@ -15055,11 +15272,28 @@
     "tags_fa": [
       "پلو",
       "برنج",
-      "زرشک پلو با مرغ"
+      "زرشک پلو با مرغ",
+      "مرغ سینه",
+      "برنج زعفرانی",
+      "زرشک",
+      "خلال بادام",
+      "برنج ایرانی",
+      "غذای مجلسی",
+      "مرغ و برنج"
     ],
     "file": "images/persian-rice-stews/polo-zereshk-morgh-breast.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "zereshk polo ba morgh",
+      "barberry rice with chicken",
+      "chicken breast",
+      "saffron rice",
+      "barberries",
+      "slivered almonds",
+      "Persian rice dish",
+      "chicken and rice"
+    ]
   },
   {
     "id": "polo-baghali-morgh-plate",
@@ -15068,11 +15302,28 @@
     "tags_fa": [
       "پلو",
       "برنج",
-      "باقالی پلو با مرغ"
+      "باقالی پلو با مرغ",
+      "باقالی پلو",
+      "لوبیا باقالی",
+      "شوید پلو",
+      "ران مرغ",
+      "برنج سبز",
+      "غذای ایرانی",
+      "مرغ و برنج"
     ],
     "file": "images/persian-rice-stews/polo-baghali-morgh-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "baghali polo with chicken",
+      "Persian dill rice",
+      "fava beans",
+      "dill rice",
+      "chicken leg",
+      "herbed rice",
+      "Iranian cuisine",
+      "chicken and rice"
+    ]
   },
   {
     "id": "polo-adas-polo-plain",
@@ -15081,11 +15332,26 @@
     "tags_fa": [
       "پلو",
       "برنج",
-      "عدس پلو"
+      "عدس پلو",
+      "برنج و عدس",
+      "عدس",
+      "کشمش",
+      "پلو ایرانی",
+      "غذای گیاهی",
+      "کاسه برنج"
     ],
     "file": "images/persian-rice-stews/polo-adas-polo-plain.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "adas polo",
+      "Persian lentil rice",
+      "lentils",
+      "raisins",
+      "Persian pilaf",
+      "vegetarian rice dish",
+      "rice bowl"
+    ]
   },
   {
     "id": "polo-adas-polo-meat",
@@ -15094,11 +15360,27 @@
     "tags_fa": [
       "پلو",
       "برنج",
-      "عدس پلو"
+      "عدس پلو",
+      "عدس پلو با گوشت",
+      "گوشت چرخ‌کرده",
+      "عدس",
+      "پیاز داغ",
+      "پلو ایرانی",
+      "غذای ایرانی"
     ],
     "file": "images/persian-rice-stews/polo-adas-polo-meat.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "adas polo with meat",
+      "Persian lentil rice",
+      "ground meat",
+      "lentils",
+      "rice",
+      "fried onions",
+      "Persian pilaf",
+      "Iranian food"
+    ]
   },
   {
     "id": "polo-sabzi-polo-plain",
@@ -15107,11 +15389,26 @@
     "tags_fa": [
       "پلو",
       "برنج",
-      "سبزی پلو"
+      "سبزی پلو",
+      "برنج سبزی‌دار",
+      "شوید",
+      "سبزی معطر",
+      "پلو ایرانی",
+      "برنج سبز",
+      "غذای گیاهی"
     ],
     "file": "images/persian-rice-stews/polo-sabzi-polo-plain.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "sabzi polo",
+      "Persian herb rice",
+      "dill rice",
+      "fresh herbs",
+      "green rice",
+      "Persian pilaf",
+      "vegetarian rice"
+    ]
   },
   {
     "id": "polo-tahchin-whole",
@@ -15120,11 +15417,29 @@
     "tags_fa": [
       "پلو",
       "برنج",
-      "ته‌چین"
+      "ته‌چین",
+      "ته چین",
+      "ته چین زعفرانی",
+      "ته چین قالبی",
+      "برنج زعفرانی",
+      "زرشک",
+      "گردو",
+      "پوسته برشته",
+      "غذای مجلسی"
     ],
     "file": "images/persian-rice-stews/polo-tahchin-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tahchin",
+      "Persian saffron rice cake",
+      "baked rice",
+      "golden crust",
+      "barberries",
+      "walnuts",
+      "Persian cuisine",
+      "festive rice dish"
+    ]
   },
   {
     "id": "polo-chelo-kareh-plate",
@@ -15133,11 +15448,26 @@
     "tags_fa": [
       "پلو",
       "برنج",
-      "چلو کره"
+      "چلو کره",
+      "برنج سفید",
+      "کره",
+      "ته دیگ",
+      "ته دیگ برنج",
+      "برنج ایرانی",
+      "چلو ساده"
     ],
     "file": "images/persian-rice-stews/polo-chelo-kareh-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chelow with butter",
+      "Persian steamed rice",
+      "white rice",
+      "butter pat",
+      "rice tahdig",
+      "crispy rice crust",
+      "plain chelow"
+    ]
   },
   {
     "id": "polo-tahdig-potato",
@@ -15146,11 +15476,27 @@
     "tags_fa": [
       "پلو",
       "برنج",
-      "ته‌دیگ"
+      "ته‌دیگ",
+      "ته دیگ سیب زمینی",
+      "ته چین سیب زمینی",
+      "برنج زعفرانی",
+      "سیب زمینی ورقه‌ای",
+      "پوسته طلایی",
+      "ته دیگ",
+      "برنج قالبی"
     ],
     "file": "images/persian-rice-stews/polo-tahdig-potato.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "potato tahdig",
+      "Persian crispy rice",
+      "potato slices",
+      "saffron rice",
+      "golden crust",
+      "crispy potato bottom",
+      "rice cake"
+    ]
   },
   {
     "id": "irani-kufteh-tabrizi-bowl",
@@ -15158,11 +15504,28 @@
     "category_fa": "پلو و خورش ایرانی",
     "tags_fa": [
       "غذای ایرانی",
-      "کوفته تبریزی"
+      "کوفته تبریزی",
+      "کوفته ایرانی",
+      "کوفته گوشت",
+      "کوفته گرد",
+      "سس گوجه",
+      "سبزی خردشده",
+      "خوراک ایرانی",
+      "کاسه کوفته"
     ],
     "file": "images/persian-rice-stews/irani-kufteh-tabrizi-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Kufteh Tabrizi",
+      "Persian meatballs",
+      "large meatballs",
+      "tomato sauce",
+      "chopped herbs",
+      "Iranian cuisine",
+      "meatball stew",
+      "meatball bowl"
+    ]
   },
   {
     "id": "irani-dolmeh-barg",
@@ -15170,11 +15533,29 @@
     "category_fa": "پلو و خورش ایرانی",
     "tags_fa": [
       "غذای ایرانی",
-      "دلمه"
+      "دلمه",
+      "دلمه برگ مو",
+      "دلمه برگ انگور",
+      "برگ مو",
+      "دلمه ایرانی",
+      "رول برگ مو",
+      "مغز برنجی",
+      "لیمو",
+      "نعناع تازه"
     ],
     "file": "images/persian-rice-stews/irani-dolmeh-barg.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "dolmeh barg",
+      "Persian stuffed grape leaves",
+      "stuffed vine leaves",
+      "grape leaf rolls",
+      "rice filling",
+      "lemon wedge",
+      "fresh mint",
+      "Iranian appetizer"
+    ]
   },
   {
     "id": "irani-kotlet-plate",
@@ -15182,11 +15563,28 @@
     "category_fa": "پلو و خورش ایرانی",
     "tags_fa": [
       "غذای ایرانی",
-      "کتلت"
+      "کتلت",
+      "کتلت گوشت",
+      "کتلت ایرانی",
+      "برش‌های کتلت",
+      "نان",
+      "گوجه فرنگی",
+      "غذای خانگی",
+      "بشقاب کتلت"
     ],
     "file": "images/persian-rice-stews/irani-kotlet-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian kotlet",
+      "Iranian meat patties",
+      "pan-fried patties",
+      "ground meat patties",
+      "bread roll",
+      "fresh tomato",
+      "homestyle Iranian food",
+      "kotlet plate"
+    ]
   },
   {
     "id": "irani-kookoo-sabzi-plate",
