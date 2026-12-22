@@ -12239,11 +12239,31 @@
     "tags_fa": [
       "کیک",
       "دسر",
-      "چیزکیک"
+      "چیزکیک",
+      "چیزکیک لوتوس",
+      "چیزکیک کامل",
+      "کیک پنیر گرد",
+      "لایه پنیری خامه‌ای",
+      "کراست بیسکویتی",
+      "روکش کرم بیسکویت",
+      "خرده بیسکویت کاراملی",
+      "بافت خامه‌ای",
+      "سرو روی بشقاب"
     ],
     "file": "images/cafe-cakes-desserts/dessert-cheesecake-lotus-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Lotus Biscoff cheesecake",
+      "whole cheesecake",
+      "round cheese cake",
+      "creamy cheesecake filling",
+      "biscuit crumb crust",
+      "cookie butter topping",
+      "caramelized biscuit crumbs",
+      "creamy texture",
+      "plated cake"
+    ]
   },
   {
     "id": "dessert-cheesecake-nutella-slice",
@@ -12252,11 +12272,29 @@
     "tags_fa": [
       "کیک",
       "دسر",
-      "چیزکیک"
+      "چیزکیک",
+      "چیزکیک نوتلا",
+      "برش چیزکیک",
+      "لایه پنیری خامه‌ای",
+      "روکش شکلات فندقی",
+      "تکه‌های فندق",
+      "کراست شکلاتی",
+      "برش مثلثی",
+      "سرو در بشقاب"
     ],
     "file": "images/cafe-cakes-desserts/dessert-cheesecake-nutella-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Nutella cheesecake",
+      "cheesecake slice",
+      "creamy cheese layer",
+      "chocolate hazelnut topping",
+      "chopped hazelnuts",
+      "chocolate crumb base",
+      "triangular slice",
+      "plated dessert"
+    ]
   },
   {
     "id": "dessert-cheesecake-san-sebastian-whole",
@@ -12265,11 +12303,29 @@
     "tags_fa": [
       "کیک",
       "دسر",
-      "چیزکیک"
+      "چیزکیک",
+      "چیزکیک سن سباستین",
+      "باسک چیزکیک",
+      "چیزکیک کامل",
+      "سطح برشته و تیره",
+      "مرکز کرمی",
+      "لبه‌های طلایی",
+      "کیک گرد",
+      "بشقاب سرو سفید"
     ],
     "file": "images/cafe-cakes-desserts/dessert-cheesecake-san-sebastian-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "San Sebastian cheesecake",
+      "Basque burnt cheesecake",
+      "whole cheesecake",
+      "dark caramelized top",
+      "creamy center",
+      "golden browned sides",
+      "round cake",
+      "white serving plate"
+    ]
   },
   {
     "id": "dessert-cheesecake-oreo-slice",
@@ -12278,11 +12334,29 @@
     "tags_fa": [
       "کیک",
       "دسر",
-      "چیزکیک"
+      "چیزکیک",
+      "چیزکیک اورئو",
+      "برش چیزکیک",
+      "بیسکویت اورئو خردشده",
+      "لایه پنیری سفید",
+      "کراست شکلاتی تیره",
+      "خرده بیسکویت رویه",
+      "بافت دانه‌دار",
+      "برش مثلثی"
     ],
     "file": "images/cafe-cakes-desserts/dessert-cheesecake-oreo-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Oreo cheesecake",
+      "cheesecake slice",
+      "crushed Oreo cookies",
+      "white cheesecake filling",
+      "dark chocolate cookie crust",
+      "cookie crumb topping",
+      "speckled texture",
+      "triangular slice"
+    ]
   },
   {
     "id": "dessert-cheesecake-pistachio-slice",
@@ -12291,11 +12365,29 @@
     "tags_fa": [
       "کیک",
       "دسر",
-      "چیزکیک"
+      "چیزکیک",
+      "چیزکیک پسته",
+      "برش چیزکیک",
+      "لایه پنیری خامه‌ای",
+      "روکش کرم پسته",
+      "پسته خردشده",
+      "کراست بیسکویتی",
+      "رنگ سبز پسته‌ای",
+      "برش مثلثی"
     ],
     "file": "images/cafe-cakes-desserts/dessert-cheesecake-pistachio-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pistachio cheesecake",
+      "cheesecake slice",
+      "creamy cheese filling",
+      "pistachio cream topping",
+      "chopped pistachios",
+      "biscuit crumb crust",
+      "pistachio green color",
+      "triangular slice"
+    ]
   },
   {
     "id": "dessert-cake-chocolate-wet-whole",
@@ -12303,11 +12395,29 @@
     "category_fa": "کیک و دسر کافه",
     "tags_fa": [
       "کیک",
-      "دسر"
+      "دسر",
+      "کیک شکلاتی خیس",
+      "کیک شکلاتی کامل",
+      "کیک گرد",
+      "روکش گاناش شکلاتی",
+      "لعاب شکلات براق",
+      "ریزش شکلات از لبه",
+      "بافت اسفنجی تیره",
+      "سرو روی پایه کیک"
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-chocolate-wet-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chocolate fudge cake",
+      "whole chocolate cake",
+      "round cake",
+      "chocolate ganache coating",
+      "glossy chocolate glaze",
+      "chocolate drip sides",
+      "dark sponge texture",
+      "cake stand presentation"
+    ]
   },
   {
     "id": "dessert-cake-carrot-whole",
@@ -12315,11 +12425,31 @@
     "category_fa": "کیک و دسر کافه",
     "tags_fa": [
       "کیک",
-      "دسر"
+      "دسر",
+      "کیک هویج",
+      "کیک هویج کامل",
+      "کیک گرد",
+      "روکش کرم پنیری",
+      "گردوی خردشده",
+      "تزئین گردو",
+      "لایه کیک نارنجی",
+      "روکش سفید خامه‌ای",
+      "سرو روی بشقاب"
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-carrot-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "carrot cake",
+      "whole carrot cake",
+      "round cake",
+      "cream cheese frosting",
+      "chopped walnuts",
+      "walnut topping",
+      "orange carrot cake crumb",
+      "white creamy frosting",
+      "plated cake"
+    ]
   },
   {
     "id": "dessert-cake-tres-leches-whole",
@@ -12327,11 +12457,28 @@
     "category_fa": "کیک و دسر کافه",
     "tags_fa": [
       "کیک",
-      "دسر"
+      "دسر",
+      "کیک سه شیر",
+      "ترس لچس",
+      "کیک شیری",
+      "کیک اسفنجی آغشته به شیر",
+      "روکش خامه سفید",
+      "بافت مرطوب",
+      "کیک گرد",
+      "سرو در بشقاب"
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-tres-leches-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tres leches cake",
+      "three milk cake",
+      "milk-soaked sponge cake",
+      "white whipped cream topping",
+      "moist cake texture",
+      "round cake",
+      "plated dessert"
+    ]
   },
   {
     "id": "dessert-cake-red-velvet-slice",
@@ -12339,11 +12486,29 @@
     "category_fa": "کیک و دسر کافه",
     "tags_fa": [
       "کیک",
-      "دسر"
+      "دسر",
+      "کیک ردولوت",
+      "برش کیک مخمل قرمز",
+      "لایه‌های کیک قرمز",
+      "کرم پنیری سفید",
+      "سه لایه اسفنجی",
+      "لایه‌های خامه‌ای",
+      "برش مثلثی",
+      "سرو در بشقاب"
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-red-velvet-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "red velvet cake",
+      "red velvet cake slice",
+      "red cake layers",
+      "white cream cheese frosting",
+      "three sponge layers",
+      "cream filling layers",
+      "triangular slice",
+      "plated cake"
+    ]
   },
   {
     "id": "dessert-cake-mocha-mousse-slice",
@@ -12351,11 +12516,29 @@
     "category_fa": "کیک و دسر کافه",
     "tags_fa": [
       "کیک",
-      "دسر"
+      "دسر",
+      "کیک موکا موس",
+      "برش کیک قهوه و شکلات",
+      "لایه موس قهوه‌ای",
+      "لایه کیک شکلاتی",
+      "پودر کاکائو",
+      "بافت موس حباب‌دار",
+      "برش مثلثی",
+      "سرو در بشقاب"
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-mocha-mousse-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mocha mousse cake",
+      "coffee chocolate cake slice",
+      "light brown mousse layer",
+      "chocolate cake base",
+      "cocoa powder dusting",
+      "airy mousse texture",
+      "triangular slice",
+      "plated dessert"
+    ]
   },
   {
     "id": "dessert-cake-date-slice",
@@ -12363,11 +12546,31 @@
     "category_fa": "کیک و دسر کافه",
     "tags_fa": [
       "کیک",
-      "دسر"
+      "دسر",
+      "کیک خرما و گردو",
+      "برش کیک خرمایی",
+      "تکه‌های خرما",
+      "مغز گردو",
+      "بافت متراکم و مرطوب",
+      "لایه‌های خرما و گردو",
+      "گردوی خردشده رویه",
+      "برش مستطیلی",
+      "سرو در بشقاب"
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-date-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "date walnut cake",
+      "date cake slice",
+      "date pieces",
+      "walnut pieces",
+      "dense moist crumb",
+      "date and walnut layers",
+      "chopped walnut topping",
+      "rectangular slice",
+      "plated cake"
+    ]
   },
   {
     "id": "dessert-cake-saffron-slice",
@@ -12375,11 +12578,31 @@
     "category_fa": "کیک و دسر کافه",
     "tags_fa": [
       "کیک",
-      "دسر"
+      "دسر",
+      "کیک زعفرانی",
+      "برش کیک زعفران",
+      "بافت اسفنجی زرد",
+      "روکش خامه‌ای سفید",
+      "پسته خردشده",
+      "تزئین پسته",
+      "رنگ طلایی زعفرانی",
+      "برش مثلثی",
+      "سرو در بشقاب"
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-saffron-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "saffron cake",
+      "saffron cake slice",
+      "yellow sponge crumb",
+      "white cream frosting",
+      "chopped pistachios",
+      "pistachio garnish",
+      "golden saffron color",
+      "triangular slice",
+      "plated cake"
+    ]
   },
   {
     "id": "dessert-cake-baklava-slice",
@@ -12387,11 +12610,31 @@
     "category_fa": "کیک و دسر کافه",
     "tags_fa": [
       "کیک",
-      "دسر"
+      "دسر",
+      "کیک باقلوا",
+      "برش دسر باقلوایی",
+      "لایه‌های خمیر فیلو",
+      "مغز خردشده",
+      "پسته خردشده",
+      "شربت براق",
+      "لایه‌های ترد",
+      "برش مثلثی",
+      "سرو در بشقاب"
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-baklava-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "baklava cake slice",
+      "baklava-style dessert",
+      "layered filo pastry",
+      "chopped nut filling",
+      "crushed pistachios",
+      "glossy syrup coating",
+      "crispy pastry layers",
+      "triangular slice",
+      "plated dessert"
+    ]
   },
   {
     "id": "dessert-cake-honey-slice",
@@ -12399,11 +12642,31 @@
     "category_fa": "کیک و دسر کافه",
     "tags_fa": [
       "کیک",
-      "دسر"
+      "دسر",
+      "کیک عسل مدوویک",
+      "برش کیک عسلی",
+      "کیک لایه‌ای",
+      "لایه‌های نازک کیک",
+      "کرم بین لایه‌ها",
+      "خرده کیک رویه",
+      "رنگ طلایی و کرم",
+      "برش مثلثی",
+      "سرو در بشقاب"
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-honey-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Medovik honey cake",
+      "honey cake slice",
+      "layered honey cake",
+      "thin cake layers",
+      "cream between layers",
+      "cake crumb coating",
+      "golden beige color",
+      "triangular slice",
+      "plated cake"
+    ]
   },
   {
     "id": "dessert-cake-pistachio-rose-slice",
@@ -12411,11 +12674,31 @@
     "category_fa": "کیک و دسر کافه",
     "tags_fa": [
       "کیک",
-      "دسر"
+      "دسر",
+      "کیک پسته و گلاب",
+      "برش کیک پسته",
+      "مغز سبز پسته‌ای",
+      "روکش خامه‌ای سفید",
+      "پسته خردشده",
+      "گلبرگ گل سرخ",
+      "تزئین گل و پسته",
+      "برش مثلثی",
+      "سرو در بشقاب"
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-pistachio-rose-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pistachio rose cake",
+      "pistachio cake slice",
+      "green pistachio sponge",
+      "white cream frosting",
+      "chopped pistachios",
+      "dried rose petals",
+      "rose and pistachio garnish",
+      "triangular slice",
+      "plated cake"
+    ]
   },
   {
     "id": "dessert-cake-coffee-slice",
@@ -12423,11 +12706,29 @@
     "category_fa": "کیک و دسر کافه",
     "tags_fa": [
       "کیک",
-      "دسر"
+      "دسر",
+      "کیک قهوه",
+      "برش کیک قهوه‌ای",
+      "لایه‌های اسفنجی قهوه",
+      "کرم قهوه بین لایه‌ها",
+      "پودر کاکائو یا قهوه رویه",
+      "بافت لایه‌ای",
+      "برش مثلثی",
+      "سرو در بشقاب"
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-coffee-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "coffee cake slice",
+      "layered coffee cake",
+      "coffee sponge layers",
+      "coffee cream filling",
+      "cocoa or coffee dusting",
+      "layered cake texture",
+      "triangular slice",
+      "plated dessert"
+    ]
   },
   {
     "id": "dessert-brownie-oreo",
