@@ -6824,11 +6824,30 @@
     "category_fa": "برگر و سوخاری",
     "tags_fa": [
       "برگر",
-      "چیکن برگر"
+      "چیکن برگر",
+      "برگر فیله مرغ گریل‌شده",
+      "سینه مرغ گریل‌شده",
+      "رد گریل روی مرغ",
+      "کاهو سبز",
+      "گوجه‌فرنگی حلقه‌ای",
+      "سس مایونز",
+      "نان بریوش",
+      "برگر مرغ بدون دورچین"
     ],
     "file": "images/burgers-fried/burger-chicken-plain.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken burger",
+      "grilled chicken fillet burger",
+      "grilled chicken breast",
+      "grill marks on chicken",
+      "green lettuce",
+      "tomato slices",
+      "mayonnaise sauce",
+      "brioche bun",
+      "chicken burger without sides"
+    ]
   },
   {
     "id": "burger-chicken-fries",
@@ -6836,11 +6855,35 @@
     "category_fa": "برگر و سوخاری",
     "tags_fa": [
       "برگر",
-      "چیکن برگر"
+      "چیکن برگر",
+      "چیکن برگر با سیب‌زمینی",
+      "فیله مرغ گریل‌شده",
+      "رد گریل روی مرغ",
+      "کاهو سبز",
+      "گوجه‌فرنگی حلقه‌ای",
+      "خیارشور",
+      "سس مایونز",
+      "سیب‌زمینی سرخ‌کرده",
+      "سس دیپ نارنجی",
+      "سس دیپ سفید",
+      "بشقاب سرو"
     ],
     "file": "images/burgers-fried/burger-chicken-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken burger with fries",
+      "grilled chicken fillet",
+      "grill marks on chicken",
+      "green lettuce",
+      "tomato slices",
+      "pickles",
+      "mayonnaise sauce",
+      "French fries",
+      "orange dipping sauce",
+      "white dipping sauce",
+      "plated burger meal"
+    ]
   },
   {
     "id": "burger-crispy-chicken-plain",
@@ -6848,11 +6891,30 @@
     "category_fa": "برگر و سوخاری",
     "tags_fa": [
       "برگر",
-      "کریسپی چیکن برگر"
+      "کریسپی چیکن برگر",
+      "برگر مرغ سوخاری",
+      "فیله مرغ سوخاری ضخیم",
+      "روکش سوخاری پولکی",
+      "مرغ ترد سرخ‌شده",
+      "کلم خردشده",
+      "سس سفید",
+      "نان بریوش",
+      "برگر بدون دورچین"
     ],
     "file": "images/burgers-fried/burger-crispy-chicken-plain.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "crispy chicken burger",
+      "fried chicken sandwich",
+      "thick breaded chicken fillet",
+      "craggy crispy coating",
+      "crunchy fried chicken",
+      "shredded cabbage",
+      "white sauce",
+      "brioche bun",
+      "burger without sides"
+    ]
   },
   {
     "id": "burger-crispy-chicken-fries",
@@ -6860,11 +6922,33 @@
     "category_fa": "برگر و سوخاری",
     "tags_fa": [
       "برگر",
-      "کریسپی چیکن برگر"
+      "کریسپی چیکن برگر",
+      "کریسپی چیکن برگر با سیب‌زمینی",
+      "فیله مرغ سوخاری",
+      "روکش سوخاری ترد",
+      "کاهو سبز",
+      "سس سفید برگر",
+      "سیب‌زمینی سرخ‌کرده",
+      "سس دیپ نارنجی",
+      "سس دیپ سفید",
+      "بشقاب گرد سرامیکی",
+      "سینی چوبی زیر بشقاب"
     ],
     "file": "images/burgers-fried/burger-crispy-chicken-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "crispy chicken burger with fries",
+      "breaded fried chicken fillet",
+      "crunchy crispy coating",
+      "green lettuce",
+      "white burger sauce",
+      "French fries",
+      "orange dipping sauce",
+      "white dipping sauce",
+      "round ceramic plate",
+      "wooden serving board"
+    ]
   },
   {
     "id": "burger-fresh-plain",
@@ -6872,11 +6956,35 @@
     "category_fa": "برگر و سوخاری",
     "tags_fa": [
       "برگر",
-      "برگر دست‌ساز (فرش)"
+      "برگر دست‌ساز (فرش)",
+      "برگر دست‌ساز",
+      "فرش برگر",
+      "همبرگر تک‌پَتی",
+      "پَتی گوشت گریل‌شده ضخیم",
+      "پنیر چدار",
+      "پیاز کاراملی",
+      "گوجه‌فرنگی حلقه‌ای",
+      "کاهو سبز",
+      "سس برگر",
+      "نان بریوش",
+      "برگر بدون دورچین"
     ],
     "file": "images/burgers-fried/burger-fresh-plain.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fresh handmade burger",
+      "gourmet fresh burger",
+      "single-patty burger",
+      "thick grilled beef patty",
+      "cheddar cheese",
+      "caramelized onions",
+      "tomato slices",
+      "green lettuce",
+      "burger sauce",
+      "brioche bun",
+      "burger without sides"
+    ]
   },
   {
     "id": "burger-fresh-fries",
@@ -6884,11 +6992,41 @@
     "category_fa": "برگر و سوخاری",
     "tags_fa": [
       "برگر",
-      "برگر دست‌ساز (فرش)"
+      "برگر دست‌ساز (فرش)",
+      "برگر دست‌ساز با سیب‌زمینی",
+      "فرش برگر",
+      "همبرگر تک‌پَتی",
+      "پَتی گوشت گریل‌شده",
+      "پنیر چدار",
+      "کاهو سبز",
+      "گوجه‌فرنگی",
+      "پیاز قرمز حلقه‌ای",
+      "خیارشور حلقه‌ای",
+      "سس برگر",
+      "سیب‌زمینی سرخ‌کرده",
+      "سس دیپ نارنجی",
+      "سس دیپ سفید",
+      "بشقاب سرو"
     ],
     "file": "images/burgers-fried/burger-fresh-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fresh burger with fries",
+      "gourmet burger",
+      "single-patty burger",
+      "grilled beef patty",
+      "cheddar cheese",
+      "green lettuce",
+      "tomato",
+      "red onion rings",
+      "pickle slices",
+      "burger sauce",
+      "French fries",
+      "orange dipping sauce",
+      "white dipping sauce",
+      "plated burger meal"
+    ]
   },
   {
     "id": "burger-combo-combo",
@@ -6896,11 +7034,39 @@
     "category_fa": "برگر و سوخاری",
     "tags_fa": [
       "کمبو",
-      "برگر"
+      "برگر",
+      "کمبو برگر",
+      "منوی برگر",
+      "چیزبرگر تک‌پَتی",
+      "پنیر چدار",
+      "کاهو سبز",
+      "گوجه‌فرنگی حلقه‌ای",
+      "پیاز قرمز",
+      "نان کنجدی",
+      "سیب‌زمینی سرخ‌کرده",
+      "نوشابه کولا گازدار",
+      "لیوان پلاستیکی نوشابه",
+      "یخ داخل نوشابه",
+      "سینی فلزی سرو"
     ],
     "file": "images/burgers-fried/burger-combo-combo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "burger combo meal",
+      "burger menu set",
+      "single cheeseburger",
+      "cheddar cheese",
+      "green lettuce",
+      "tomato slices",
+      "red onion",
+      "sesame burger bun",
+      "French fries",
+      "carbonated cola",
+      "plastic soda cup",
+      "ice cubes in soda",
+      "metal serving tray"
+    ]
   },
   {
     "id": "fried-sokhari-3pc",
@@ -6909,11 +7075,28 @@
     "tags_fa": [
       "سوخاری",
       "مرغ",
-      "مرغ سوخاری"
+      "مرغ سوخاری",
+      "مرغ سوخاری سه تکه",
+      "تکه‌های مرغ با استخوان",
+      "ران یا ساق مرغ سوخاری",
+      "روکش سوخاری پولکی",
+      "مرغ سرخ‌شده طلایی",
+      "سیب‌زمینی سرخ‌کرده خلالی",
+      "بشقاب سفید سرو"
     ],
     "file": "images/burgers-fried/fried-sokhari-3pc.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fried chicken",
+      "three-piece fried chicken",
+      "bone-in chicken pieces",
+      "breaded chicken leg pieces",
+      "craggy crispy coating",
+      "golden fried chicken",
+      "thin-cut French fries",
+      "white serving plate"
+    ]
   },
   {
     "id": "fried-strips-plate",
