@@ -19939,11 +19939,24 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "چای",
-      "چای سبز"
+      "چای سبز",
+      "نعناع تازه",
+      "برگ نعناع",
+      "نوشیدنی گرم",
+      "چای گیاهی",
+      "لیوان شیشه‌ای"
     ],
     "file": "images/tea-herbal-infusions/tea-green-mint.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "green tea",
+      "fresh mint",
+      "mint leaves",
+      "hot beverage",
+      "herbal tea",
+      "clear glass"
+    ]
   },
   {
     "id": "tea-masala-glass",
@@ -19952,11 +19965,25 @@
     "tags_fa": [
       "چای",
       "ماسالا",
-      "شیر"
+      "شیر",
+      "چای ماسالا",
+      "چای ادویه‌ای",
+      "نوشیدنی شیری",
+      "فوم سطحی",
+      "لیوان دوجداره",
+      "نوشیدنی گرم"
     ],
     "file": "images/tea-herbal-infusions/tea-masala-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "masala chai",
+      "spiced tea",
+      "milky tea",
+      "light foam",
+      "double-wall glass",
+      "hot drink"
+    ]
   },
   {
     "id": "tea-matcha-bowl",
@@ -19964,11 +19991,25 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "ماچا",
-      "چای سبز"
+      "چای سبز",
+      "چای ماچا",
+      "پودر چای سبز",
+      "کاسه سرامیکی",
+      "فوم ماچا",
+      "همزن بامبو",
+      "نوشیدنی ژاپنی"
     ],
     "file": "images/tea-herbal-infusions/tea-matcha-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "matcha tea",
+      "green tea powder",
+      "ceramic bowl",
+      "matcha foam",
+      "bamboo whisk",
+      "Japanese tea"
+    ]
   },
   {
     "id": "herbal-mint-cup",
@@ -19976,11 +20017,25 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "دمنوش",
-      "نعنا"
+      "نعنا",
+      "دمنوش نعناع",
+      "برگ نعناع تازه",
+      "نعناع خشک",
+      "فنجان شیشه‌ای",
+      "نعلبکی",
+      "نوشیدنی گیاهی"
     ],
     "file": "images/tea-herbal-infusions/herbal-mint-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mint infusion",
+      "fresh mint leaves",
+      "dried mint",
+      "glass teacup",
+      "saucer",
+      "herbal drink"
+    ]
   },
   {
     "id": "herbal-rose-cup",
@@ -19988,11 +20043,25 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "دمنوش",
-      "گل محمدی"
+      "گل محمدی",
+      "دمنوش گل محمدی",
+      "گلبرگ گل رز",
+      "غنچه گل رز",
+      "نوشیدنی صورتی",
+      "فنجان شیشه‌ای",
+      "دمنوش گل"
     ],
     "file": "images/tea-herbal-infusions/herbal-rose-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "rose herbal tea",
+      "rose petals",
+      "dried rosebuds",
+      "pink infusion",
+      "glass teacup",
+      "floral tea"
+    ]
   },
   {
     "id": "herbal-ginger-lemon-cup",
@@ -20000,11 +20069,25 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "دمنوش",
-      "زنجبیل"
+      "زنجبیل",
+      "دمنوش زنجبیل",
+      "لیمو تازه",
+      "برش لیمو",
+      "ریشه زنجبیل",
+      "فنجان شیشه‌ای",
+      "دمنوش مرکبات"
     ],
     "file": "images/tea-herbal-infusions/herbal-ginger-lemon-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "ginger tea",
+      "fresh lemon",
+      "lemon slice",
+      "ginger root",
+      "glass teacup",
+      "citrus infusion"
+    ]
   },
   {
     "id": "herbal-thyme-cup",
@@ -20012,11 +20095,25 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "دمنوش",
-      "آویشن"
+      "آویشن",
+      "دمنوش آویشن",
+      "شاخه آویشن",
+      "گیاه آویشن",
+      "فنجان شیشه‌ای",
+      "نعلبکی",
+      "دمنوش گیاهی"
     ],
     "file": "images/tea-herbal-infusions/herbal-thyme-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "thyme tea",
+      "thyme sprigs",
+      "thyme herb",
+      "glass teacup",
+      "saucer",
+      "herbal infusion"
+    ]
   },
   {
     "id": "herbal-cinnamon-apple-cup",
@@ -20024,11 +20121,25 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "دمنوش",
-      "سیب"
+      "سیب",
+      "دمنوش سیب و دارچین",
+      "تکه‌های سیب",
+      "چوب دارچین",
+      "سیب خشک",
+      "نوشیدنی گرم",
+      "فنجان شیشه‌ای"
     ],
     "file": "images/tea-herbal-infusions/herbal-cinnamon-apple-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "apple cinnamon tea",
+      "apple pieces",
+      "cinnamon stick",
+      "dried apple",
+      "hot infusion",
+      "glass teacup"
+    ]
   },
   {
     "id": "herbal-mixed-cup",
@@ -20036,11 +20147,25 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "دمنوش",
-      "مخلوط"
+      "مخلوط",
+      "دمنوش ترکیبی",
+      "گیاهان خشک",
+      "گلبرگ خشک",
+      "ترکیب گیاهی",
+      "فنجان شیشه‌ای",
+      "نعلبکی"
     ],
     "file": "images/tea-herbal-infusions/herbal-mixed-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mixed herbal tea",
+      "dried herbs",
+      "dried flower petals",
+      "herbal blend",
+      "glass teacup",
+      "saucer"
+    ]
   },
   {
     "id": "herbal-saffron-rose-teapot",
@@ -20048,11 +20173,27 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "دمنوش",
-      "زعفران"
+      "زعفران",
+      "دمنوش زعفران",
+      "گل محمدی",
+      "گلبرگ گل رز",
+      "رشته زعفران",
+      "قوری شیشه‌ای",
+      "وارمر چوبی",
+      "نوشیدنی گیاهی"
     ],
     "file": "images/tea-herbal-infusions/herbal-saffron-rose-teapot.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "saffron infusion",
+      "Damask rose",
+      "rose petals",
+      "saffron threads",
+      "glass teapot",
+      "wooden tea warmer",
+      "herbal drink"
+    ]
   },
   {
     "id": "herbal-saffron-rose-cup",
@@ -20060,11 +20201,25 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "دمنوش",
-      "زعفران"
+      "زعفران",
+      "دمنوش زعفران و گل محمدی",
+      "رشته زعفران",
+      "گلبرگ گل رز",
+      "فنجان شیشه‌ای",
+      "کاسه گل خشک",
+      "نوشیدنی طلایی"
     ],
     "file": "images/tea-herbal-infusions/herbal-saffron-rose-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "saffron rose tea",
+      "saffron threads",
+      "rose petals",
+      "glass teacup",
+      "bowl of dried flowers",
+      "golden infusion"
+    ]
   },
   {
     "id": "herbal-nabat-herbal-cup",
@@ -20072,11 +20227,25 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "دمنوش",
-      "نبات"
+      "نبات",
+      "دمنوش گیاهی با نبات",
+      "چوب نبات",
+      "نبات زعفرانی",
+      "گل‌های خشک",
+      "گیاهان خشک",
+      "فنجان شیشه‌ای"
     ],
     "file": "images/tea-herbal-infusions/herbal-nabat-herbal-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "herbal tea with rock candy",
+      "rock candy stick",
+      "golden sugar crystals",
+      "dried flowers",
+      "dried herbs",
+      "glass teacup"
+    ]
   },
   {
     "id": "hot-chocolate-cup",
@@ -20084,11 +20253,24 @@
     "category_fa": "نوشیدنی گرم بدون قهوه",
     "tags_fa": [
       "هات چاکلت",
-      "شکلات"
+      "شکلات",
+      "شکلات داغ",
+      "نوشیدنی شکلاتی",
+      "فوم شیر",
+      "طرح مارپیچ",
+      "فنجان سرامیکی"
     ],
     "file": "images/hot-noncoffee-drinks/hot-chocolate-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "hot chocolate",
+      "chocolate drink",
+      "warm cocoa",
+      "milk foam",
+      "swirled surface",
+      "ceramic cup"
+    ]
   },
   {
     "id": "hot-milk-honey-mug",
@@ -20096,11 +20278,24 @@
     "category_fa": "نوشیدنی گرم بدون قهوه",
     "tags_fa": [
       "شیر",
-      "عسل"
+      "عسل",
+      "شیر گرم",
+      "شیر عسل",
+      "ماگ سرامیکی",
+      "شیشه عسل",
+      "قاشق عسل"
     ],
     "file": "images/hot-noncoffee-drinks/hot-milk-honey-mug.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "warm milk",
+      "honey",
+      "honey milk",
+      "ceramic mug",
+      "jar of honey",
+      "honey dipper"
+    ]
   },
   {
     "id": "hot-matcha-latte-glass",
@@ -20108,11 +20303,25 @@
     "category_fa": "نوشیدنی گرم بدون قهوه",
     "tags_fa": [
       "ماچا",
-      "لاته"
+      "لاته",
+      "ماچا لاته",
+      "چای ماچا",
+      "شیر",
+      "فوم شیر",
+      "لایه سبز و سفید",
+      "لیوان شیشه‌ای"
     ],
     "file": "images/hot-noncoffee-drinks/hot-matcha-latte-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "matcha latte",
+      "matcha green tea",
+      "milk",
+      "milk foam",
+      "green and white layers",
+      "clear glass"
+    ]
   },
   {
     "id": "hot-sahlab-cup",
@@ -20120,11 +20329,24 @@
     "category_fa": "نوشیدنی گرم بدون قهوه",
     "tags_fa": [
       "ثعلب",
-      "شیر"
+      "شیر",
+      "نوشیدنی شیری",
+      "پودر دارچین",
+      "پسته خردشده",
+      "فنجان سرامیکی",
+      "نوشیدنی گرم"
     ],
     "file": "images/hot-noncoffee-drinks/hot-sahlab-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "sahlab",
+      "salep drink",
+      "creamy milk drink",
+      "ground cinnamon",
+      "chopped pistachio",
+      "ceramic cup"
+    ]
   },
   {
     "id": "hot-tahini-milk-mug",
@@ -20132,11 +20354,25 @@
     "category_fa": "نوشیدنی گرم بدون قهوه",
     "tags_fa": [
       "ارده",
-      "شیر"
+      "شیر",
+      "شیر ارده",
+      "نوشیدنی گرم",
+      "ماگ سرامیکی",
+      "طرح سس شکلاتی",
+      "سطح خامه‌ای",
+      "نوشیدنی شیری"
     ],
     "file": "images/hot-noncoffee-drinks/hot-tahini-milk-mug.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tahini milk",
+      "warm sesame drink",
+      "ceramic mug",
+      "swirled dark syrup",
+      "creamy surface",
+      "hot milk drink"
+    ]
   },
   {
     "id": "hot-cider-glass",
@@ -20144,11 +20380,25 @@
     "category_fa": "نوشیدنی گرم بدون قهوه",
     "tags_fa": [
       "سیب",
-      "دارچین"
+      "دارچین",
+      "آب سیب گرم",
+      "سیب تازه",
+      "برش سیب",
+      "چوب دارچین",
+      "نوشیدنی گرم",
+      "ماگ شیشه‌ای"
     ],
     "file": "images/hot-noncoffee-drinks/hot-cider-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "hot apple cider",
+      "fresh apple",
+      "apple slice",
+      "cinnamon stick",
+      "warm spiced drink",
+      "glass mug"
+    ]
   },
   {
     "id": "iced-americano-sparkling",
@@ -20156,11 +20406,26 @@
     "category_fa": "قهوه سرد و آیس",
     "tags_fa": [
       "قهوه سرد",
-      "آیس"
+      "آیس",
+      "آیس آمریکانو",
+      "آب گازدار",
+      "یخ",
+      "برش لیمو",
+      "حباب‌های گازدار",
+      "نوشیدنی سرد"
     ],
     "file": "images/iced-coffee/iced-americano-sparkling.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "iced americano",
+      "cold coffee",
+      "sparkling water",
+      "ice cubes",
+      "lemon slice",
+      "carbonation bubbles",
+      "iced beverage"
+    ]
   },
   {
     "id": "iced-latte-vanilla",
@@ -20168,11 +20433,26 @@
     "category_fa": "قهوه سرد و آیس",
     "tags_fa": [
       "قهوه سرد",
-      "لاته"
+      "لاته",
+      "آیس لاته",
+      "شیر",
+      "یخ",
+      "لاته وانیلی",
+      "لیوان بلند",
+      "نوشیدنی لایه‌ای"
     ],
     "file": "images/iced-coffee/iced-latte-vanilla.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "iced latte",
+      "cold coffee",
+      "milk",
+      "ice cubes",
+      "vanilla latte",
+      "tall glass",
+      "layered iced drink"
+    ]
   },
   {
     "id": "cold-brew-milk",
@@ -20180,11 +20460,25 @@
     "category_fa": "قهوه سرد و آیس",
     "tags_fa": [
       "قهوه سرد",
-      "کلد برو"
+      "کلد برو",
+      "قهوه دم‌سرد",
+      "شیر سرد",
+      "یخ",
+      "قهوه شیری",
+      "لیوان بلند",
+      "نوشیدنی لایه‌ای"
     ],
     "file": "images/iced-coffee/cold-brew-milk.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cold brew coffee",
+      "cold milk",
+      "ice cubes",
+      "milk coffee",
+      "tall glass",
+      "layered iced coffee"
+    ]
   },
   {
     "id": "shake-caramel-takeaway",
@@ -20194,11 +20488,27 @@
       "شیک",
       "میلک‌شیک",
       "کارامل",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "میلک‌شیک کارامل",
+      "شیک کارامل",
+      "سس کارامل",
+      "فوم خامه‌ای",
+      "لیوان بیرون‌بر",
+      "درب گنبدی",
+      "نی"
     ],
     "file": "images/shakes-smoothies-frappe/shake-caramel-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "caramel milkshake",
+      "caramel shake",
+      "caramel sauce drizzle",
+      "creamy shake",
+      "takeaway cup",
+      "domed lid",
+      "straw"
+    ]
   },
   {
     "id": "shake-peanut-butter-takeaway",
@@ -20208,11 +20518,26 @@
       "شیک",
       "میلک‌شیک",
       "کره بادام‌زمینی",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "میلک‌شیک کره بادام‌زمینی",
+      "شیک بادام‌زمینی",
+      "بادام‌زمینی خردشده",
+      "لیوان بیرون‌بر",
+      "درب گنبدی",
+      "نی"
     ],
     "file": "images/shakes-smoothies-frappe/shake-peanut-butter-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "peanut butter milkshake",
+      "peanut shake",
+      "peanut butter",
+      "chopped peanuts",
+      "takeaway cup",
+      "domed lid",
+      "straw"
+    ]
   },
   {
     "id": "shake-lotus-takeaway",
@@ -20222,11 +20547,27 @@
       "شیک",
       "میلک‌شیک",
       "لوتوس",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "میلک‌شیک لوتوس",
+      "شیک بیسکویت لوتوس",
+      "بیسکویت کاراملی",
+      "خرده بیسکویت",
+      "لیوان بیرون‌بر",
+      "درب گنبدی",
+      "نی"
     ],
     "file": "images/shakes-smoothies-frappe/shake-lotus-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Lotus Biscoff milkshake",
+      "cookie butter shake",
+      "caramelized biscuits",
+      "cookie crumbs",
+      "takeaway cup",
+      "domed lid",
+      "straw"
+    ]
   },
   {
     "id": "shake-mango-takeaway",
