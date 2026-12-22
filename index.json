@@ -10367,11 +10367,33 @@
     "category_fa": "قهوه سرد و آیس",
     "tags_fa": [
       "فراپه",
-      "قهوه سرد"
+      "قهوه سرد",
+      "فراپه موکا",
+      "فراپه قهوه شکلاتی",
+      "قهوه سرد مخلوط‌شده",
+      "نوشیدنی غلیظ قهوه",
+      "سس شکلات",
+      "رگه‌های شکلات",
+      "خامه یا فوم روی نوشیدنی",
+      "خرده‌های شکلات",
+      "تراشه شکلات",
+      "لیوان شیشه‌ای"
     ],
     "file": "images/iced-coffee/frappe-coffee-mocha.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mocha frappe",
+      "chocolate coffee frappe",
+      "blended iced coffee",
+      "thick coffee drink",
+      "chocolate sauce",
+      "chocolate drizzle",
+      "creamy foam topping",
+      "chocolate pieces",
+      "chocolate shavings",
+      "glass serving"
+    ]
   },
   {
     "id": "iced-matcha-glass",
@@ -10379,11 +10401,33 @@
     "category_fa": "قهوه سرد و آیس",
     "tags_fa": [
       "ماچا",
-      "سرد"
+      "سرد",
+      "آیس ماچا لاته",
+      "ماچا سرد",
+      "چای سبز ماچا",
+      "پودر ماچا",
+      "شیر",
+      "لایه شیر و ماچا",
+      "نوشیدنی سبزرنگ",
+      "یخ",
+      "لیوان شیشه‌ای",
+      "نوشیدنی سرد"
     ],
     "file": "images/iced-coffee/iced-matcha-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "iced matcha latte",
+      "cold matcha",
+      "matcha green tea",
+      "matcha powder",
+      "milk",
+      "layered milk and matcha",
+      "green drink",
+      "ice cubes",
+      "glass tumbler",
+      "cold beverage"
+    ]
   },
   {
     "id": "iced-chocolate-glass",
@@ -10391,11 +10435,31 @@
     "category_fa": "قهوه سرد و آیس",
     "tags_fa": [
       "شکلات",
-      "سرد"
+      "سرد",
+      "آیس چاکلت",
+      "شکلات سرد",
+      "نوشیدنی شکلاتی",
+      "شیر شکلات",
+      "سس شکلات",
+      "رگه‌های شکلات",
+      "یخ",
+      "لیوان شیشه‌ای بلند",
+      "نوشیدنی سرد کافه"
     ],
     "file": "images/iced-coffee/iced-chocolate-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "iced chocolate",
+      "cold chocolate drink",
+      "chocolate beverage",
+      "chocolate milk",
+      "chocolate sauce",
+      "chocolate streaks",
+      "ice cubes",
+      "tall glass",
+      "cold cafe drink"
+    ]
   },
   {
     "id": "iced-tea-peach-glass",
@@ -10403,11 +10467,35 @@
     "category_fa": "قهوه سرد و آیس",
     "tags_fa": [
       "چای سرد",
-      "هلو"
+      "هلو",
+      "آیس تی هلو",
+      "چای سرد هلو",
+      "آیس تی",
+      "چای میوه‌ای",
+      "برش هلو",
+      "هلو تازه",
+      "تکه‌های هلو داخل نوشیدنی",
+      "یخ",
+      "لیوان شیشه‌ای",
+      "نوشیدنی کهربایی",
+      "چای سرد میوه‌ای"
     ],
     "file": "images/iced-coffee/iced-tea-peach-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "peach iced tea",
+      "iced peach tea",
+      "iced tea",
+      "fruit tea",
+      "peach slice",
+      "fresh peach",
+      "peach pieces in drink",
+      "ice cubes",
+      "glass tumbler",
+      "amber-colored drink",
+      "cold fruit tea"
+    ]
   },
   {
     "id": "shake-chocolate-takeaway",
@@ -10417,11 +10505,33 @@
       "شیک",
       "میلک‌شیک",
       "شکلات",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "شیک شکلات",
+      "میلک‌شیک شکلاتی",
+      "نوشیدنی غلیظ شکلاتی",
+      "خامه زده‌شده",
+      "سس شکلات",
+      "رگه‌های شکلات",
+      "لیوان پلاستیکی بیرون‌بر",
+      "درب گنبدی",
+      "نی شفاف",
+      "شیک کافه‌ای"
     ],
     "file": "images/shakes-smoothies-frappe/shake-chocolate-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chocolate shake",
+      "chocolate milkshake",
+      "thick chocolate drink",
+      "whipped cream",
+      "chocolate sauce",
+      "chocolate drizzle",
+      "takeaway plastic cup",
+      "dome lid",
+      "clear straw",
+      "cafe milkshake"
+    ]
   },
   {
     "id": "shake-vanilla-takeaway",
@@ -10431,11 +10541,32 @@
       "شیک",
       "میلک‌شیک",
       "وانیل",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "شیک وانیل",
+      "میلک‌شیک وانیلی",
+      "شیک شیری",
+      "نوشیدنی غلیظ وانیلی",
+      "لیوان پلاستیکی بیرون‌بر",
+      "درب گنبدی",
+      "نی شفاف",
+      "نوشیدنی کرمی",
+      "شیک کافه‌ای"
     ],
     "file": "images/shakes-smoothies-frappe/shake-vanilla-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "vanilla shake",
+      "vanilla milkshake",
+      "creamy milkshake",
+      "thick vanilla drink",
+      "vanilla",
+      "takeaway plastic cup",
+      "dome lid",
+      "clear straw",
+      "creamy beverage",
+      "cafe milkshake"
+    ]
   },
   {
     "id": "shake-strawberry-takeaway",
@@ -10445,11 +10576,32 @@
       "شیک",
       "میلک‌شیک",
       "توت‌فرنگی",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "شیک توت‌فرنگی",
+      "میلک‌شیک توت‌فرنگی",
+      "شیک میوه‌ای",
+      "نوشیدنی صورتی",
+      "بافت غلیظ و خامه‌ای",
+      "لیوان پلاستیکی بیرون‌بر",
+      "درب گنبدی",
+      "نی شفاف",
+      "شیک کافه‌ای"
     ],
     "file": "images/shakes-smoothies-frappe/shake-strawberry-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "strawberry shake",
+      "strawberry milkshake",
+      "fruit milkshake",
+      "pink drink",
+      "strawberry",
+      "thick creamy texture",
+      "takeaway plastic cup",
+      "dome lid",
+      "clear straw",
+      "cafe milkshake"
+    ]
   },
   {
     "id": "shake-coffee-takeaway",
@@ -10459,11 +10611,33 @@
       "شیک",
       "میلک‌شیک",
       "قهوه",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "شیک قهوه",
+      "میلک‌شیک قهوه",
+      "شیک کافئه‌ای",
+      "نوشیدنی شیری قهوه",
+      "قهوه سرد مخلوط‌شده",
+      "بافت غلیظ",
+      "لیوان پلاستیکی بیرون‌بر",
+      "درب گنبدی",
+      "نی شفاف",
+      "نوشیدنی سرد کافه"
     ],
     "file": "images/shakes-smoothies-frappe/shake-coffee-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "coffee shake",
+      "coffee milkshake",
+      "caffeinated milkshake",
+      "milky coffee drink",
+      "blended iced coffee",
+      "thick texture",
+      "takeaway plastic cup",
+      "dome lid",
+      "clear straw",
+      "cold cafe beverage"
+    ]
   },
   {
     "id": "shake-nutella-takeaway",
