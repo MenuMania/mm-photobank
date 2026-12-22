@@ -6546,11 +6546,35 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "پیتزا",
-      "چیکن آلفردو"
+      "چیکن آلفردو",
+      "پیتزا چیکن آلفردو",
+      "پیتزای سفید",
+      "پیتزای کامل گرد",
+      "تکه‌های مرغ گریل‌شده",
+      "سس آلفردو کرمی",
+      "سس سفید خامه‌ای",
+      "پنیر موزارلای ذوب‌شده",
+      "جعفری خردشده",
+      "فلفل سیاه",
+      "خمیر پیتزای طلایی",
+      "تخته گرد چوبی سرو"
     ],
     "file": "images/pizza/pizza-chicken-alfredo-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken Alfredo pizza",
+      "white pizza",
+      "whole round pizza",
+      "grilled chicken pieces",
+      "creamy Alfredo sauce",
+      "white cream sauce",
+      "melted mozzarella cheese",
+      "chopped parsley",
+      "black pepper",
+      "golden pizza crust",
+      "round wooden serving board"
+    ]
   },
   {
     "id": "pizza-chicken-alfredo-slice",
@@ -6558,11 +6582,33 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "پیتزا",
-      "چیکن آلفردو"
+      "چیکن آلفردو",
+      "اسلایس پیتزا چیکن آلفردو",
+      "برش مثلثی پیتزا",
+      "تکه‌های مرغ",
+      "سس سفید خامه‌ای",
+      "پنیر کش‌دار",
+      "موزارلای ذوب‌شده",
+      "جعفری خردشده",
+      "فلفل سیاه",
+      "برش بلندشده پیتزا",
+      "نمای نزدیک پیتزا"
     ],
     "file": "images/pizza/pizza-chicken-alfredo-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken Alfredo pizza slice",
+      "triangular pizza slice",
+      "chicken pieces",
+      "white cream sauce",
+      "cheese pull",
+      "melted mozzarella",
+      "chopped parsley",
+      "black pepper",
+      "lifted pizza slice",
+      "close-up pizza"
+    ]
   },
   {
     "id": "burger-cheese-plain",
@@ -6570,11 +6616,31 @@
     "category_fa": "برگر و سوخاری",
     "tags_fa": [
       "برگر",
-      "چیزبرگر"
+      "چیزبرگر",
+      "چیزبرگر ساده",
+      "همبرگر تک‌پَتی",
+      "یک پَتی گوشت گریل‌شده",
+      "پنیر چدار ورقه‌ای",
+      "پنیر ذوب‌شده",
+      "نان برگر کنجدندار",
+      "نان بریوش براق",
+      "برگر بدون دورچین",
+      "نمای نزدیک برگر"
     ],
     "file": "images/burgers-fried/burger-cheese-plain.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "plain cheeseburger",
+      "single-patty burger",
+      "grilled beef patty",
+      "cheddar cheese slice",
+      "melted cheese",
+      "sesame-free burger bun",
+      "glossy brioche bun",
+      "burger without sides",
+      "close-up burger"
+    ]
   },
   {
     "id": "burger-cheese-fries",
@@ -6582,11 +6648,37 @@
     "category_fa": "برگر و سوخاری",
     "tags_fa": [
       "برگر",
-      "چیزبرگر"
+      "چیزبرگر",
+      "چیزبرگر با سیب‌زمینی",
+      "همبرگر تک‌پَتی",
+      "پَتی گوشت گریل‌شده",
+      "پنیر چدار",
+      "کاهو سبز",
+      "گوجه‌فرنگی حلقه‌ای",
+      "خیارشور حلقه‌ای",
+      "سس برگر",
+      "سیب‌زمینی سرخ‌کرده خلالی",
+      "سس سفید دیپ",
+      "سس نارنجی دیپ",
+      "سرو در بشقاب سرامیکی"
     ],
     "file": "images/burgers-fried/burger-cheese-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cheeseburger with fries",
+      "single-patty burger",
+      "grilled beef patty",
+      "cheddar cheese",
+      "green lettuce",
+      "tomato slices",
+      "pickle slices",
+      "burger sauce",
+      "thin-cut French fries",
+      "white dipping sauce",
+      "orange dipping sauce",
+      "ceramic plate serving"
+    ]
   },
   {
     "id": "burger-double-plain",
@@ -6594,11 +6686,34 @@
     "category_fa": "برگر و سوخاری",
     "tags_fa": [
       "برگر",
-      "دبل برگر"
+      "دبل برگر",
+      "همبرگر دوپَتی",
+      "دو لایه گوشت گریل‌شده",
+      "دو ورقه پنیر چدار",
+      "پنیر ذوب‌شده",
+      "کاهو",
+      "گوجه‌فرنگی حلقه‌ای",
+      "پیاز سفید",
+      "خیارشور حلقه‌ای",
+      "نان بریوش",
+      "برگر بدون دورچین"
     ],
     "file": "images/burgers-fried/burger-double-plain.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "double cheeseburger",
+      "double-patty burger",
+      "two grilled beef patties",
+      "two cheddar cheese slices",
+      "melted cheese",
+      "lettuce",
+      "tomato slices",
+      "white onion",
+      "pickle slices",
+      "brioche bun",
+      "burger without sides"
+    ]
   },
   {
     "id": "burger-double-fries",
@@ -6606,11 +6721,35 @@
     "category_fa": "برگر و سوخاری",
     "tags_fa": [
       "برگر",
-      "دبل برگر"
+      "دبل برگر",
+      "دبل برگر با سیب‌زمینی",
+      "همبرگر دوپَتی",
+      "دو پَتی گوشت گریل‌شده",
+      "پنیر چدار دو لایه",
+      "کاهو سبز",
+      "گوجه‌فرنگی",
+      "سس برگر",
+      "سیب‌زمینی سرخ‌کرده خلالی",
+      "سس سفید دیپ",
+      "سس کچاپ",
+      "سینی چوبی سرو"
     ],
     "file": "images/burgers-fried/burger-double-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "double burger with fries",
+      "double-patty burger",
+      "two grilled beef patties",
+      "double cheddar cheese layers",
+      "green lettuce",
+      "tomato",
+      "burger sauce",
+      "thin-cut French fries",
+      "white dipping sauce",
+      "ketchup",
+      "wooden serving tray"
+    ]
   },
   {
     "id": "burger-mushroom-plain",
@@ -6618,11 +6757,32 @@
     "category_fa": "برگر و سوخاری",
     "tags_fa": [
       "برگر",
-      "ماشروم برگر"
+      "ماشروم برگر",
+      "برگر قارچ و پنیر",
+      "همبرگر تک‌پَتی",
+      "پَتی گوشت گریل‌شده",
+      "قارچ تفت‌داده ورقه‌ای",
+      "پنیر سفید ذوب‌شده",
+      "کاهو سبز",
+      "سس قهوه‌ای برگر",
+      "نان بریوش",
+      "برگر بدون دورچین"
     ],
     "file": "images/burgers-fried/burger-mushroom-plain.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mushroom burger",
+      "mushroom and cheese burger",
+      "single-patty burger",
+      "grilled beef patty",
+      "sauteed sliced mushrooms",
+      "melted white cheese",
+      "green lettuce",
+      "brown burger sauce",
+      "brioche bun",
+      "burger without sides"
+    ]
   },
   {
     "id": "burger-mushroom-fries",
@@ -6630,11 +6790,33 @@
     "category_fa": "برگر و سوخاری",
     "tags_fa": [
       "برگر",
-      "ماشروم برگر"
+      "ماشروم برگر",
+      "ماشروم برگر با سیب‌زمینی",
+      "برگر قارچ و پنیر",
+      "پَتی گوشت گریل‌شده",
+      "قارچ تفت‌داده ورقه‌ای",
+      "پنیر ذوب‌شده",
+      "کاهو سبز",
+      "سیب‌زمینی سرخ‌کرده",
+      "سس قارچ یا سس کرمی",
+      "سس کچاپ",
+      "سینی چوبی سرو"
     ],
     "file": "images/burgers-fried/burger-mushroom-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mushroom burger with fries",
+      "mushroom and cheese burger",
+      "grilled beef patty",
+      "sauteed sliced mushrooms",
+      "melted cheese",
+      "green lettuce",
+      "French fries",
+      "creamy mushroom-style sauce",
+      "ketchup",
+      "wooden serving tray"
+    ]
   },
   {
     "id": "burger-chicken-plain",
