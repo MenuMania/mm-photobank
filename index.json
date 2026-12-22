@@ -16311,11 +16311,28 @@
     "tags_fa": [
       "پیش‌غذا",
       "مخلفات",
-      "ترشی مخلوط"
+      "ترشی مخلوط",
+      "ترشی سبزیجات",
+      "گل کلم ترشی",
+      "هویج ترشی",
+      "خیار ترشی",
+      "فلفل رنگی",
+      "سبزیجات خردشده",
+      "چاشنی ایرانی"
     ],
     "file": "images/persian-appetizers-sides/side-torshi-makhloot-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "torshi makhloot",
+      "Persian mixed pickles",
+      "pickled cauliflower",
+      "pickled carrots",
+      "pickled cucumber",
+      "mixed peppers",
+      "chopped pickled vegetables",
+      "Iranian condiment"
+    ]
   },
   {
     "id": "side-khiarshoor-bowl",
@@ -16324,11 +16341,28 @@
     "tags_fa": [
       "پیش‌غذا",
       "مخلفات",
-      "خیارشور"
+      "خیارشور",
+      "خیار شور",
+      "خیار ترشی",
+      "سیر",
+      "شوید تازه",
+      "خیار کوچک",
+      "ترشی خانگی",
+      "دورچین ساندویچ"
     ],
     "file": "images/persian-appetizers-sides/side-khiarshoor-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "khiar shoor",
+      "Persian pickled cucumbers",
+      "pickled gherkins",
+      "garlic cloves",
+      "fresh dill",
+      "small cucumbers",
+      "homemade pickles",
+      "sandwich side"
+    ]
   },
   {
     "id": "side-mast-chekideh-bowl",
@@ -16337,11 +16371,28 @@
     "tags_fa": [
       "پیش‌غذا",
       "مخلفات",
-      "ماست چکیده"
+      "ماست چکیده",
+      "ماست یونانی",
+      "ماست غلیظ",
+      "ماست سفید",
+      "کاسه ماست",
+      "مغزها",
+      "کشمش",
+      "پسته خردشده"
     ],
     "file": "images/persian-appetizers-sides/side-mast-chekideh-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mast chekideh",
+      "strained yogurt",
+      "thick yogurt",
+      "Greek-style yogurt",
+      "white yogurt dip",
+      "nuts topping",
+      "raisins",
+      "chopped pistachios"
+    ]
   },
   {
     "id": "side-salad-olivieh-sandwich",
@@ -16350,11 +16401,28 @@
     "tags_fa": [
       "پیش‌غذا",
       "مخلفات",
-      "سالاد الویه"
+      "سالاد الویه",
+      "ساندویچ سالاد الویه",
+      "ساندویچ سرد",
+      "نان تست",
+      "سالاد مرغ و سیب زمینی",
+      "مایه الویه",
+      "ساندویچ دو لایه",
+      "غذای آماده"
     ],
     "file": "images/persian-appetizers-sides/side-salad-olivieh-sandwich.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "salad olivieh sandwich",
+      "Persian Olivier salad sandwich",
+      "cold sandwich",
+      "white sandwich bread",
+      "chicken potato salad",
+      "creamy salad filling",
+      "double sandwich",
+      "ready-to-eat sandwich"
+    ]
   },
   {
     "id": "side-tahdig-khoresh-plate",
@@ -16363,11 +16431,29 @@
     "tags_fa": [
       "پیش‌غذا",
       "مخلفات",
-      "ته‌دیگ با خورش"
+      "ته‌دیگ با خورش",
+      "ته دیگ سیب زمینی",
+      "ته دیگ",
+      "سیب زمینی ورقه‌ای",
+      "خورش قیمه",
+      "لپه",
+      "گوشت خورشتی",
+      "خورش روی ته دیگ",
+      "غذای ایرانی"
     ],
     "file": "images/persian-appetizers-sides/side-tahdig-khoresh-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "potato tahdig",
+      "Persian crispy potato rice crust",
+      "potato slices",
+      "gheymeh stew",
+      "split peas",
+      "stewed meat",
+      "stew over crispy potatoes",
+      "Iranian dish"
+    ]
   },
   {
     "id": "pizza-margherita-box",
@@ -16376,11 +16462,29 @@
     "tags_fa": [
       "پیتزا",
       "مارگاریتا",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "پیتزا مارگاریتا",
+      "پیتزا مارگریتا",
+      "پیتزا پنیر و گوجه",
+      "سس گوجه فرنگی",
+      "پنیر موزارلا",
+      "برگ ریحان تازه",
+      "خمیر پیتزا",
+      "پیتزا در جعبه"
     ],
     "file": "images/pizza/pizza-margherita-box.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "margherita pizza",
+      "tomato and mozzarella pizza",
+      "tomato sauce",
+      "mozzarella cheese",
+      "fresh basil leaves",
+      "pizza dough",
+      "wood-fired style crust",
+      "pizza takeaway box"
+    ]
   },
   {
     "id": "pizza-pepperoni-box",
@@ -16389,11 +16493,29 @@
     "tags_fa": [
       "پیتزا",
       "پپرونی",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "پیتزا پپرونی",
+      "پیتزا سوسیس پپرونی",
+      "برش پپرونی",
+      "پنیر کش‌دار",
+      "سس گوجه",
+      "خمیر پیتزا",
+      "پیتزا در جعبه",
+      "پیتزای گوشتی"
     ],
     "file": "images/pizza/pizza-pepperoni-box.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pepperoni pizza",
+      "pepperoni sausage slices",
+      "melted cheese",
+      "tomato sauce",
+      "pizza crust",
+      "round pizza",
+      "takeaway pizza box",
+      "meat pizza"
+    ]
   },
   {
     "id": "pizza-mixed-box",
@@ -16402,11 +16524,32 @@
     "tags_fa": [
       "پیتزا",
       "مخلوط",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "پیتزا مخلوط",
+      "پیتزا گوشت و سوسیس",
+      "پیتزا قارچ",
+      "گوشت چرخ کرده",
+      "کالباس",
+      "قارچ ورقه‌ای",
+      "فلفل دلمه‌ای",
+      "پیاز قرمز",
+      "پنیر پیتزا",
+      "پیتزا در جعبه"
     ],
     "file": "images/pizza/pizza-mixed-box.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mixed pizza",
+      "meat lovers pizza",
+      "ground beef",
+      "sausage",
+      "mushroom slices",
+      "bell pepper",
+      "red onion",
+      "melted cheese",
+      "takeaway pizza box"
+    ]
   },
   {
     "id": "pizza-chicken-box",
@@ -16415,11 +16558,31 @@
     "tags_fa": [
       "پیتزا",
       "مرغ و قارچ",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "پیتزا مرغ و قارچ",
+      "پیتزا چیکن",
+      "تکه‌های مرغ",
+      "مرغ گریل‌شده",
+      "قارچ",
+      "فلفل دلمه‌ای قرمز",
+      "پنیر پیتزا",
+      "خمیر پیتزا",
+      "پیتزا در جعبه"
     ],
     "file": "images/pizza/pizza-chicken-box.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken mushroom pizza",
+      "chicken pizza",
+      "chicken pieces",
+      "grilled chicken",
+      "mushrooms",
+      "red bell pepper",
+      "melted cheese",
+      "pizza crust",
+      "takeaway pizza box"
+    ]
   },
   {
     "id": "pizza-beef-box",
@@ -16428,11 +16591,29 @@
     "tags_fa": [
       "پیتزا",
       "گوشت و قارچ",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "پیتزا گوشت و قارچ",
+      "پیتزا گوشت چرخ کرده",
+      "گوشت چرخ کرده",
+      "قارچ",
+      "پنیر موزارلا",
+      "سس گوجه",
+      "خمیر پیتزا",
+      "پیتزا در جعبه"
     ],
     "file": "images/pizza/pizza-beef-box.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "beef mushroom pizza",
+      "ground beef pizza",
+      "seasoned minced beef",
+      "mushrooms",
+      "mozzarella cheese",
+      "tomato sauce",
+      "pizza crust",
+      "takeaway pizza box"
+    ]
   },
   {
     "id": "pizza-vegetable-box",
@@ -16441,11 +16622,31 @@
     "tags_fa": [
       "پیتزا",
       "سبزیجات",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "پیتزا سبزیجات",
+      "پیتزا سبزیجات و قارچ",
+      "فلفل دلمه‌ای رنگی",
+      "قارچ ورقه‌ای",
+      "زیتون سیاه",
+      "پیاز قرمز",
+      "پنیر پیتزا",
+      "پیتزا گیاهی",
+      "پیتزا در جعبه"
     ],
     "file": "images/pizza/pizza-vegetable-box.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "vegetarian pizza",
+      "vegetable pizza",
+      "bell peppers",
+      "sliced mushrooms",
+      "black olives",
+      "red onion",
+      "melted cheese",
+      "meatless pizza",
+      "takeaway pizza box"
+    ]
   },
   {
     "id": "pizza-supreme-whole",
@@ -16453,11 +16654,33 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "پیتزا",
-      "سوپریم"
+      "سوپریم",
+      "پیتزا سوپریم",
+      "پیتزا مخصوص سبزیجات و گوشت",
+      "پپرونی",
+      "گوشت چرخ کرده",
+      "قارچ",
+      "زیتون سیاه",
+      "فلفل دلمه‌ای",
+      "گوجه فرنگی",
+      "پنیر پیتزا",
+      "پیتزای کامل"
     ],
     "file": "images/pizza/pizza-supreme-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "supreme pizza",
+      "loaded pizza",
+      "pepperoni",
+      "ground beef",
+      "mushrooms",
+      "black olives",
+      "bell peppers",
+      "tomatoes",
+      "melted cheese",
+      "whole pizza"
+    ]
   },
   {
     "id": "pizza-chicken-alfredo-box",
@@ -16466,11 +16689,30 @@
     "tags_fa": [
       "پیتزا",
       "چیکن آلفردو",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "پیتزا چیکن آلفردو",
+      "پیتزا مرغ با سس سفید",
+      "تکه‌های مرغ",
+      "مرغ گریل‌شده",
+      "سس آلفردو",
+      "سس خامه‌ای",
+      "پنیر پیتزا",
+      "ادویه ایتالیایی",
+      "پیتزا در جعبه"
     ],
     "file": "images/pizza/pizza-chicken-alfredo-box.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken Alfredo pizza",
+      "white sauce chicken pizza",
+      "grilled chicken pieces",
+      "Alfredo sauce",
+      "creamy white sauce",
+      "melted cheese",
+      "Italian herbs",
+      "pizza takeaway box"
+    ]
   },
   {
     "id": "pizza-beef-alfredo-whole",
@@ -16478,11 +16720,29 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "پیتزا",
-      "بیف آلفردو"
+      "بیف آلفردو",
+      "پیتزا بیف آلفردو",
+      "پیتزا گوشت با سس سفید",
+      "گوشت چرخ کرده",
+      "سس آلفردو",
+      "سس خامه‌ای",
+      "پنیر موزارلا",
+      "ادویه",
+      "پیتزای کامل"
     ],
     "file": "images/pizza/pizza-beef-alfredo-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "beef Alfredo pizza",
+      "creamy beef pizza",
+      "ground beef",
+      "Alfredo white sauce",
+      "creamy sauce",
+      "mozzarella cheese",
+      "seasoning",
+      "whole pizza"
+    ]
   },
   {
     "id": "pizza-roast-beef-whole",
@@ -16490,11 +16750,29 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "پیتزا",
-      "رست‌بیف"
+      "رست‌بیف",
+      "پیتزا رست بیف",
+      "پیتزا گوشت ورقه‌ای",
+      "رست بیف",
+      "برش گوشت گوساله",
+      "پیاز کاراملی",
+      "پنیر پیتزا",
+      "سس گوجه",
+      "پیتزای کامل"
     ],
     "file": "images/pizza/pizza-roast-beef-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "roast beef pizza",
+      "sliced roast beef",
+      "beef strips",
+      "caramelized onions",
+      "melted cheese",
+      "tomato sauce",
+      "whole pizza",
+      "beef pizza"
+    ]
   },
   {
     "id": "pizza-four-seasons-whole",
@@ -16502,11 +16780,31 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "پیتزا",
-      "چهار فصل"
+      "چهار فصل",
+      "پیتزا چهار فصل",
+      "پیتزا چهار مزه",
+      "ژامبون",
+      "قارچ",
+      "زیتون سیاه",
+      "آرتیشو",
+      "پنیر موزارلا",
+      "پیتزای چهار بخشی",
+      "پیتزای کامل"
     ],
     "file": "images/pizza/pizza-four-seasons-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "four seasons pizza",
+      "quattro stagioni",
+      "ham",
+      "mushrooms",
+      "black olives",
+      "artichoke hearts",
+      "mozzarella cheese",
+      "four topping sections",
+      "whole pizza"
+    ]
   },
   {
     "id": "pizza-bbq-chicken-whole",
@@ -16544,11 +16842,31 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "پیتزا",
-      "مکزیکی تند"
+      "مکزیکی تند",
+      "پیتزا مکزیکی تند",
+      "پیتزا مکزیکی",
+      "فلفل هالوپینو",
+      "فلفل سبز تند",
+      "فلفل دلمه‌ای قرمز",
+      "گوشت چرخ کرده",
+      "پنیر پیتزا",
+      "پیتزای تند",
+      "پیتزای کامل"
     ],
     "file": "images/pizza/pizza-hot-mexican-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "spicy Mexican pizza",
+      "Mexican pizza",
+      "jalapeno slices",
+      "green chili peppers",
+      "red bell pepper",
+      "ground beef",
+      "melted cheese",
+      "spicy pizza",
+      "whole pizza"
+    ]
   },
   {
     "id": "pizza-filetto-whole",
@@ -16556,11 +16874,29 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "پیتزا",
-      "فیلتو (سیر و استیک)"
+      "فیلتو (سیر و استیک)",
+      "پیتزا فیلتو",
+      "پیتزا سیر و استیک",
+      "استیک گوشت",
+      "نوارهای گوشت گوساله",
+      "سیر خردشده",
+      "پنیر پیتزا",
+      "سس سفید",
+      "پیتزای کامل"
     ],
     "file": "images/pizza/pizza-filetto-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "filetto pizza",
+      "garlic steak pizza",
+      "steak strips",
+      "beef strips",
+      "chopped garlic",
+      "melted cheese",
+      "white sauce",
+      "whole pizza"
+    ]
   },
   {
     "id": "pizza-mushroom-whole",
@@ -16568,11 +16904,29 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "پیتزا",
-      "قارچ و پنیر"
+      "قارچ و پنیر",
+      "پیتزا قارچ و پنیر",
+      "پیتزا قارچ",
+      "قارچ ورقه‌ای",
+      "پنیر فراوان",
+      "پنیر موزارلا",
+      "سس سفید",
+      "خمیر پیتزا",
+      "پیتزای کامل"
     ],
     "file": "images/pizza/pizza-mushroom-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mushroom cheese pizza",
+      "mushroom pizza",
+      "sliced mushrooms",
+      "extra cheese",
+      "mozzarella cheese",
+      "white sauce",
+      "pizza crust",
+      "whole pizza"
+    ]
   },
   {
     "id": "pizza-sausage-whole",
@@ -16580,11 +16934,31 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "پیتزا",
-      "هات‌داگ و ژامبون"
+      "هات‌داگ و ژامبون",
+      "پیتزا هات داگ و ژامبون",
+      "پیتزا سوسیس و کالباس",
+      "هات داگ ورقه‌ای",
+      "سوسیس",
+      "ژامبون",
+      "پنیر پیتزا",
+      "سس گوجه",
+      "پیتزای گوشتی",
+      "پیتزای کامل"
     ],
     "file": "images/pizza/pizza-sausage-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "hot dog and ham pizza",
+      "sausage and ham pizza",
+      "sliced hot dog",
+      "sausage",
+      "ham",
+      "melted cheese",
+      "tomato sauce",
+      "meat pizza",
+      "whole pizza"
+    ]
   },
   {
     "id": "pizza-italian-thin-whole",
@@ -16592,11 +16966,31 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "پیتزا",
-      "ایتالیایی نازک"
+      "ایتالیایی نازک",
+      "پیتزا ایتالیایی نازک",
+      "پیتزا مارگاریتا ایتالیایی",
+      "خمیر نازک",
+      "سس گوجه",
+      "پنیر موزارلا",
+      "برگ ریحان تازه",
+      "لبه برشته",
+      "پیتزای تنوری",
+      "پیتزای کامل"
     ],
     "file": "images/pizza/pizza-italian-thin-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "thin crust Italian pizza",
+      "Italian Margherita pizza",
+      "thin pizza base",
+      "tomato sauce",
+      "mozzarella cheese",
+      "fresh basil leaves",
+      "charred crust",
+      "oven-baked pizza",
+      "whole pizza"
+    ]
   },
   {
     "id": "pizza-special-whole",
@@ -16604,11 +16998,35 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "پیتزا",
-      "مخصوص"
+      "مخصوص",
+      "پیتزا مخصوص",
+      "پیتزا ویژه",
+      "سوسیس",
+      "کالباس",
+      "گوشت چرخ کرده",
+      "قارچ",
+      "زیتون سیاه",
+      "فلفل دلمه‌ای",
+      "پیاز قرمز",
+      "پنیر پیتزا",
+      "پیتزای کامل"
     ],
     "file": "images/pizza/pizza-special-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "special pizza",
+      "loaded house pizza",
+      "sausage",
+      "ham",
+      "ground beef",
+      "mushrooms",
+      "black olives",
+      "bell peppers",
+      "red onion",
+      "melted cheese",
+      "whole pizza"
+    ]
   },
   {
     "id": "pizza-sizes-single",
@@ -16616,11 +17034,29 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "پیتزا",
-      "سایز"
+      "سایز",
+      "پیتزای یک نفره",
+      "پیتزا تک نفره",
+      "پیتزای کوچک",
+      "پیتزا مارگاریتا",
+      "پنیر موزارلا",
+      "ریحان تازه",
+      "پیتزا سایز کوچک",
+      "پیتزای کامل"
     ],
     "file": "images/pizza/pizza-sizes-single.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "single serving pizza",
+      "personal pizza",
+      "small pizza",
+      "Margherita pizza",
+      "mozzarella cheese",
+      "fresh basil",
+      "individual size pizza",
+      "whole small pizza"
+    ]
   },
   {
     "id": "pizza-sizes-double",
@@ -16628,11 +17064,29 @@
     "category_fa": "پیتزا",
     "tags_fa": [
       "پیتزا",
-      "سایز"
+      "سایز",
+      "پیتزای دو نفره",
+      "پیتزا دونفره",
+      "پیتزای متوسط",
+      "پیتزا مارگاریتا",
+      "پنیر موزارلا",
+      "ریحان تازه",
+      "پیتزا سایز متوسط",
+      "پیتزای کامل"
     ],
     "file": "images/pizza/pizza-sizes-double.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "two-person pizza",
+      "medium pizza",
+      "sharing pizza",
+      "Margherita pizza",
+      "mozzarella cheese",
+      "fresh basil",
+      "medium size pizza",
+      "whole pizza"
+    ]
   },
   {
     "id": "stromboli-beef",
