@@ -29124,7 +29124,17 @@
     ],
     "file": "images/asian-food/asian-kimbap-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Korean kimbap",
+      "seaweed rice rolls",
+      "sliced rice rolls",
+      "carrot filling",
+      "cucumber filling",
+      "yellow pickled radish",
+      "vegetable rice rolls",
+      "Korean snack"
+    ]
   },
   {
     "id": "asian-bibimbap-bowl",
@@ -29136,7 +29146,18 @@
     ],
     "file": "images/asian-food/asian-bibimbap-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Korean bibimbap",
+      "rice bowl",
+      "fried egg",
+      "seasoned vegetables",
+      "ground beef",
+      "sliced mushrooms",
+      "carrot strips",
+      "cucumber",
+      "Korean chili paste"
+    ]
   },
   {
     "id": "asian-pad-thai-plate",
@@ -29148,7 +29169,17 @@
     ],
     "file": "images/asian-food/asian-pad-thai-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Pad Thai",
+      "Thai stir-fried noodles",
+      "rice noodles",
+      "crushed peanuts",
+      "bean sprouts",
+      "lime wedge",
+      "chopped scallions",
+      "stir-fried noodle dish"
+    ]
   },
   {
     "id": "asian-tempura-plate",
@@ -29160,7 +29191,17 @@
     ],
     "file": "images/asian-food/asian-tempura-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "shrimp tempura",
+      "Japanese fried shrimp",
+      "crispy battered prawns",
+      "tempura dipping sauce",
+      "shredded cabbage",
+      "sesame dipping sauce",
+      "Japanese appetizer",
+      "golden crispy coating"
+    ]
   },
   {
     "id": "salad-caesar-shrimp",
@@ -29172,7 +29213,17 @@
     ],
     "file": "images/salads-light-meals/salad-caesar-shrimp.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "shrimp Caesar salad",
+      "grilled shrimp",
+      "romaine lettuce",
+      "Caesar dressing",
+      "Parmesan cheese",
+      "croutons",
+      "seafood salad",
+      "green salad bowl"
+    ]
   },
   {
     "id": "salad-balsamic-plate",
@@ -29184,7 +29235,17 @@
     ],
     "file": "images/salads-light-meals/salad-balsamic-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "balsamic salad",
+      "mixed leafy greens",
+      "cherry tomatoes",
+      "red onion",
+      "crumbled feta cheese",
+      "balsamic glaze",
+      "walnuts",
+      "fresh vegetable salad"
+    ]
   },
   {
     "id": "salad-pasta-salad-bowl",
@@ -29196,7 +29257,17 @@
     ],
     "file": "images/salads-light-meals/salad-pasta-salad-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pasta salad",
+      "fusilli pasta",
+      "cherry tomatoes",
+      "cucumber chunks",
+      "feta cheese cubes",
+      "black olives",
+      "red onion",
+      "Mediterranean pasta salad"
+    ]
   },
   {
     "id": "salad-fattoush-bowl",
@@ -29208,7 +29279,18 @@
     ],
     "file": "images/salads-light-meals/salad-fattoush-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fattoush salad",
+      "Middle Eastern salad",
+      "toasted pita chips",
+      "romaine lettuce",
+      "cucumber",
+      "tomatoes",
+      "radish",
+      "red onion",
+      "crispy flatbread"
+    ]
   },
   {
     "id": "salad-tabbouleh-bowl",
@@ -29220,7 +29302,16 @@
     ],
     "file": "images/salads-light-meals/salad-tabbouleh-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tabbouleh salad",
+      "parsley salad",
+      "bulgur wheat",
+      "finely chopped parsley",
+      "diced tomatoes",
+      "Middle Eastern side dish",
+      "herb salad"
+    ]
   },
   {
     "id": "salad-coleslaw-bowl",
@@ -29232,7 +29323,16 @@
     ],
     "file": "images/salads-light-meals/salad-coleslaw-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "coleslaw",
+      "creamy cabbage salad",
+      "shredded white cabbage",
+      "purple cabbage",
+      "carrot strips",
+      "mayonnaise dressing",
+      "crunchy slaw"
+    ]
   },
   {
     "id": "salad-rocket-plate",
@@ -29244,7 +29344,16 @@
     ],
     "file": "images/salads-light-meals/salad-rocket-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "arugula salad",
+      "fresh rocket leaves",
+      "Parmesan shavings",
+      "leafy green salad",
+      "raw arugula",
+      "cheese shavings",
+      "simple side salad"
+    ]
   },
   {
     "id": "salad-smoked-turkey-plate",
@@ -29256,7 +29365,17 @@
     ],
     "file": "images/salads-light-meals/salad-smoked-turkey-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "smoked turkey salad",
+      "sliced smoked turkey",
+      "mixed lettuce",
+      "cherry tomatoes",
+      "cucumber slices",
+      "red onion",
+      "fresh green salad",
+      "protein salad"
+    ]
   },
   {
     "id": "salad-fruit-cup",
@@ -29268,7 +29387,18 @@
     ],
     "file": "images/salads-light-meals/salad-fruit-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fresh fruit salad",
+      "mixed fruit cup",
+      "watermelon cubes",
+      "orange segments",
+      "kiwi pieces",
+      "grapes",
+      "pineapple chunks",
+      "fresh mint garnish",
+      "fruit dessert"
+    ]
   },
   {
     "id": "diet-bowl-salmon",
@@ -29280,7 +29410,18 @@
     ],
     "file": "images/salads-light-meals/diet-bowl-salmon.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "salmon rice bowl",
+      "salmon fillet",
+      "steamed rice",
+      "edamame",
+      "shredded purple cabbage",
+      "carrot strips",
+      "cucumber slices",
+      "sesame seeds",
+      "healthy grain bowl"
+    ]
   },
   {
     "id": "diet-bowl-vegan",
@@ -29292,7 +29433,20 @@
     ],
     "file": "images/salads-light-meals/diet-bowl-vegan.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "vegan Buddha bowl",
+      "falafel balls",
+      "hummus",
+      "chickpea spread",
+      "couscous",
+      "shredded purple cabbage",
+      "cucumber",
+      "cherry tomatoes",
+      "carrot strips",
+      "sprouts",
+      "plant based meal"
+    ]
   },
   {
     "id": "diet-sandwich-whole-wheat",
@@ -29304,7 +29458,17 @@
     ],
     "file": "images/salads-light-meals/diet-sandwich-whole-wheat.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "whole wheat sandwich",
+      "whole grain bread",
+      "grilled chicken breast",
+      "lettuce",
+      "tomato slices",
+      "cucumber",
+      "layered chicken sandwich",
+      "healthy sandwich"
+    ]
   },
   {
     "id": "snack-fries-spicy",
@@ -29317,7 +29481,17 @@
     ],
     "file": "images/western-appetizers-snacks/snack-fries-spicy.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "spicy french fries",
+      "seasoned potato fries",
+      "crispy fries",
+      "chili flakes",
+      "red pepper seasoning",
+      "fried potato sticks",
+      "potato side dish",
+      "spicy snack"
+    ]
   },
   {
     "id": "snack-fries-crinkle",
