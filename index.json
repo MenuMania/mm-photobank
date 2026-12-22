@@ -10096,11 +10096,31 @@
     "tags_fa": [
       "قهوه سرد",
       "آیس",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "آیس آمریکانو",
+      "آمریکانوی سرد",
+      "قهوه سیاه سرد",
+      "قهوه روی یخ",
+      "تکه‌های یخ",
+      "لیوان پلاستیکی شفاف",
+      "نی شفاف",
+      "قهوه بیرون‌بر",
+      "نوشیدنی سرد کافه"
     ],
     "file": "images/iced-coffee/iced-americano-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "iced Americano",
+      "cold Americano",
+      "iced black coffee",
+      "coffee over ice",
+      "ice cubes",
+      "clear plastic cup",
+      "clear straw",
+      "takeaway coffee",
+      "cold cafe beverage"
+    ]
   },
   {
     "id": "iced-latte-takeaway",
@@ -10109,11 +10129,33 @@
     "tags_fa": [
       "قهوه سرد",
       "لاته",
-      "بیرون‌بر"
+      "بیرون‌بر",
+      "آیس لاته",
+      "لاته سرد",
+      "قهوه سرد با شیر",
+      "اسپرسو و شیر",
+      "یخ",
+      "تکه‌های یخ",
+      "لیوان پلاستیکی شفاف",
+      "نی شفاف",
+      "نوشیدنی بیرون‌بر",
+      "قهوه شیری سرد"
     ],
     "file": "images/iced-coffee/iced-latte-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "iced latte",
+      "cold latte",
+      "iced coffee with milk",
+      "espresso and milk",
+      "ice",
+      "ice cubes",
+      "clear plastic cup",
+      "clear straw",
+      "takeaway drink",
+      "cold milk coffee"
+    ]
   },
   {
     "id": "iced-latte-caramel",
@@ -10121,11 +10163,31 @@
     "category_fa": "قهوه سرد و آیس",
     "tags_fa": [
       "قهوه سرد",
-      "لاته"
+      "لاته",
+      "آیس لاته کارامل",
+      "لاته سرد کاراملی",
+      "قهوه سرد با شیر",
+      "سس کارامل",
+      "رگه‌های کارامل",
+      "یخ",
+      "لیوان شیشه‌ای بلند",
+      "لایه‌های شیر و قهوه",
+      "نوشیدنی سرد کافه"
     ],
     "file": "images/iced-coffee/iced-latte-caramel.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "iced caramel latte",
+      "caramel iced latte",
+      "iced milk coffee",
+      "caramel sauce",
+      "caramel drizzle",
+      "ice cubes",
+      "tall glass",
+      "layered milk and coffee",
+      "cold cafe drink"
+    ]
   },
   {
     "id": "iced-mocha-takeaway",
@@ -10133,11 +10195,33 @@
     "category_fa": "قهوه سرد و آیس",
     "tags_fa": [
       "قهوه سرد",
-      "موکا"
+      "موکا",
+      "آیس موکا",
+      "موکای سرد",
+      "قهوه شکلاتی سرد",
+      "قهوه و شیر",
+      "سس شکلات",
+      "رگه‌های شکلات",
+      "یخ",
+      "لیوان پلاستیکی شفاف",
+      "درب لیوان",
+      "قهوه بیرون‌بر"
     ],
     "file": "images/iced-coffee/iced-mocha-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "iced mocha",
+      "cold mocha",
+      "iced chocolate coffee",
+      "coffee and milk",
+      "chocolate sauce",
+      "chocolate streaks",
+      "ice cubes",
+      "clear plastic cup",
+      "cup lid",
+      "takeaway coffee"
+    ]
   },
   {
     "id": "iced-spanish-latte-glass",
@@ -10145,11 +10229,33 @@
     "category_fa": "قهوه سرد و آیس",
     "tags_fa": [
       "قهوه سرد",
-      "لاته"
+      "لاته",
+      "آیس اسپانیش لاته",
+      "اسپانیش لاته سرد",
+      "قهوه سرد شیری",
+      "اسپرسو و شیر",
+      "لایه سفید شیر",
+      "لایه قهوه",
+      "یخ",
+      "فوم سطحی",
+      "لیوان شیشه‌ای",
+      "نوشیدنی سرد"
     ],
     "file": "images/iced-coffee/iced-spanish-latte-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "iced Spanish latte",
+      "Spanish iced latte",
+      "iced milky coffee",
+      "espresso and milk",
+      "white milk layer",
+      "coffee layer",
+      "ice cubes",
+      "surface foam",
+      "glass tumbler",
+      "cold beverage"
+    ]
   },
   {
     "id": "cold-brew-bottle",
@@ -10157,11 +10263,31 @@
     "category_fa": "قهوه سرد و آیس",
     "tags_fa": [
       "قهوه سرد",
-      "کلد برو"
+      "کلد برو",
+      "قهوه کلد برو",
+      "قهوه دم‌سرد",
+      "قهوه سیاه",
+      "بطری شیشه‌ای",
+      "بطری نوشیدنی",
+      "درب فلزی",
+      "نوشیدنی آماده",
+      "قهوه بدون شیر"
     ],
     "file": "images/iced-coffee/cold-brew-bottle.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cold brew",
+      "cold brew coffee",
+      "cold-steeped coffee",
+      "chilled coffee",
+      "black coffee",
+      "glass bottle",
+      "beverage bottle",
+      "metal cap",
+      "ready-to-drink coffee",
+      "coffee without milk"
+    ]
   },
   {
     "id": "espresso-tonic-glass",
@@ -10169,11 +10295,35 @@
     "category_fa": "قهوه سرد و آیس",
     "tags_fa": [
       "قهوه سرد",
-      "تونیک"
+      "تونیک",
+      "اسپرسو تونیک",
+      "قهوه تونیک",
+      "اسپرسو سرد",
+      "آب تونیک",
+      "نوشیدنی گازدار",
+      "حباب‌های گاز",
+      "یخ",
+      "پوست پرتقال",
+      "پیچ پرتقال",
+      "لایه اسپرسو روی تونیک",
+      "لیوان کوتاه شیشه‌ای"
     ],
     "file": "images/iced-coffee/espresso-tonic-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "espresso tonic",
+      "coffee tonic",
+      "iced espresso",
+      "tonic water",
+      "carbonated drink",
+      "effervescent bubbles",
+      "ice cubes",
+      "orange peel",
+      "orange twist garnish",
+      "espresso layer over tonic",
+      "short glass"
+    ]
   },
   {
     "id": "frappe-coffee-caramel",
@@ -10181,11 +10331,35 @@
     "category_fa": "قهوه سرد و آیس",
     "tags_fa": [
       "فراپه",
-      "قهوه سرد"
+      "قهوه سرد",
+      "فراپه قهوه کارامل",
+      "فراپه کاراملی",
+      "قهوه یخی مخلوط‌شده",
+      "نوشیدنی قهوه غلیظ",
+      "خامه زده‌شده",
+      "تاپینگ خامه",
+      "سس کارامل",
+      "رگه‌های کارامل",
+      "تکه‌های کارامل",
+      "لیوان شیشه‌ای",
+      "نعلبکی"
     ],
     "file": "images/iced-coffee/frappe-coffee-caramel.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "caramel coffee frappe",
+      "caramel frappe",
+      "blended iced coffee",
+      "thick coffee drink",
+      "whipped cream",
+      "whipped cream topping",
+      "caramel sauce",
+      "caramel drizzle",
+      "caramel pieces",
+      "glass serving",
+      "saucer"
+    ]
   },
   {
     "id": "frappe-coffee-mocha",
