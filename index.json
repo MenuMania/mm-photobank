@@ -9019,11 +9019,30 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "چای",
-      "چای ایرانی"
+      "چای ایرانی",
+      "چای سیاه",
+      "چای دم‌کرده",
+      "قوری شیشه‌ای",
+      "چهار استکان چای",
+      "استکان کمرباریک",
+      "سرو چای گروهی",
+      "قوری درب‌دار",
+      "نوشیدنی گرم"
     ],
     "file": "images/tea-herbal-infusions/tea-black-teapot-4.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "black tea",
+      "brewed tea",
+      "glass teapot",
+      "four tea glasses",
+      "Persian tea glasses",
+      "group tea service",
+      "Persian tea",
+      "lidded teapot",
+      "hot beverage"
+    ]
   },
   {
     "id": "tea-black-tray-dates",
@@ -9031,11 +9050,31 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "چای",
-      "چای ایرانی"
+      "چای ایرانی",
+      "چای سیاه",
+      "استکان چای",
+      "خرما",
+      "کاسه خرما",
+      "قند حبه‌ای",
+      "سینی مسی",
+      "سرو چای و خرما",
+      "پذیرایی سنتی",
+      "نوشیدنی گرم"
     ],
     "file": "images/tea-herbal-infusions/tea-black-tray-dates.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "black tea",
+      "Persian tea glass",
+      "dates",
+      "bowl of dates",
+      "sugar cubes",
+      "copper tray",
+      "tea and dates",
+      "traditional serving",
+      "hot beverage"
+    ]
   },
   {
     "id": "tea-black-glass-cafe",
@@ -9043,11 +9082,29 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "چای",
-      "چای ایرانی"
+      "چای ایرانی",
+      "چای سیاه",
+      "چای داغ",
+      "لیوان دوجداره",
+      "لیوان شیشه‌ای",
+      "سرو چای",
+      "نوشیدنی کهربایی",
+      "چای ساده",
+      "نوشیدنی گرم"
     ],
     "file": "images/tea-herbal-infusions/tea-black-glass-cafe.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "black tea",
+      "hot tea",
+      "double-wall glass",
+      "glass cup",
+      "tea serving",
+      "amber-colored drink",
+      "plain tea",
+      "hot beverage"
+    ]
   },
   {
     "id": "tea-black-full-service",
@@ -9055,11 +9112,35 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "چای",
-      "چای ایرانی"
+      "چای ایرانی",
+      "سرویس چای",
+      "چای سیاه",
+      "قوری شیشه‌ای",
+      "استکان چای",
+      "سینی پذیرایی",
+      "خرما",
+      "شیرینی خشک",
+      "قند",
+      "نبات",
+      "پذیرایی سنتی",
+      "سرو چندنفره"
     ],
     "file": "images/tea-herbal-infusions/tea-black-full-service.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tea service",
+      "black tea",
+      "glass teapot",
+      "Persian tea glasses",
+      "serving tray",
+      "dates",
+      "dry cookies",
+      "sugar cubes",
+      "rock candy",
+      "traditional hospitality",
+      "multi-person serving"
+    ]
   },
   {
     "id": "tea-saffron-teapot",
@@ -9067,11 +9148,28 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "چای",
-      "زعفران"
+      "زعفران",
+      "چای زعفرانی",
+      "دمنوش زعفران",
+      "قوری شیشه‌ای",
+      "نوشیدنی زردرنگ",
+      "دم‌نوش",
+      "نوشیدنی گرم",
+      "سرو در قوری"
     ],
     "file": "images/tea-herbal-infusions/tea-saffron-teapot.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "saffron tea",
+      "saffron infusion",
+      "glass teapot",
+      "golden herbal drink",
+      "saffron",
+      "herbal infusion",
+      "hot beverage",
+      "teapot serving"
+    ]
   },
   {
     "id": "tea-cinnamon-teapot",
@@ -9079,11 +9177,31 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "چای",
-      "دارچین"
+      "دارچین",
+      "چای دارچین",
+      "دمنوش دارچین",
+      "چای ادویه‌ای",
+      "چوب دارچین",
+      "قوری شیشه‌ای",
+      "دارچین داخل قوری",
+      "نوشیدنی کهربایی",
+      "نوشیدنی گرم",
+      "سرو دمنوش"
     ],
     "file": "images/tea-herbal-infusions/tea-cinnamon-teapot.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cinnamon tea",
+      "cinnamon infusion",
+      "spiced tea",
+      "cinnamon sticks",
+      "glass teapot",
+      "cinnamon in teapot",
+      "amber-colored drink",
+      "hot beverage",
+      "herbal tea service"
+    ]
   },
   {
     "id": "tea-cardamom-estekan",
@@ -9091,11 +9209,29 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "چای",
-      "هل"
+      "هل",
+      "چای هل",
+      "چای سیاه معطر",
+      "استکان چای",
+      "هل سبز",
+      "غلاف هل",
+      "نعلبکی سرامیکی",
+      "سرو چای ایرانی",
+      "نوشیدنی گرم"
     ],
     "file": "images/tea-herbal-infusions/tea-cardamom-estekan.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cardamom tea",
+      "aromatic black tea",
+      "Persian tea glass",
+      "green cardamom",
+      "cardamom pods",
+      "ceramic saucer",
+      "Persian tea serving",
+      "hot beverage"
+    ]
   },
   {
     "id": "tea-green-teapot",
@@ -9103,11 +9239,30 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "چای",
-      "چای سبز"
+      "چای سبز",
+      "دمنوش چای سبز",
+      "قوری شیشه‌ای",
+      "برگ چای",
+      "برگ چای سبز",
+      "نوشیدنی سبزرنگ",
+      "دم‌نوش",
+      "سرو در قوری",
+      "نوشیدنی گرم"
     ],
     "file": "images/tea-herbal-infusions/tea-green-teapot.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "green tea",
+      "green tea infusion",
+      "glass teapot",
+      "tea leaves",
+      "green tea leaves",
+      "green herbal beverage",
+      "tea infusion",
+      "teapot serving",
+      "hot beverage"
+    ]
   },
   {
     "id": "tea-lemon-glass",
