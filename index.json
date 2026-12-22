@@ -14,7 +14,16 @@
     ],
     "file": "images/hot-drinks/hot-espresso.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "coffee",
+      "espresso",
+      "hot drink",
+      "cafe",
+      "ceramic cup",
+      "coffee crema",
+      "foam"
+    ]
   },
   {
     "id": "hot-americano",
@@ -30,7 +39,15 @@
     ],
     "file": "images/hot-drinks/hot-americano.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "coffee",
+      "Americano",
+      "hot drink",
+      "double-walled glass",
+      "coffee crema",
+      "coffee foam"
+    ]
   },
   {
     "id": "hot-latte",
@@ -48,7 +65,16 @@
     ],
     "file": "images/hot-drinks/hot-latte.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "coffee",
+      "latte",
+      "milk",
+      "foam",
+      "heart latte art",
+      "milk foam",
+      "ceramic cup"
+    ]
   },
   {
     "id": "hot-cappuccino",
@@ -64,7 +90,15 @@
     ],
     "file": "images/hot-drinks/hot-cappuccino.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "coffee",
+      "cappuccino",
+      "foam",
+      "thick milk foam",
+      "coffee powder",
+      "white cup"
+    ]
   },
   {
     "id": "hot-mocha",
@@ -82,7 +116,17 @@
     ],
     "file": "images/hot-drinks/hot-mocha.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "coffee",
+      "mocha",
+      "chocolate",
+      "hot drink",
+      "whipped cream",
+      "chocolate sauce",
+      "cocoa powder",
+      "white cup"
+    ]
   },
   {
     "id": "hot-persian-tea",
@@ -99,7 +143,15 @@
     ],
     "file": "images/hot-drinks/hot-persian-tea.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tea",
+      "Persian tea",
+      "tea glass",
+      "hot drink",
+      "saucer",
+      "amber tea"
+    ]
   },
   {
     "id": "cold-iced-latte",
@@ -118,7 +170,16 @@
     ],
     "file": "images/cold-drinks/cold-iced-latte.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "coffee",
+      "iced latte",
+      "cold drink",
+      "ice cubes",
+      "tall clear glass",
+      "layered milk and coffee",
+      "condensation"
+    ]
   },
   {
     "id": "cold-iced-americano",
@@ -136,7 +197,16 @@
     ],
     "file": "images/cold-drinks/cold-iced-americano.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "coffee",
+      "iced Americano",
+      "cold drink",
+      "tall glass",
+      "ice cubes",
+      "dark coffee",
+      "condensation"
+    ]
   },
   {
     "id": "cold-strawberry-smoothie",
@@ -154,7 +224,16 @@
     ],
     "file": "images/cold-drinks/cold-strawberry-smoothie.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "smoothie",
+      "strawberry",
+      "cold drink",
+      "fruit",
+      "fresh strawberries",
+      "strawberry slices",
+      "pink drink"
+    ]
   },
   {
     "id": "cold-fresh-orange",
@@ -171,7 +250,15 @@
     ],
     "file": "images/cold-drinks/cold-fresh-orange.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "juice",
+      "orange juice",
+      "fresh",
+      "cold drink",
+      "orange slice",
+      "tall glass"
+    ]
   },
   {
     "id": "cold-lemonade",
@@ -189,7 +276,16 @@
     ],
     "file": "images/cold-drinks/cold-lemonade.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "lemonade",
+      "lemon",
+      "cold drink",
+      "ice",
+      "lemon slices",
+      "mint leaves",
+      "tall glass"
+    ]
   },
   {
     "id": "cold-chocolate-shake",
@@ -207,7 +303,16 @@
     ],
     "file": "images/cold-drinks/cold-chocolate-shake.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "milkshake",
+      "chocolate",
+      "cold drink",
+      "milk",
+      "whipped cream",
+      "chocolate sauce",
+      "cocoa powder"
+    ]
   },
   {
     "id": "dessert-cheesecake",
@@ -224,7 +329,16 @@
     ],
     "file": "images/desserts-pastries/dessert-cheesecake.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "dessert",
+      "cheesecake",
+      "pastry",
+      "biscuit crust",
+      "creamy layer",
+      "cheesecake slice",
+      "plated dessert"
+    ]
   },
   {
     "id": "dessert-tiramisu",
@@ -242,7 +356,16 @@
     ],
     "file": "images/desserts-pastries/dessert-tiramisu.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "dessert",
+      "tiramisu",
+      "coffee",
+      "cocoa powder",
+      "creamy layer",
+      "biscuit layer",
+      "square portion"
+    ]
   },
   {
     "id": "dessert-brownie",
@@ -259,7 +382,16 @@
     ],
     "file": "images/desserts-pastries/dessert-brownie.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "dessert",
+      "brownie",
+      "chocolate",
+      "cracked surface",
+      "chocolate texture",
+      "square slice",
+      "moist center"
+    ]
   },
   {
     "id": "dessert-croissant-chocolate",
@@ -277,7 +409,16 @@
     ],
     "file": "images/desserts-pastries/dessert-croissant-chocolate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pastry",
+      "croissant",
+      "chocolate",
+      "laminated dough",
+      "melted chocolate",
+      "golden surface",
+      "croissant slice"
+    ]
   },
   {
     "id": "dessert-donut",
@@ -294,7 +435,15 @@
     ],
     "file": "images/desserts-pastries/dessert-donut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pastry",
+      "donut",
+      "sweet",
+      "ring donut",
+      "glossy glaze",
+      "sugar topping"
+    ]
   },
   {
     "id": "dessert-baklava",
@@ -312,7 +461,16 @@
     ],
     "file": "images/desserts-pastries/dessert-baklava.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pastry",
+      "baklava",
+      "Persian dessert",
+      "pistachio",
+      "chopped pistachios",
+      "phyllo layers",
+      "glossy syrup"
+    ]
   },
   {
     "id": "breakfast-omelette",
@@ -329,7 +487,15 @@
     ],
     "file": "images/breakfast/breakfast-omelette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "breakfast",
+      "omelette",
+      "eggs",
+      "folded omelette",
+      "golden surface",
+      "plated food"
+    ]
   },
   {
     "id": "breakfast-sunny-eggs",
@@ -346,7 +512,16 @@
     ],
     "file": "images/breakfast/breakfast-sunny-eggs.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "breakfast",
+      "fried eggs",
+      "eggs",
+      "double yolk",
+      "cooked egg whites",
+      "black pepper",
+      "plated breakfast"
+    ]
   },
   {
     "id": "breakfast-pancakes",
@@ -363,7 +538,16 @@
     ],
     "file": "images/breakfast/breakfast-pancakes.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "breakfast",
+      "pancakes",
+      "sweet",
+      "pancake stack",
+      "syrup",
+      "butter",
+      "golden pancakes"
+    ]
   },
   {
     "id": "breakfast-avocado-toast",
@@ -380,7 +564,16 @@
     ],
     "file": "images/breakfast/breakfast-avocado-toast.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "breakfast",
+      "toast",
+      "avocado",
+      "mashed avocado",
+      "toasted bread",
+      "chili flakes",
+      "olive oil"
+    ]
   },
   {
     "id": "breakfast-chocolate-crepe",
@@ -397,7 +590,16 @@
     ],
     "file": "images/breakfast/breakfast-chocolate-crepe.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "breakfast",
+      "crepe",
+      "chocolate",
+      "folded crepe",
+      "chocolate filling",
+      "powdered sugar",
+      "rolled crepe"
+    ]
   },
   {
     "id": "breakfast-yogurt-fruit",
@@ -415,7 +617,17 @@
     ],
     "file": "images/breakfast/breakfast-yogurt-fruit.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "breakfast",
+      "yogurt",
+      "fruit",
+      "healthy",
+      "strawberry",
+      "blueberries",
+      "granola",
+      "yogurt bowl"
+    ]
   },
   {
     "id": "main-pasta-alfredo",
@@ -433,7 +645,16 @@
     ],
     "file": "images/main-courses/main-pasta-alfredo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pasta",
+      "Alfredo",
+      "Italian food",
+      "ribbon pasta",
+      "creamy white sauce",
+      "black pepper",
+      "plated meal"
+    ]
   },
   {
     "id": "main-pizza-margherita",
@@ -451,7 +672,16 @@
     ],
     "file": "images/main-courses/main-pizza-margherita.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pizza",
+      "Margherita",
+      "Italian food",
+      "basil",
+      "tomato sauce",
+      "melted cheese",
+      "wooden board"
+    ]
   },
   {
     "id": "main-classic-burger",
@@ -469,7 +699,17 @@
     ],
     "file": "images/main-courses/main-classic-burger.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "burger",
+      "hamburger",
+      "fast food",
+      "sesame bun",
+      "lettuce",
+      "tomato slices",
+      "melted cheese",
+      "layered burger"
+    ]
   },
   {
     "id": "main-club-sandwich",
@@ -487,7 +727,16 @@
     ],
     "file": "images/main-courses/main-club-sandwich.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "sandwich",
+      "club sandwich",
+      "toasted bread",
+      "sliced chicken",
+      "lettuce",
+      "tomato",
+      "layered sandwich"
+    ]
   },
   {
     "id": "main-caesar-salad",
@@ -505,7 +754,17 @@
     ],
     "file": "images/main-courses/main-caesar-salad.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "salad",
+      "Caesar salad",
+      "light meal",
+      "romaine lettuce",
+      "croutons",
+      "shaved Parmesan",
+      "salad dressing",
+      "black pepper"
+    ]
   },
   {
     "id": "main-jujeh-kebab",
@@ -523,7 +782,15 @@
     ],
     "file": "images/main-courses/main-jujeh-kebab.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "kebab",
+      "Persian chicken kebab",
+      "grilled chicken",
+      "chicken skewers",
+      "grilled tomato",
+      "metal skewer"
+    ]
   },
   {
     "id": "snack-french-fries",
@@ -540,7 +807,15 @@
     ],
     "file": "images/snacks/snack-french-fries.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "potatoes",
+      "French fries",
+      "snack",
+      "fried food",
+      "golden fries",
+      "serving bowl"
+    ]
   },
   {
     "id": "snack-chicken-nuggets",
@@ -557,7 +832,16 @@
     ],
     "file": "images/snacks/snack-chicken-nuggets.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken nuggets",
+      "chicken",
+      "snack",
+      "breaded nuggets",
+      "crispy coating",
+      "dipping sauce",
+      "bite-sized pieces"
+    ]
   },
   {
     "id": "snack-finger-food",
@@ -576,7 +860,18 @@
     ],
     "file": "images/snacks/snack-finger-food.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "finger food",
+      "appetizer",
+      "snack",
+      "canapes",
+      "small bites",
+      "tartlets",
+      "cucumber slices",
+      "edible flower",
+      "fish roe"
+    ]
   },
   {
     "id": "snack-cheese-olives",
@@ -594,7 +889,17 @@
     ],
     "file": "images/snacks/snack-cheese-olives.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "olives",
+      "cheese",
+      "appetizer",
+      "snack",
+      "green olives",
+      "white cheese cubes",
+      "olive oil",
+      "black pepper"
+    ]
   },
   {
     "id": "snack-chips-dip",
@@ -611,7 +916,16 @@
     ],
     "file": "images/snacks/snack-chips-dip.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chips",
+      "dip",
+      "snack",
+      "tortilla chips",
+      "avocado dip",
+      "diced tomato",
+      "chopped onion"
+    ]
   },
   {
     "id": "snack-seasonal-fruit",
@@ -631,7 +945,17 @@
     ],
     "file": "images/snacks/snack-seasonal-fruit.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fruit",
+      "seasonal fruit",
+      "healthy snack",
+      "kiwi",
+      "strawberries",
+      "grapes",
+      "melon",
+      "fruit bowl"
+    ]
   },
   {
     "id": "hot-tea-teapot",
@@ -650,7 +974,17 @@
     ],
     "file": "images/hot-drinks/hot-tea-teapot.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tea",
+      "teapot",
+      "Persian tea",
+      "hot drink",
+      "glass teapot",
+      "black tea",
+      "steam",
+      "tea leaves"
+    ]
   },
   {
     "id": "hot-tea-glass-saucer",
@@ -667,7 +1001,16 @@
     ],
     "file": "images/hot-drinks/hot-tea-glass-saucer.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tea",
+      "tea glass",
+      "saucer",
+      "Persian tea",
+      "glass cup",
+      "sugar cube",
+      "amber tea"
+    ]
   },
   {
     "id": "hot-french-press-coffee",
@@ -685,7 +1028,16 @@
     ],
     "file": "images/hot-drinks/hot-french-press-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "coffee",
+      "French press",
+      "brewed coffee",
+      "hot drink",
+      "glass French press",
+      "metal plunger",
+      "steam"
+    ]
   },
   {
     "id": "hot-french-press-tea",
@@ -703,7 +1055,16 @@
     ],
     "file": "images/hot-drinks/hot-french-press-tea.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tea",
+      "French press",
+      "brewed tea",
+      "herbal",
+      "glass French press",
+      "steeped herbs",
+      "herbal infusion"
+    ]
   },
   {
     "id": "hot-pour-over",
@@ -722,7 +1083,17 @@
     ],
     "file": "images/hot-drinks/hot-pour-over.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "coffee",
+      "pour-over",
+      "V60",
+      "coffee filter",
+      "ceramic dripper",
+      "paper filter",
+      "dripping coffee",
+      "glass server"
+    ]
   },
   {
     "id": "hot-latte-art",
@@ -740,7 +1111,16 @@
     ],
     "file": "images/hot-drinks/hot-latte-art.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "latte",
+      "latte art",
+      "coffee",
+      "foam",
+      "heart latte art",
+      "milk foam",
+      "ceramic cup"
+    ]
   },
   {
     "id": "hot-cappuccino-art",
@@ -758,7 +1138,16 @@
     ],
     "file": "images/hot-drinks/hot-cappuccino-art.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cappuccino",
+      "foam",
+      "latte art",
+      "coffee",
+      "leaf latte art",
+      "milk foam",
+      "ceramic cup"
+    ]
   },
   {
     "id": "hot-double-espresso",
@@ -775,7 +1164,15 @@
     ],
     "file": "images/hot-drinks/hot-double-espresso.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "espresso",
+      "double espresso",
+      "coffee",
+      "glass espresso cup",
+      "coffee crema",
+      "coffee layers"
+    ]
   },
   {
     "id": "hot-masala-chai",
@@ -793,7 +1190,16 @@
     ],
     "file": "images/hot-drinks/hot-masala-chai.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tea",
+      "masala chai",
+      "spices",
+      "hot drink",
+      "cinnamon stick",
+      "green cardamom",
+      "spiced tea"
+    ]
   },
   {
     "id": "hot-turkish-coffee",
@@ -811,7 +1217,16 @@
     ],
     "file": "images/hot-drinks/hot-turkish-coffee.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "coffee",
+      "Turkish coffee",
+      "cezve",
+      "hot drink",
+      "copper cezve",
+      "small cup",
+      "coffee foam"
+    ]
   },
   {
     "id": "hot-hot-chocolate",
@@ -829,7 +1244,16 @@
     ],
     "file": "images/hot-drinks/hot-hot-chocolate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chocolate",
+      "hot chocolate",
+      "hot drink",
+      "cream",
+      "whipped cream",
+      "cocoa powder",
+      "ceramic cup"
+    ]
   },
   {
     "id": "hot-herbal-tea",
@@ -847,7 +1271,16 @@
     ],
     "file": "images/hot-drinks/hot-herbal-tea.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "herbal tea",
+      "herbal infusion",
+      "tea",
+      "dried flowers",
+      "steeped herbs",
+      "glass cup",
+      "floral tea"
+    ]
   },
   {
     "id": "cold-iced-latte-cream",
@@ -865,7 +1298,16 @@
     ],
     "file": "images/cold-drinks/cold-iced-latte-cream.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "iced latte",
+      "cream",
+      "coffee",
+      "cold drink",
+      "tall glass",
+      "ice cubes",
+      "layered milk and coffee"
+    ]
   },
   {
     "id": "cold-frappe",
@@ -883,7 +1325,17 @@
     ],
     "file": "images/cold-drinks/cold-frappe.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "frappe",
+      "coffee",
+      "cold drink",
+      "ice",
+      "frappe foam",
+      "tall glass",
+      "drinking straw",
+      "crushed ice"
+    ]
   },
   {
     "id": "cold-iced-tea",
@@ -902,7 +1354,17 @@
     ],
     "file": "images/cold-drinks/cold-iced-tea.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "iced tea",
+      "tea",
+      "cold drink",
+      "lemon",
+      "clear tall glass",
+      "ice cubes",
+      "lemon slice",
+      "amber drink"
+    ]
   },
   {
     "id": "cold-mojito",
@@ -921,7 +1383,17 @@
     ],
     "file": "images/cold-drinks/cold-mojito.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mojito",
+      "mint",
+      "lime",
+      "cold drink",
+      "fresh mint leaves",
+      "lime slices",
+      "crushed ice",
+      "tall glass"
+    ]
   },
   {
     "id": "cold-vanilla-shake",
@@ -938,7 +1410,16 @@
     ],
     "file": "images/cold-drinks/cold-vanilla-shake.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "milkshake",
+      "vanilla",
+      "cold drink",
+      "whipped cream",
+      "stemmed glass",
+      "white drink",
+      "creamy surface"
+    ]
   },
   {
     "id": "cold-watermelon-juice",
@@ -956,7 +1437,16 @@
     ],
     "file": "images/cold-drinks/cold-watermelon-juice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "juice",
+      "watermelon",
+      "fresh",
+      "cold drink",
+      "watermelon slice",
+      "watermelon seeds",
+      "clear glass"
+    ]
   },
   {
     "id": "cold-affogato",
@@ -974,7 +1464,16 @@
     ],
     "file": "images/cold-drinks/cold-affogato.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "affogato",
+      "espresso",
+      "ice cream",
+      "cold dessert",
+      "vanilla ice cream scoop",
+      "coffee sauce",
+      "glass cup"
+    ]
   },
   {
     "id": "dessert-cheesecake-berry",
@@ -994,7 +1493,18 @@
     ],
     "file": "images/desserts-pastries/dessert-cheesecake-berry.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cheesecake",
+      "berries",
+      "dessert",
+      "strawberry",
+      "raspberry",
+      "blueberry",
+      "blackberry",
+      "red berry sauce",
+      "biscuit crust"
+    ]
   },
   {
     "id": "dessert-plain-croissant",
@@ -1012,7 +1522,17 @@
     ],
     "file": "images/desserts-pastries/dessert-plain-croissant.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "croissant",
+      "bread",
+      "pastry",
+      "butter",
+      "puff pastry",
+      "flaky layers",
+      "golden crust",
+      "crescent pastry"
+    ]
   },
   {
     "id": "dessert-chocolate-cookie",
@@ -1030,7 +1550,17 @@
     ],
     "file": "images/desserts-pastries/dessert-chocolate-cookie.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cookie",
+      "chocolate",
+      "pastry",
+      "chocolate chunks",
+      "melted chocolate",
+      "soft center",
+      "round cookie",
+      "cracked surface"
+    ]
   },
   {
     "id": "dessert-cinnamon-roll",
@@ -1046,7 +1576,15 @@
     ],
     "file": "images/desserts-pastries/dessert-cinnamon-roll.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cinnamon roll",
+      "cinnamon",
+      "pastry",
+      "swirled roll",
+      "white icing",
+      "icing"
+    ]
   },
   {
     "id": "dessert-ice-cream-cup",
@@ -1064,7 +1602,17 @@
     ],
     "file": "images/desserts-pastries/dessert-ice-cream-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "ice cream",
+      "dessert",
+      "cold dessert",
+      "vanilla scoop",
+      "chocolate scoop",
+      "strawberry scoop",
+      "rolled wafer",
+      "glass bowl"
+    ]
   },
   {
     "id": "dessert-cream-puff",
@@ -1081,7 +1629,16 @@
     ],
     "file": "images/desserts-pastries/dessert-cream-puff.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cream puff",
+      "cream",
+      "pastry",
+      "choux pastry",
+      "cream filling",
+      "powdered sugar",
+      "round pastry"
+    ]
   },
   {
     "id": "dessert-persian-zulbia",
@@ -1098,7 +1655,16 @@
     ],
     "file": "images/desserts-pastries/dessert-persian-zulbia.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "zulbia",
+      "bamieh",
+      "Persian sweets",
+      "pastry",
+      "glossy syrup",
+      "traditional Persian dessert",
+      "golden color"
+    ]
   },
   {
     "id": "breakfast-mushroom-omelette",
@@ -1116,7 +1682,17 @@
     ],
     "file": "images/breakfast/breakfast-mushroom-omelette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "omelette",
+      "mushroom",
+      "breakfast",
+      "sliced mushrooms",
+      "folded omelette",
+      "chopped parsley",
+      "black pepper",
+      "golden egg surface"
+    ]
   },
   {
     "id": "breakfast-eggs-sausage",
@@ -1134,7 +1710,16 @@
     ],
     "file": "images/breakfast/breakfast-eggs-sausage.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fried eggs",
+      "sausage",
+      "breakfast",
+      "two fried eggs",
+      "runny yolks",
+      "grilled sausage",
+      "black pepper"
+    ]
   },
   {
     "id": "breakfast-granola-bowl",
@@ -1154,7 +1739,19 @@
     ],
     "file": "images/breakfast/breakfast-granola-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "granola",
+      "yogurt",
+      "breakfast",
+      "healthy",
+      "plain yogurt",
+      "strawberry",
+      "raspberry",
+      "blueberry",
+      "blackberry",
+      "breakfast bowl"
+    ]
   },
   {
     "id": "breakfast-persian-plate",
@@ -1174,7 +1771,19 @@
     ],
     "file": "images/breakfast/breakfast-persian-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "breakfast",
+      "Persian breakfast",
+      "cheese",
+      "bread",
+      "walnuts",
+      "white cheese",
+      "tomato slices",
+      "cucumber slices",
+      "fresh herbs",
+      "flatbread"
+    ]
   },
   {
     "id": "breakfast-french-toast",
@@ -1193,7 +1802,18 @@
     ],
     "file": "images/breakfast/breakfast-french-toast.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "French toast",
+      "breakfast",
+      "sweet",
+      "thick-cut toast",
+      "strawberry",
+      "blueberry",
+      "raspberry",
+      "syrup",
+      "toasted bread"
+    ]
   },
   {
     "id": "main-pasta-bolognese",
@@ -1211,7 +1831,17 @@
     ],
     "file": "images/main-courses/main-pasta-bolognese.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pasta",
+      "Bolognese",
+      "Italian food",
+      "spaghetti",
+      "meat sauce",
+      "grated Parmesan",
+      "thick tomato sauce",
+      "plated meal"
+    ]
   },
   {
     "id": "main-pizza-pepperoni",
@@ -1449,7 +2079,15 @@
     ],
     "file": "images/tea-herbal-infusions/tea-black-estekan-nabat.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tea",
+      "Persian tea",
+      "black tea",
+      "tea glass",
+      "rock candy stick",
+      "hot beverage"
+    ]
   },
   {
     "id": "tea-black-samovar",
@@ -1672,7 +2310,15 @@
     ],
     "file": "images/shakes-smoothies-frappe/shake-strawberry-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "milkshake",
+      "strawberry",
+      "whipped cream",
+      "fresh strawberries",
+      "stemmed glass",
+      "pink drink"
+    ]
   },
   {
     "id": "shake-coffee-glass",
@@ -1818,7 +2464,15 @@
     ],
     "file": "images/juices-traditional-syrups/juice-carrot-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "juice",
+      "carrot juice",
+      "fresh carrot",
+      "natural juice",
+      "tall glass",
+      "orange-colored drink"
+    ]
   },
   {
     "id": "juice-pomegranate-glass",
@@ -2056,7 +2710,17 @@
     ],
     "file": "images/cafe-cakes-desserts/dessert-cheesecake-lotus-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cake",
+      "dessert",
+      "cheesecake",
+      "Lotus biscuit",
+      "cookie crumbs",
+      "caramel sauce",
+      "biscuit layer",
+      "cake slice"
+    ]
   },
   {
     "id": "dessert-cheesecake-san-sebastian-slice",
@@ -2686,7 +3350,16 @@
     ],
     "file": "images/persian-rice-stews/khoresh-ghormeh-sabzi-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian stew",
+      "Ghormeh Sabzi",
+      "chelow rice",
+      "saffron rice",
+      "herb stew",
+      "red kidney beans",
+      "plated meal"
+    ]
   },
   {
     "id": "khoresh-gheymeh-chelo",
@@ -3014,7 +3687,16 @@
     ],
     "file": "images/pizza/pizza-margherita-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pizza",
+      "Margherita",
+      "stretchy cheese",
+      "basil",
+      "tomato sauce",
+      "pizza slice",
+      "wooden board"
+    ]
   },
   {
     "id": "pizza-pepperoni-slice",
@@ -3346,7 +4028,16 @@
     ],
     "file": "images/sandwiches/sandwich-kalbas-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "sandwich",
+      "deli meat",
+      "baguette",
+      "lettuce",
+      "tomato",
+      "sliced cheese",
+      "cold cuts"
+    ]
   },
   {
     "id": "sandwich-hotdog-baguette",
