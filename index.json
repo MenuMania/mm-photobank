@@ -3910,11 +3910,29 @@
     "category_fa": "کیک و دسر کافه",
     "tags_fa": [
       "کیک",
-      "دسر"
+      "دسر",
+      "کیک هویج",
+      "برش کیک هویج",
+      "لایه کیک مرطوب",
+      "روکش کرم‌چیز",
+      "فراستینگ سفید",
+      "گردوی خردشده",
+      "هویج رنده‌شده",
+      "بشقاب دسر"
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-carrot-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "carrot cake",
+      "carrot cake slice",
+      "moist cake layer",
+      "cream cheese frosting",
+      "white frosting",
+      "chopped walnuts",
+      "shredded carrot",
+      "dessert plate"
+    ]
   },
   {
     "id": "dessert-cake-tres-leches-slice",
@@ -3922,11 +3940,29 @@
     "category_fa": "کیک و دسر کافه",
     "tags_fa": [
       "کیک",
-      "دسر"
+      "دسر",
+      "کیک سه شیر",
+      "برش کیک ترس لچس",
+      "کیک اسفنجی خیس",
+      "بافت آغشته به شیر",
+      "لایه خامه‌ای",
+      "خامه فرم‌گرفته",
+      "خرده بیسکویت یا کیک رویه",
+      "بشقاب سرو"
     ],
     "file": "images/cafe-cakes-desserts/dessert-cake-tres-leches-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tres leches cake",
+      "tres leches slice",
+      "soaked sponge cake",
+      "milk-soaked crumb",
+      "creamy layer",
+      "whipped cream topping",
+      "crumb topping",
+      "dessert plate"
+    ]
   },
   {
     "id": "dessert-tiramisu-cup",
@@ -3934,11 +3970,31 @@
     "category_fa": "کیک و دسر کافه",
     "tags_fa": [
       "دسر",
-      "تیرامیسو"
+      "تیرامیسو",
+      "تیرامیسو لیوانی",
+      "دسر تیرامیسو",
+      "لایه کرم ماسکارپونه",
+      "لایه بیسکویت قهوه‌ای",
+      "بیسکویت آغشته به قهوه",
+      "پودر کاکائو",
+      "خرده شکلات",
+      "تراشه شکلات",
+      "ظرف شیشه‌ای کوتاه"
     ],
     "file": "images/cafe-cakes-desserts/dessert-tiramisu-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tiramisu in a glass",
+      "tiramisu dessert",
+      "mascarpone cream layer",
+      "coffee-soaked biscuit layer",
+      "espresso-soaked ladyfingers",
+      "cocoa powder dusting",
+      "chocolate pieces",
+      "chocolate shavings",
+      "short clear dessert glass"
+    ]
   },
   {
     "id": "dessert-brownie-icecream",
@@ -3946,11 +4002,29 @@
     "category_fa": "کیک و دسر کافه",
     "tags_fa": [
       "براونی",
-      "شکلات"
+      "شکلات",
+      "براونی با بستنی",
+      "براونی شکلاتی",
+      "برش مربعی براونی",
+      "سطح ترک‌خورده براونی",
+      "بافت فشرده شکلاتی",
+      "اسکوپ بستنی وانیلی",
+      "بستنی روی براونی",
+      "سرو در بشقاب"
     ],
     "file": "images/cafe-cakes-desserts/dessert-brownie-icecream.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "brownie with ice cream",
+      "chocolate brownie",
+      "square brownie",
+      "crackled brownie top",
+      "dense chocolate crumb",
+      "scoop of vanilla ice cream",
+      "ice cream on brownie",
+      "plated dessert"
+    ]
   },
   {
     "id": "dessert-jar-cake-chocolate",
@@ -3958,11 +4032,33 @@
     "category_fa": "کیک و دسر کافه",
     "tags_fa": [
       "کیک",
-      "جار"
+      "جار",
+      "جار کیک شکلاتی",
+      "کیک شیشه‌ای",
+      "دسر لایه‌ای در جار",
+      "لایه کیک شکلاتی",
+      "خرده کیک شکلاتی",
+      "لایه کرم وانیلی",
+      "موس شکلاتی",
+      "گاناش شکلات",
+      "تراشه شکلات",
+      "تکه شکلات روی دسر"
     ],
     "file": "images/cafe-cakes-desserts/dessert-jar-cake-chocolate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chocolate jar cake",
+      "cake in a jar",
+      "layered jar dessert",
+      "chocolate cake layer",
+      "chocolate cake crumbs",
+      "vanilla cream layer",
+      "chocolate mousse",
+      "chocolate ganache",
+      "chocolate shavings",
+      "chocolate pieces topping"
+    ]
   },
   {
     "id": "dessert-lava-cake-icecream",
@@ -3971,11 +4067,29 @@
     "tags_fa": [
       "کیک",
       "شکلات",
-      "گرم"
+      "گرم",
+      "کیک لاوا",
+      "کیک آتشفشانی شکلاتی",
+      "کیک شکلاتی با مغز روان",
+      "مرکز شکلاتی مذاب",
+      "سس شکلات روان",
+      "اسکوپ بستنی وانیلی",
+      "خرده شکلات",
+      "سرو در بشقاب سفید"
     ],
     "file": "images/cafe-cakes-desserts/dessert-lava-cake-icecream.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chocolate lava cake",
+      "molten chocolate cake",
+      "warm chocolate cake",
+      "flowing molten center",
+      "runny chocolate filling",
+      "scoop of vanilla ice cream",
+      "chocolate crumbs",
+      "white dessert plate"
+    ]
   },
   {
     "id": "dessert-waffle-nutella-fruit",
@@ -3983,22 +4097,66 @@
     "category_fa": "کیک و دسر کافه",
     "tags_fa": [
       "وافل",
-      "دسر"
+      "دسر",
+      "وافل نوتلا",
+      "وافل بلژیکی",
+      "بافت شبکه‌ای وافل",
+      "سس شکلات فندقی",
+      "نوتلا",
+      "برش موز",
+      "توت‌فرنگی برش‌خورده",
+      "میوه تازه روی وافل",
+      "بشقاب سرو"
     ],
     "file": "images/cafe-cakes-desserts/dessert-waffle-nutella-fruit.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Nutella waffle",
+      "Belgian waffle",
+      "waffle grid texture",
+      "chocolate hazelnut spread",
+      "Nutella topping",
+      "banana slices",
+      "sliced strawberries",
+      "fresh fruit topping",
+      "plated waffle"
+    ]
   },
   {
     "id": "dessert-pancake-nutella",
     "title_fa": "پنکیک با نوتلا",
     "category_fa": "کیک و دسر کافه",
     "tags_fa": [
-      "پنکیک"
+      "پنکیک",
+      "پنکیک نوتلا",
+      "پنکیک چندلایه",
+      "استک پنکیک",
+      "سس شکلات فندقی",
+      "نوتلا روان",
+      "توت‌فرنگی تازه",
+      "تمشک",
+      "بلوبری",
+      "برش موز",
+      "مخلوط میوه تازه",
+      "بشقاب صبحانه شیرین"
     ],
     "file": "images/cafe-cakes-desserts/dessert-pancake-nutella.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Nutella pancakes",
+      "stack of pancakes",
+      "layered pancake stack",
+      "chocolate hazelnut spread",
+      "dripping Nutella",
+      "fresh strawberries",
+      "raspberries",
+      "blueberries",
+      "banana slices",
+      "mixed fresh berries",
+      "sweet breakfast plate"
+    ]
   },
   {
     "id": "dessert-cookie-ny",
