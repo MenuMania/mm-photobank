@@ -11986,11 +11986,29 @@
     "category_fa": "بستنی و فالوده",
     "tags_fa": [
       "بستنی سنتی",
-      "گلاب"
+      "گلاب",
+      "بستنی اکبرمشتی",
+      "بستنی سنتی ایرانی",
+      "اسکوپ بستنی وانیلی",
+      "رشته بستنی",
+      "پسته خردشده",
+      "کاسه سرامیکی",
+      "دسر سرد",
+      "تزئین پسته"
     ],
     "file": "images/ice-cream-faloodeh/icecream-akbar-mashti-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Akbar Mashti ice cream",
+      "Persian traditional ice cream",
+      "vanilla ice cream scoops",
+      "ice cream strands",
+      "crushed pistachios",
+      "ceramic bowl",
+      "frozen dessert",
+      "pistachio garnish"
+    ]
   },
   {
     "id": "icecream-scoop-strawberry",
@@ -11998,11 +12016,29 @@
     "category_fa": "بستنی و فالوده",
     "tags_fa": [
       "بستنی",
-      "اسکوپ"
+      "اسکوپ",
+      "بستنی توت‌فرنگی",
+      "سه اسکوپ بستنی",
+      "بستنی صورتی",
+      "توت‌فرنگی تازه",
+      "کاسه سرامیکی",
+      "بافت بستنی خامه‌ای",
+      "دسر سرد",
+      "تزئین میوه"
     ],
     "file": "images/ice-cream-faloodeh/icecream-scoop-strawberry.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "strawberry ice cream",
+      "three ice cream scoops",
+      "pink ice cream",
+      "fresh strawberry",
+      "ceramic bowl",
+      "creamy ice cream texture",
+      "frozen dessert",
+      "fresh fruit garnish"
+    ]
   },
   {
     "id": "icecream-sundae-chocolate",
@@ -12010,11 +12046,31 @@
     "category_fa": "بستنی و فالوده",
     "tags_fa": [
       "بستنی",
-      "سس"
+      "سس",
+      "ساندی شکلاتی",
+      "بستنی شکلاتی",
+      "اسکوپ‌های بستنی",
+      "سس شکلات",
+      "خامه فرم‌گرفته",
+      "گیلاس قرمز",
+      "جام پایه‌دار شیشه‌ای",
+      "دسر لایه‌ای",
+      "تزئین گیلاس"
     ],
     "file": "images/ice-cream-faloodeh/icecream-sundae-chocolate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chocolate sundae",
+      "chocolate ice cream",
+      "ice cream scoops",
+      "chocolate sauce",
+      "whipped cream",
+      "red cherry",
+      "footed glass dessert cup",
+      "layered frozen dessert",
+      "cherry topping"
+    ]
   },
   {
     "id": "icecream-sundae-fruit",
@@ -12022,22 +12078,59 @@
     "category_fa": "بستنی و فالوده",
     "tags_fa": [
       "بستنی",
-      "سس"
+      "سس",
+      "ساندی میوه‌ای",
+      "بستنی میوه‌ای",
+      "تکه‌های توت‌فرنگی",
+      "کیوی خردشده",
+      "تکه‌های انبه یا میوه زرد",
+      "خامه فرم‌گرفته",
+      "جام شیشه‌ای پایه‌دار",
+      "لایه‌های بستنی و میوه",
+      "دسر سرد"
     ],
     "file": "images/ice-cream-faloodeh/icecream-sundae-fruit.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fruit sundae",
+      "fruit and ice cream dessert",
+      "strawberry pieces",
+      "kiwi pieces",
+      "yellow fruit chunks",
+      "whipped cream",
+      "footed glass sundae cup",
+      "layered fruit and ice cream",
+      "frozen dessert"
+    ]
   },
   {
     "id": "icecream-soft-cone",
     "title_fa": "بستنی قیفی ماشینی",
     "category_fa": "بستنی و فالوده",
     "tags_fa": [
-      "بستنی قیفی"
+      "بستنی قیفی",
+      "بستنی ماشینی",
+      "بستنی سافت‌سرو",
+      "بستنی وانیلی",
+      "قیف ویفری",
+      "پیچ بستنی",
+      "بافت نرم و خامه‌ای",
+      "دسر سرد"
     ],
     "file": "images/ice-cream-faloodeh/icecream-soft-cone.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "soft serve ice cream",
+      "ice cream cone",
+      "machine dispensed ice cream",
+      "vanilla soft serve",
+      "waffle cone",
+      "swirled ice cream",
+      "smooth creamy texture",
+      "frozen dessert"
+    ]
   },
   {
     "id": "dessert-cheesecake-ny-whole",
@@ -12046,11 +12139,31 @@
     "tags_fa": [
       "کیک",
       "دسر",
-      "چیزکیک"
+      "چیزکیک",
+      "چیزکیک نیویورکی",
+      "کیک پنیر کامل",
+      "چیزکیک ساده",
+      "لایه پنیری خامه‌ای",
+      "کراست بیسکویتی",
+      "سطح طلایی برشته",
+      "کیک گرد",
+      "پایه کیک",
+      "سرو روی استند"
     ],
     "file": "images/cafe-cakes-desserts/dessert-cheesecake-ny-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "New York cheesecake",
+      "whole cheesecake",
+      "plain cheesecake",
+      "creamy cheese filling",
+      "biscuit crumb crust",
+      "golden baked top",
+      "round cake",
+      "cheesecake base",
+      "cake stand presentation"
+    ]
   },
   {
     "id": "dessert-cheesecake-berry-whole",
@@ -12059,11 +12172,32 @@
     "tags_fa": [
       "کیک",
       "دسر",
-      "چیزکیک"
+      "چیزکیک",
+      "چیزکیک بری",
+      "چیزکیک میوه‌ای",
+      "چیزکیک کامل",
+      "توت‌فرنگی تازه",
+      "بلوبری",
+      "تمشک",
+      "شاه‌توت",
+      "روکش ژله‌ای قرمز",
+      "کراست بیسکویتی",
+      "کیک گرد"
     ],
     "file": "images/cafe-cakes-desserts/dessert-cheesecake-berry-whole.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "berry cheesecake",
+      "whole fruit cheesecake",
+      "strawberries",
+      "blueberries",
+      "raspberries",
+      "blackberries",
+      "glossy red berry glaze",
+      "biscuit crumb crust",
+      "round cheesecake"
+    ]
   },
   {
     "id": "dessert-cheesecake-blueberry-slice",
@@ -12072,11 +12206,31 @@
     "tags_fa": [
       "کیک",
       "دسر",
-      "چیزکیک"
+      "چیزکیک",
+      "چیزکیک بلوبری",
+      "برش چیزکیک",
+      "لایه پنیری خامه‌ای",
+      "کراست بیسکویتی",
+      "روکش بلوبری",
+      "دانه‌های بلوبری",
+      "سس میوه بنفش تیره",
+      "برش مثلثی",
+      "سرو در بشقاب"
     ],
     "file": "images/cafe-cakes-desserts/dessert-cheesecake-blueberry-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "blueberry cheesecake",
+      "cheesecake slice",
+      "creamy cheese filling",
+      "biscuit crumb crust",
+      "blueberry topping",
+      "whole blueberries",
+      "dark purple berry sauce",
+      "triangular cake slice",
+      "plated dessert"
+    ]
   },
   {
     "id": "dessert-cheesecake-lotus-whole",
