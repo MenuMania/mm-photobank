@@ -2371,11 +2371,29 @@
     "category_fa": "قهوه گرم",
     "tags_fa": [
       "قهوه",
-      "ترک"
+      "ترک",
+      "قهوه ترک",
+      "قهوه دم‌شده در جذوه",
+      "جذوه مسی",
+      "قهوه‌جوش دسته‌دار",
+      "فنجان کوچک سفید",
+      "نعلبکی سفید",
+      "کف قهوه",
+      "قهوه آسیاب‌شده ریز"
     ],
     "file": "images/hot-coffee/coffee-turkish-cezve.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Turkish coffee",
+      "coffee brewed in a cezve",
+      "copper cezve",
+      "long-handled coffee pot",
+      "small white demitasse cup",
+      "white saucer",
+      "coffee foam",
+      "finely ground coffee"
+    ]
   },
   {
     "id": "tea-black-estekan-nabat",
@@ -2407,11 +2425,29 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "چای",
-      "چای ایرانی"
+      "چای ایرانی",
+      "چای سیاه ایرانی",
+      "سماور سنتی فلزی",
+      "سماور برنجی",
+      "قوری روی سماور",
+      "استکان چای",
+      "چای کهربایی",
+      "چای قرمز پررنگ",
+      "سرو سنتی چای"
     ],
     "file": "images/tea-herbal-infusions/tea-black-samovar.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian black tea",
+      "traditional metal samovar",
+      "brass samovar",
+      "teapot on samovar",
+      "tea glass",
+      "amber tea",
+      "deep reddish tea",
+      "traditional tea service"
+    ]
   },
   {
     "id": "tea-saffron-estekan",
@@ -2419,11 +2455,29 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "چای",
-      "زعفران"
+      "زعفران",
+      "چای زعفرانی",
+      "چای دم‌کرده",
+      "استکان کمر باریک",
+      "لیوان شیشه‌ای چای",
+      "رشته زعفران",
+      "نبات زعفرانی",
+      "چای طلایی",
+      "سرو تک‌نفره چای"
     ],
     "file": "images/tea-herbal-infusions/tea-saffron-estekan.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "saffron tea",
+      "brewed tea",
+      "Persian tea glass",
+      "clear tea glass",
+      "saffron threads",
+      "saffron rock candy",
+      "golden tea",
+      "single-serving tea"
+    ]
   },
   {
     "id": "tea-cinnamon-estekan",
@@ -2431,11 +2485,27 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "چای",
-      "دارچین"
+      "دارچین",
+      "چای دارچین",
+      "چای سیاه",
+      "چوب دارچین",
+      "استکان شیشه‌ای",
+      "چای کهربایی",
+      "نوشیدنی گرم",
+      "سرو تک‌نفره"
     ],
     "file": "images/tea-herbal-infusions/tea-cinnamon-estekan.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cinnamon tea",
+      "black tea",
+      "cinnamon stick",
+      "clear tea glass",
+      "amber tea",
+      "hot beverage",
+      "single-serving tea"
+    ]
   },
   {
     "id": "tea-green-cup",
@@ -2443,11 +2513,26 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "چای",
-      "چای سبز"
+      "چای سبز",
+      "برگ چای سبز",
+      "برگ چای داخل فنجان",
+      "فنجان شیشه‌ای دسته‌دار",
+      "چای سبز روشن",
+      "دم‌کرده گیاهی",
+      "سرو تک‌نفره"
     ],
     "file": "images/tea-herbal-infusions/tea-green-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "green tea",
+      "green tea leaves",
+      "loose tea leaves in cup",
+      "handled glass cup",
+      "light green tea",
+      "herbal infusion",
+      "single-serving tea"
+    ]
   },
   {
     "id": "tea-fruit-teapot",
@@ -2456,11 +2541,31 @@
     "tags_fa": [
       "چای",
       "میوه",
-      "دمنوش"
+      "دمنوش",
+      "چای میوه‌ای",
+      "دمنوش میوه‌ای",
+      "قوری شیشه‌ای دردار",
+      "قوری پیرکس",
+      "تکه‌های میوه خشک",
+      "برش مرکبات",
+      "میوه‌های قرمز خشک",
+      "چای کهربایی",
+      "سرو در قوری"
     ],
     "file": "images/tea-herbal-infusions/tea-fruit-teapot.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fruit tea",
+      "fruit infusion",
+      "lidded glass teapot",
+      "heat-resistant glass teapot",
+      "dried fruit pieces",
+      "citrus slices",
+      "dried red berries",
+      "amber-colored tea",
+      "teapot service"
+    ]
   },
   {
     "id": "herbal-borage-teapot",
@@ -2468,11 +2573,29 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "دمنوش",
-      "گل‌گاوزبان"
+      "گل‌گاوزبان",
+      "دمنوش گل‌گاوزبان",
+      "گل‌گاوزبان بنفش",
+      "گل‌های بنفش خشک",
+      "قوری شیشه‌ای",
+      "قوری روی وارمر",
+      "وارمر شمعی",
+      "شعله شمع",
+      "چای گیاهی کهربایی"
     ],
     "file": "images/tea-herbal-infusions/herbal-borage-teapot.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "borage flower tea",
+      "purple borage flowers",
+      "dried purple flowers",
+      "glass teapot",
+      "teapot on warmer",
+      "candle tea warmer",
+      "lit tea light",
+      "amber herbal infusion"
+    ]
   },
   {
     "id": "herbal-chamomile-teapot",
@@ -2480,11 +2603,29 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "دمنوش",
-      "بابونه"
+      "بابونه",
+      "دمنوش بابونه",
+      "گل بابونه",
+      "گل‌های بابونه خشک",
+      "قوری شیشه‌ای",
+      "قوری روی وارمر چوبی",
+      "وارمر شمعی",
+      "شمع روشن",
+      "دمنوش زرد روشن"
     ],
     "file": "images/tea-herbal-infusions/herbal-chamomile-teapot.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chamomile tea",
+      "chamomile flowers",
+      "dried chamomile blossoms",
+      "glass teapot",
+      "glass teapot on wooden warmer",
+      "candle tea warmer",
+      "lit candle",
+      "pale yellow herbal infusion"
+    ]
   },
   {
     "id": "herbal-lemon-verbena-teapot",
