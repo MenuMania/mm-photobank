@@ -17842,11 +17842,33 @@
     "category_fa": "ساندویچ",
     "tags_fa": [
       "ساندویچ",
-      "الویه"
+      "الویه",
+      "ساندویچ الویه",
+      "سالاد الویه",
+      "ساندویچ سرد",
+      "نان تست",
+      "مرغ و سیب زمینی",
+      "تخم مرغ",
+      "نخود فرنگی",
+      "هویج",
+      "سس مایونز",
+      "ساندویچ برش خورده"
     ],
     "file": "images/sandwiches/sandwich-olivieh-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "olivieh sandwich",
+      "Persian chicken salad sandwich",
+      "cold sandwich",
+      "white bread",
+      "chicken potato salad",
+      "egg",
+      "green peas",
+      "carrot",
+      "mayonnaise",
+      "cut sandwich"
+    ]
   },
   {
     "id": "sandwich-maghz-baguette",
@@ -17854,11 +17876,29 @@
     "category_fa": "ساندویچ",
     "tags_fa": [
       "ساندویچ",
-      "مغز"
+      "مغز",
+      "ساندویچ مغز",
+      "مغز گوسفندی",
+      "ساندویچ باگت",
+      "نان باگت",
+      "گوشت پخته",
+      "خیارشور",
+      "جعفری",
+      "ساندویچ گرم"
     ],
     "file": "images/sandwiches/sandwich-maghz-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "maghz sandwich",
+      "lamb brain sandwich",
+      "baguette sandwich",
+      "French baguette",
+      "cooked meat filling",
+      "pickles",
+      "parsley",
+      "hot sandwich"
+    ]
   },
   {
     "id": "sandwich-zaban-baguette",
@@ -17866,11 +17906,29 @@
     "category_fa": "ساندویچ",
     "tags_fa": [
       "ساندویچ",
-      "زبان"
+      "زبان",
+      "ساندویچ زبان",
+      "زبان گوساله",
+      "گوشت زبان ورقه‌ای",
+      "نان باگت",
+      "خیارشور",
+      "جعفری",
+      "ساندویچ گوشت",
+      "ساندویچ گرم"
     ],
     "file": "images/sandwiches/sandwich-zaban-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "tongue sandwich",
+      "beef tongue",
+      "sliced tongue meat",
+      "baguette sandwich",
+      "pickles",
+      "parsley",
+      "meat sandwich",
+      "hot sandwich"
+    ]
   },
   {
     "id": "sandwich-roast-beef-cut",
@@ -17878,11 +17936,29 @@
     "category_fa": "ساندویچ",
     "tags_fa": [
       "ساندویچ",
-      "رست‌بیف"
+      "رست‌بیف",
+      "ساندویچ رست بیف",
+      "گوشت رست بیف",
+      "گوشت گاو ورقه‌ای",
+      "نان برشته",
+      "پنیر ورقه‌ای",
+      "کاهو",
+      "ساندویچ برش خورده",
+      "ساندویچ گوشت"
     ],
     "file": "images/sandwiches/sandwich-roast-beef-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "roast beef sandwich",
+      "roast beef slices",
+      "sliced beef",
+      "toasted bread",
+      "sliced cheese",
+      "lettuce",
+      "cut sandwich",
+      "beef sandwich"
+    ]
   },
   {
     "id": "sandwich-chicken-grill-cut",
@@ -17890,11 +17966,29 @@
     "category_fa": "ساندویچ",
     "tags_fa": [
       "ساندویچ",
-      "مرغ"
+      "مرغ",
+      "ساندویچ مرغ گریل",
+      "مرغ گریل شده",
+      "سینه مرغ",
+      "نان تست گریل",
+      "خطوط گریل",
+      "گوجه فرنگی",
+      "کاهو",
+      "ساندویچ برش خورده"
     ],
     "file": "images/sandwiches/sandwich-chicken-grill-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "grilled chicken sandwich",
+      "grilled chicken breast",
+      "toasted sandwich bread",
+      "grill marks",
+      "tomato",
+      "lettuce",
+      "cut sandwich",
+      "chicken sandwich"
+    ]
   },
   {
     "id": "sandwich-steak-baguette",
@@ -17902,11 +17996,29 @@
     "category_fa": "ساندویچ",
     "tags_fa": [
       "ساندویچ",
-      "استیک"
+      "استیک",
+      "ساندویچ استیک",
+      "ساندویچ رویال استیک",
+      "گوشت استیک نواری",
+      "نان باگت",
+      "فلفل دلمه‌ای رنگی",
+      "پیاز",
+      "گوشت تفت داده",
+      "ساندویچ گرم"
     ],
     "file": "images/sandwiches/sandwich-steak-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "steak sandwich",
+      "royal steak sandwich",
+      "sliced steak strips",
+      "baguette",
+      "bell peppers",
+      "onion",
+      "sautéed beef",
+      "hot sandwich"
+    ]
   },
   {
     "id": "sandwich-doner-beef-cut",
@@ -17915,11 +18027,29 @@
     "tags_fa": [
       "ساندویچ",
       "دونر",
-      "کباب ترکی"
+      "کباب ترکی",
+      "ساندویچ دونر گوشت",
+      "دونر کباب",
+      "گوشت گاو دونر",
+      "نان پیتا",
+      "کاهو",
+      "گوجه فرنگی",
+      "پیاز قرمز",
+      "ساندویچ برش خورده"
     ],
     "file": "images/sandwiches/sandwich-doner-beef-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "beef doner sandwich",
+      "doner kebab",
+      "sliced doner beef",
+      "pita bread",
+      "lettuce",
+      "tomato",
+      "red onion",
+      "cut sandwich"
+    ]
   },
   {
     "id": "sandwich-doner-chicken-cut",
@@ -17928,11 +18058,31 @@
     "tags_fa": [
       "ساندویچ",
       "دونر",
-      "مرغ"
+      "مرغ",
+      "ساندویچ دونر مرغ",
+      "دونر مرغ",
+      "مرغ ورقه‌ای",
+      "نان پیتا",
+      "کاهو",
+      "گوجه فرنگی",
+      "پیاز قرمز",
+      "سس سفید",
+      "ساندویچ برش خورده"
     ],
     "file": "images/sandwiches/sandwich-doner-chicken-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken doner sandwich",
+      "chicken doner kebab",
+      "sliced chicken",
+      "pita bread",
+      "lettuce",
+      "tomato",
+      "red onion",
+      "white sauce",
+      "cut sandwich"
+    ]
   },
   {
     "id": "sandwich-gyro-baguette",
@@ -17940,11 +18090,29 @@
     "category_fa": "ساندویچ",
     "tags_fa": [
       "ساندویچ",
-      "یونانی"
+      "یونانی",
+      "ساندویچ ژیروس",
+      "ساندویچ گوشت یونانی",
+      "گوشت ورقه‌ای",
+      "نان باگت",
+      "سس ماست",
+      "گوجه فرنگی",
+      "پیاز قرمز",
+      "ساندویچ گرم"
     ],
     "file": "images/sandwiches/sandwich-gyro-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "gyro sandwich",
+      "Greek meat sandwich",
+      "sliced meat",
+      "baguette sandwich",
+      "yogurt sauce",
+      "tomato",
+      "red onion",
+      "hot sandwich"
+    ]
   },
   {
     "id": "sandwich-club-cut",
@@ -17952,11 +18120,31 @@
     "category_fa": "ساندویچ",
     "tags_fa": [
       "ساندویچ",
-      "کلاب"
+      "کلاب",
+      "کلاب ساندویچ",
+      "ساندویچ سه لایه",
+      "مرغ",
+      "بیکن",
+      "نان تست",
+      "کاهو",
+      "گوجه فرنگی",
+      "سس مایونز",
+      "ساندویچ برش خورده"
     ],
     "file": "images/sandwiches/sandwich-club-cut.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "club sandwich",
+      "triple decker sandwich",
+      "chicken",
+      "bacon",
+      "toasted bread",
+      "lettuce",
+      "tomato",
+      "mayonnaise",
+      "cut sandwich"
+    ]
   },
   {
     "id": "sandwich-panini-baguette",
@@ -17964,11 +18152,28 @@
     "category_fa": "ساندویچ",
     "tags_fa": [
       "ساندویچ",
-      "پنینی"
+      "پنینی",
+      "ساندویچ پنینی",
+      "نان گریل شده",
+      "پنیر ذوب شده",
+      "گوجه فرنگی",
+      "سبزیجات",
+      "خطوط گریل",
+      "ساندویچ گرم"
     ],
     "file": "images/sandwiches/sandwich-panini-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "panini",
+      "panini sandwich",
+      "grilled bread",
+      "melted cheese",
+      "tomato",
+      "vegetables",
+      "grill marks",
+      "hot sandwich"
+    ]
   },
   {
     "id": "sandwich-baguette-chicken-baguette",
@@ -17976,11 +18181,29 @@
     "category_fa": "ساندویچ",
     "tags_fa": [
       "ساندویچ",
-      "باگت"
+      "باگت",
+      "ساندویچ باگت مرغ",
+      "مرغ گریل شده",
+      "نان باگت",
+      "کاهو",
+      "گوجه فرنگی",
+      "سس سفید",
+      "ساندویچ مرغ",
+      "ساندویچ گرم"
     ],
     "file": "images/sandwiches/sandwich-baguette-chicken-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken baguette sandwich",
+      "grilled chicken",
+      "baguette",
+      "lettuce",
+      "tomato",
+      "white sauce",
+      "chicken sandwich",
+      "hot sandwich"
+    ]
   },
   {
     "id": "sandwich-wrap-chicken-baguette",
@@ -17989,11 +18212,33 @@
     "tags_fa": [
       "ساندویچ",
       "رپ",
-      "تورتیلا"
+      "تورتیلا",
+      "رپ مرغ",
+      "ساندویچ رپ",
+      "نان ترتیلا",
+      "مرغ گریل شده",
+      "کاهو",
+      "گوجه فرنگی",
+      "پیاز قرمز",
+      "خیار",
+      "سس سفید",
+      "رپ برش نخورده"
     ],
     "file": "images/sandwiches/sandwich-wrap-chicken-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken wrap",
+      "wrap sandwich",
+      "tortilla wrap",
+      "grilled chicken",
+      "lettuce",
+      "tomato",
+      "red onion",
+      "cucumber",
+      "white sauce",
+      "whole wrap"
+    ]
   },
   {
     "id": "sandwich-kotlet-baguette",
@@ -18001,11 +18246,29 @@
     "category_fa": "ساندویچ",
     "tags_fa": [
       "ساندویچ",
-      "کتلت"
+      "کتلت",
+      "ساندویچ کتلت",
+      "کتلت گوشت",
+      "پتی کتلت",
+      "نان باگت",
+      "خیارشور",
+      "گوجه فرنگی",
+      "سبزی خوردن",
+      "ساندویچ ایرانی"
     ],
     "file": "images/sandwiches/sandwich-kotlet-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "kotlet sandwich",
+      "Persian meat cutlet",
+      "meat patty",
+      "baguette sandwich",
+      "pickles",
+      "tomato",
+      "fresh herbs",
+      "Iranian sandwich"
+    ]
   },
   {
     "id": "sandwich-jegar-baguette",
@@ -18013,11 +18276,29 @@
     "category_fa": "ساندویچ",
     "tags_fa": [
       "ساندویچ",
-      "جگر"
+      "جگر",
+      "ساندویچ جگر",
+      "جگر کبابی",
+      "جگر گوسفندی",
+      "نان باگت",
+      "پیاز",
+      "جعفری",
+      "جگر تفت داده",
+      "ساندویچ گرم"
     ],
     "file": "images/sandwiches/sandwich-jegar-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "liver sandwich",
+      "grilled liver",
+      "lamb liver",
+      "baguette sandwich",
+      "onion",
+      "parsley",
+      "sautéed liver",
+      "hot sandwich"
+    ]
   },
   {
     "id": "sandwich-toast-baguette",
@@ -18025,11 +18306,27 @@
     "category_fa": "ساندویچ",
     "tags_fa": [
       "ساندویچ",
-      "تست"
+      "تست",
+      "تست ژامبون و پنیر",
+      "ساندویچ ژامبون",
+      "پنیر ذوب شده",
+      "نان تست برشته",
+      "ساندویچ گریل",
+      "پنیر کش دار",
+      "ساندویچ گرم"
     ],
     "file": "images/sandwiches/sandwich-toast-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "ham and cheese toastie",
+      "ham sandwich",
+      "melted cheese",
+      "toasted bread",
+      "grilled sandwich",
+      "cheese pull",
+      "hot sandwich"
+    ]
   },
   {
     "id": "sandwich-sausage-egg-baguette",
@@ -18037,11 +18334,27 @@
     "category_fa": "ساندویچ",
     "tags_fa": [
       "ساندویچ",
-      "سوسیس"
+      "سوسیس",
+      "ساندویچ سوسیس تخم مرغ",
+      "سوسیس سرخ شده",
+      "تخم مرغ همزده",
+      "نان باگت",
+      "ساندویچ صبحانه",
+      "سوسیس و تخم مرغ",
+      "ساندویچ گرم"
     ],
     "file": "images/sandwiches/sandwich-sausage-egg-baguette.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "sausage and egg sandwich",
+      "fried sausage",
+      "scrambled eggs",
+      "baguette sandwich",
+      "breakfast sandwich",
+      "sausage and egg",
+      "hot sandwich"
+    ]
   },
   {
     "id": "jegar-jegar-gusfandi-skewer",
@@ -18049,11 +18362,26 @@
     "category_fa": "جگرکی و کباب سیخی",
     "tags_fa": [
       "جگرکی",
-      "جگر گوسفندی"
+      "جگر گوسفندی",
+      "جگر کبابی",
+      "جگر سیخی",
+      "سیخ فلزی",
+      "کباب زغالی",
+      "زغال گداخته",
+      "جگر گریل شده"
     ],
     "file": "images/jigar-kebab-skewers/jegar-jegar-gusfandi-skewer.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "lamb liver",
+      "grilled liver",
+      "liver skewers",
+      "metal skewers",
+      "charcoal grilled",
+      "glowing charcoal",
+      "grilled offal"
+    ]
   },
   {
     "id": "jegar-jegar-gusfandi-plate",
@@ -18061,11 +18389,28 @@
     "category_fa": "جگرکی و کباب سیخی",
     "tags_fa": [
       "جگرکی",
-      "جگر گوسفندی"
+      "جگر گوسفندی",
+      "جگر کبابی",
+      "جگر خرد شده",
+      "گوجه کبابی",
+      "نان لواش",
+      "پیاز قرمز",
+      "ریحان تازه",
+      "بشقاب کباب"
     ],
     "file": "images/jigar-kebab-skewers/jegar-jegar-gusfandi-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "lamb liver",
+      "grilled liver pieces",
+      "chopped liver",
+      "grilled tomato",
+      "flatbread",
+      "red onion",
+      "fresh basil",
+      "kebab platter"
+    ]
   },
   {
     "id": "jegar-donbeh-skewer",
@@ -18073,11 +18418,27 @@
     "category_fa": "جگرکی و کباب سیخی",
     "tags_fa": [
       "جگرکی",
-      "دنبه"
+      "دنبه",
+      "دنبه گوسفندی",
+      "دنبه کبابی",
+      "دنبه سیخی",
+      "سیخ فلزی",
+      "کباب زغالی",
+      "تکه‌های دنبه",
+      "گریل روی زغال"
     ],
     "file": "images/jigar-kebab-skewers/jegar-donbeh-skewer.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "lamb tail fat",
+      "grilled tail fat",
+      "tail fat skewers",
+      "metal skewers",
+      "charcoal grilling",
+      "fat cubes",
+      "charcoal grill"
+    ]
   },
   {
     "id": "jegar-donbeh-plate",
@@ -18085,11 +18446,28 @@
     "category_fa": "جگرکی و کباب سیخی",
     "tags_fa": [
       "جگرکی",
-      "دنبه"
+      "دنبه",
+      "دنبه گوسفندی",
+      "دنبه کبابی",
+      "تکه‌های دنبه",
+      "گوجه کبابی",
+      "نان لواش",
+      "پیاز قرمز",
+      "ریحان تازه",
+      "بشقاب کباب"
     ],
     "file": "images/jigar-kebab-skewers/jegar-donbeh-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "lamb tail fat",
+      "grilled tail fat pieces",
+      "grilled tomato",
+      "flatbread",
+      "red onion",
+      "fresh basil",
+      "kebab platter"
+    ]
   },
   {
     "id": "jegar-del-donbeh-skewer",
@@ -18097,11 +18475,26 @@
     "category_fa": "جگرکی و کباب سیخی",
     "tags_fa": [
       "جگرکی",
-      "دل و دنبه"
+      "دل و دنبه",
+      "دل گوسفندی",
+      "دنبه گوسفندی",
+      "جگر و دنبه",
+      "سیخ کباب",
+      "کباب زغالی",
+      "گوشت احشایی گریل شده"
     ],
     "file": "images/jigar-kebab-skewers/jegar-del-donbeh-skewer.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "lamb heart and tail fat",
+      "lamb heart",
+      "lamb tail fat",
+      "heart and fat kebab",
+      "kebab skewers",
+      "charcoal grilled",
+      "grilled offal"
+    ]
   },
   {
     "id": "jegar-del-donbeh-plate",
@@ -18109,11 +18502,30 @@
     "category_fa": "جگرکی و کباب سیخی",
     "tags_fa": [
       "جگرکی",
-      "دل و دنبه"
+      "دل و دنبه",
+      "دل گوسفندی",
+      "دنبه گوسفندی",
+      "جگر و دنبه",
+      "گوجه کبابی",
+      "نان لواش",
+      "پیاز قرمز",
+      "ریحان تازه",
+      "بشقاب کباب"
     ],
     "file": "images/jigar-kebab-skewers/jegar-del-donbeh-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "lamb heart and tail fat",
+      "lamb heart",
+      "lamb tail fat",
+      "grilled offal",
+      "grilled tomato",
+      "flatbread",
+      "red onion",
+      "fresh basil",
+      "kebab platter"
+    ]
   },
   {
     "id": "jegar-jegar-pich-skewer",
@@ -18121,11 +18533,26 @@
     "category_fa": "جگرکی و کباب سیخی",
     "tags_fa": [
       "جگرکی",
-      "جگرپیچ"
+      "جگرپیچ",
+      "جگر گوسفندی",
+      "دنبه پیچیده دور جگر",
+      "جگر کبابی",
+      "سیخ کباب",
+      "کباب زغالی",
+      "لقمه جگرپیچ"
     ],
     "file": "images/jigar-kebab-skewers/jegar-jegar-pich-skewer.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "jegar pich",
+      "lamb liver wrapped in tail fat",
+      "liver and fat skewer",
+      "grilled liver",
+      "kebab skewer",
+      "charcoal grilled",
+      "wrapped liver kebab"
+    ]
   },
   {
     "id": "jegar-jegar-pich-plate",
