@@ -2878,11 +2878,27 @@
     "category_fa": "قهوه سرد و آیس",
     "tags_fa": [
       "قهوه سرد",
-      "کلد برو"
+      "کلد برو",
+      "قهوه کلد برو",
+      "قهوه دم‌سرد",
+      "قهوه سیاه سرد",
+      "یخ قالبی درشت",
+      "لیوان کوتاه شیشه‌ای",
+      "قطرات تعریق روی لیوان",
+      "نوشیدنی قهوه تیره"
     ],
     "file": "images/iced-coffee/cold-brew-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cold brew coffee",
+      "cold-steeped coffee",
+      "black iced coffee",
+      "large ice cubes",
+      "short clear glass",
+      "glass condensation",
+      "dark coffee drink"
+    ]
   },
   {
     "id": "cafe-glace-glass",
@@ -2891,11 +2907,27 @@
     "tags_fa": [
       "قهوه",
       "بستنی",
-      "گلاسه"
+      "گلاسه",
+      "کافه گلاسه",
+      "قهوه و بستنی",
+      "بستنی وانیلی اسکوپی",
+      "خامه فرم‌گرفته",
+      "قهوه سرد",
+      "جام پایه‌دار",
+      "سرو دسر نوشیدنی"
     ],
     "file": "images/iced-coffee/cafe-glace-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cafe glace",
+      "coffee with ice cream",
+      "scoop of vanilla ice cream",
+      "whipped cream",
+      "chilled coffee",
+      "stemmed dessert glass",
+      "coffee dessert drink"
+    ]
   },
   {
     "id": "shake-strawberry-glass",
@@ -2929,11 +2961,28 @@
     "tags_fa": [
       "شیک",
       "میلک‌شیک",
-      "قهوه"
+      "قهوه",
+      "شیک قهوه",
+      "میلک‌شیک قهوه",
+      "قهوه مخلوط‌شده",
+      "خامه فرم‌گرفته",
+      "سس شکلات",
+      "خرده شکلات",
+      "دانه قهوه تزئینی",
+      "لیوان بلند پایه‌دار"
     ],
     "file": "images/shakes-smoothies-frappe/shake-coffee-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "coffee milkshake",
+      "blended coffee shake",
+      "whipped cream",
+      "chocolate sauce",
+      "chocolate crumbs",
+      "coffee bean garnish",
+      "tall footed glass"
+    ]
   },
   {
     "id": "shake-nutella-glass",
@@ -2942,11 +2991,29 @@
     "tags_fa": [
       "شیک",
       "میلک‌شیک",
-      "نوتلا"
+      "نوتلا",
+      "شیک نوتلا",
+      "میلک‌شیک شکلات فندقی",
+      "شکلات فندقی",
+      "خامه فرم‌گرفته",
+      "سس شکلات",
+      "فندق خردشده",
+      "خرده مغز فندق",
+      "لیوان بلند"
     ],
     "file": "images/shakes-smoothies-frappe/shake-nutella-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Nutella milkshake",
+      "chocolate hazelnut shake",
+      "chocolate hazelnut spread",
+      "whipped cream",
+      "chocolate drizzle",
+      "chopped hazelnuts",
+      "hazelnut pieces",
+      "tall glass"
+    ]
   },
   {
     "id": "shake-oreo-glass",
@@ -2955,11 +3022,27 @@
     "tags_fa": [
       "شیک",
       "میلک‌شیک",
-      "اورئو"
+      "اورئو",
+      "شیک اورئو",
+      "میلک‌شیک بیسکویتی",
+      "بیسکویت اورئو",
+      "بیسکویت خردشده",
+      "خامه فرم‌گرفته",
+      "بیسکویت کامل تزئینی",
+      "لیوان بلند شیشه‌ای"
     ],
     "file": "images/shakes-smoothies-frappe/shake-oreo-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Oreo milkshake",
+      "cookie milkshake",
+      "Oreo cookies",
+      "crushed cookie pieces",
+      "whipped cream",
+      "whole Oreo garnish",
+      "tall clear glass"
+    ]
   },
   {
     "id": "shake-pistachio-glass",
@@ -2968,11 +3051,27 @@
     "tags_fa": [
       "شیک",
       "میلک‌شیک",
-      "پسته"
+      "پسته",
+      "شیک پسته",
+      "میلک‌شیک پسته",
+      "نوشیدنی سبز پسته‌ای",
+      "خامه فرم‌گرفته",
+      "پسته خردشده",
+      "خرده پسته روی خامه",
+      "لیوان بلند پایه‌دار"
     ],
     "file": "images/shakes-smoothies-frappe/shake-pistachio-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pistachio milkshake",
+      "pistachio shake",
+      "pale green pistachio drink",
+      "whipped cream",
+      "chopped pistachios",
+      "pistachio topping",
+      "tall footed glass"
+    ]
   },
   {
     "id": "shake-banana-glass",
@@ -2981,11 +3080,27 @@
     "tags_fa": [
       "شیک",
       "میلک‌شیک",
-      "موز"
+      "موز",
+      "شیک موز",
+      "میلک‌شیک موز",
+      "نوشیدنی شیری موز",
+      "خامه فرم‌گرفته",
+      "برش موز",
+      "لیوان پایه‌دار بلند",
+      "بافت یکدست و غلیظ"
     ],
     "file": "images/shakes-smoothies-frappe/shake-banana-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "banana milkshake",
+      "banana shake",
+      "creamy banana drink",
+      "whipped cream",
+      "banana slice garnish",
+      "tall footed glass",
+      "smooth thick texture"
+    ]
   },
   {
     "id": "smoothie-mango-glass",
@@ -2993,11 +3108,27 @@
     "category_fa": "شیک، اسموتی و فراپه",
     "tags_fa": [
       "اسموتی",
-      "انبه"
+      "انبه",
+      "اسموتی انبه",
+      "نوشیدنی غلیظ انبه",
+      "پوره انبه",
+      "مکعب‌های انبه تازه",
+      "تزئین انبه روی لیوان",
+      "لیوان بلند شیشه‌ای",
+      "رنگ زرد نارنجی"
     ],
     "file": "images/shakes-smoothies-frappe/smoothie-mango-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mango smoothie",
+      "thick mango drink",
+      "mango puree",
+      "fresh mango cubes",
+      "mango topping on glass",
+      "tall clear glass",
+      "yellow-orange drink"
+    ]
   },
   {
     "id": "mocktail-red-mojito-glass",
