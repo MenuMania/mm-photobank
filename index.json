@@ -8751,11 +8751,33 @@
     "tags_fa": [
       "قهوه",
       "زعفران",
-      "لاته"
+      "لاته",
+      "لاته زعفرانی",
+      "قهوه زعفرانی",
+      "قهوه با شیر",
+      "فوم شیر",
+      "زعفران رشته‌ای",
+      "رشته زعفران روی نوشیدنی",
+      "فنجان سرامیکی",
+      "نعلبکی",
+      "نوشیدنی گرم",
+      "قهوه طعم‌دار"
     ],
     "file": "images/hot-coffee/coffee-saffron-latte-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "saffron latte",
+      "saffron coffee",
+      "milk coffee",
+      "milk foam",
+      "saffron threads",
+      "saffron garnish",
+      "ceramic cup",
+      "saucer",
+      "hot beverage",
+      "flavored latte"
+    ]
   },
   {
     "id": "coffee-pistachio-latte-cup",
@@ -8764,11 +8786,31 @@
     "tags_fa": [
       "قهوه",
       "پسته",
-      "لاته"
+      "لاته",
+      "لاته پسته",
+      "قهوه پسته‌ای",
+      "قهوه شیری",
+      "فوم سبزرنگ",
+      "پسته خردشده",
+      "خلال و مغز پسته",
+      "فنجان سرامیکی",
+      "نوشیدنی گرم",
+      "قهوه طعم‌دار"
     ],
     "file": "images/hot-coffee/coffee-pistachio-latte-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pistachio latte",
+      "pistachio coffee",
+      "milky coffee",
+      "green milk foam",
+      "chopped pistachios",
+      "pistachio garnish",
+      "ceramic mug",
+      "hot beverage",
+      "flavored latte"
+    ]
   },
   {
     "id": "brew-v60-served",
@@ -8777,11 +8819,33 @@
     "tags_fa": [
       "قهوه",
       "دمی",
-      "V60"
+      "V60",
+      "قهوه دمی",
+      "قهوه V60",
+      "دم‌آوری پوراور",
+      "فیلتر قهوه",
+      "دریپر مخروطی",
+      "سرور شیشه‌ای",
+      "قهوه سیاه",
+      "ماگ سرامیکی",
+      "سرو قهوه تخصصی",
+      "قهوه فیلتری"
     ],
     "file": "images/brewed-specialty-coffee/brew-v60-served.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "brewed coffee",
+      "V60 coffee",
+      "pour-over brewing",
+      "coffee filter",
+      "cone dripper",
+      "glass coffee server",
+      "black coffee",
+      "ceramic mug",
+      "specialty coffee service",
+      "filter coffee"
+    ]
   },
   {
     "id": "brew-chemex-pot",
@@ -8790,11 +8854,33 @@
     "tags_fa": [
       "قهوه",
       "دمی",
-      "کمکس"
+      "کمکس",
+      "قهوه کمکس",
+      "دم‌آوری کمکس",
+      "قهوه دمی",
+      "قهوه پوراور",
+      "کمکس شیشه‌ای",
+      "یقه چوبی",
+      "فیلتر کاغذی",
+      "قهوه سیاه",
+      "دم‌آوری دستی",
+      "قهوه تخصصی"
     ],
     "file": "images/brewed-specialty-coffee/brew-chemex-pot.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Chemex coffee",
+      "Chemex brewing",
+      "brewed coffee",
+      "pour-over coffee",
+      "glass Chemex brewer",
+      "wooden collar",
+      "paper coffee filter",
+      "black coffee",
+      "manual brewing",
+      "specialty coffee"
+    ]
   },
   {
     "id": "brew-french-press-double",
@@ -8802,11 +8888,32 @@
     "category_fa": "قهوه دمی و تخصصی",
     "tags_fa": [
       "قهوه",
-      "فرنچ پرس"
+      "فرنچ پرس",
+      "قهوه فرنچ‌پرس",
+      "قهوه دمی",
+      "قهوه غوطه‌وری",
+      "قهوه سیاه",
+      "قهوه‌ساز پیستونی",
+      "مخزن شیشه‌ای",
+      "صافی فلزی",
+      "دو فنجان قهوه",
+      "سرو دونفره"
     ],
     "file": "images/brewed-specialty-coffee/brew-french-press-double.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "French press coffee",
+      "French press",
+      "brewed coffee",
+      "immersion brewing",
+      "black coffee",
+      "plunger coffee maker",
+      "glass carafe",
+      "metal filter",
+      "two cups of coffee",
+      "two-person serving"
+    ]
   },
   {
     "id": "brew-moka-pot",
@@ -8814,11 +8921,32 @@
     "category_fa": "قهوه دمی و تخصصی",
     "tags_fa": [
       "قهوه",
-      "موکاپات"
+      "موکاپات",
+      "قهوه موکاپات",
+      "قهوه‌ساز روگازی",
+      "قهوه دمی",
+      "قهوه غلیظ",
+      "قهوه سیاه",
+      "قهوه در فنجان",
+      "قوری آلومینیومی",
+      "سرو قهوه",
+      "دم‌آوری خانگی"
     ],
     "file": "images/brewed-specialty-coffee/brew-moka-pot.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Moka pot coffee",
+      "Moka pot",
+      "stovetop coffee maker",
+      "brewed coffee",
+      "strong coffee",
+      "black coffee",
+      "coffee in cup",
+      "aluminum coffee maker",
+      "coffee serving",
+      "home brewing"
+    ]
   },
   {
     "id": "brew-filter-mug",
@@ -8826,11 +8954,31 @@
     "category_fa": "قهوه دمی و تخصصی",
     "tags_fa": [
       "قهوه",
-      "فیلتر"
+      "فیلتر",
+      "قهوه فیلتری",
+      "قهوه دمی",
+      "قهوه سیاه",
+      "ماگ سرامیکی",
+      "سرور شیشه‌ای",
+      "قهوه‌ساز فیلتری",
+      "دم‌آوری دستی",
+      "قهوه بدون شیر",
+      "نوشیدنی گرم"
     ],
     "file": "images/brewed-specialty-coffee/brew-filter-mug.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "filter coffee",
+      "brewed coffee",
+      "black coffee",
+      "ceramic mug",
+      "glass server",
+      "coffee filter brewer",
+      "manual brewing",
+      "coffee without milk",
+      "hot beverage"
+    ]
   },
   {
     "id": "brew-beans-bag",
@@ -8839,11 +8987,31 @@
     "tags_fa": [
       "قهوه",
       "دانه",
-      "بسته"
+      "بسته",
+      "دانه قهوه",
+      "دانه قهوه برشته",
+      "قهوه رُست‌شده",
+      "دانه قهوه کامل",
+      "پاکت کاغذی قهوه",
+      "کیسه قهوه باز",
+      "دانه‌های قهوه ریخته‌شده",
+      "قهوه تازه",
+      "مواد اولیه قهوه"
     ],
     "file": "images/brewed-specialty-coffee/brew-beans-bag.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "coffee beans",
+      "roasted coffee beans",
+      "whole coffee beans",
+      "coffee roast",
+      "open paper coffee bag",
+      "coffee bean pouch",
+      "spilled coffee beans",
+      "fresh coffee",
+      "coffee ingredient"
+    ]
   },
   {
     "id": "tea-black-teapot-4",
