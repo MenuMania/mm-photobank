@@ -13450,11 +13450,29 @@
     "tags_fa": [
       "شیرینی",
       "قنادی",
-      "کلوچه"
+      "کلوچه",
+      "کلوچه فومن",
+      "کلوچه سنتی",
+      "شیرینی محلی گیلان",
+      "بیسکویت گرد",
+      "طرح گل‌دار روی شیرینی",
+      "بافت ترد",
+      "شیرینی قهوه‌ای طلایی",
+      "شیرینی سنتی ایرانی"
     ],
     "file": "images/iranian-sweets-desserts/pastry-koloocheh-fuman.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Fuman kolucheh",
+      "traditional Iranian cookie",
+      "Gilan local pastry",
+      "round cookies",
+      "floral stamped pattern",
+      "crisp texture",
+      "golden brown pastry",
+      "Persian traditional sweet"
+    ]
   },
   {
     "id": "pastry-nan-berenji-plate",
@@ -13463,11 +13481,28 @@
     "tags_fa": [
       "شیرینی",
       "قنادی",
-      "نان برنجی"
+      "نان برنجی",
+      "شیرینی برنجی",
+      "شیرینی سنتی کرمانشاه",
+      "شیرینی گرد",
+      "پودر قند",
+      "مغز پسته",
+      "شیرینی روشن",
+      "شیرینی خشک ایرانی"
     ],
     "file": "images/iranian-sweets-desserts/pastry-nan-berenji-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Nan berenji",
+      "Persian rice cookies",
+      "Kermanshah traditional pastry",
+      "round cookies",
+      "powdered sugar",
+      "pistachio garnish",
+      "pale cookies",
+      "Iranian dry sweets"
+    ]
   },
   {
     "id": "pastry-nan-nokhodchi-plate",
@@ -13476,11 +13511,28 @@
     "tags_fa": [
       "شیرینی",
       "قنادی",
-      "نان نخودچی"
+      "نان نخودچی",
+      "شیرینی نخودچی",
+      "شیرینی آرد نخودچی",
+      "شیرینی حلقه‌ای",
+      "شیرینی سنتی ایرانی",
+      "بافت لطیف",
+      "شیرینی خشک",
+      "شیرینی قنادی"
     ],
     "file": "images/iranian-sweets-desserts/pastry-nan-nokhodchi-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Nan nokhodchi",
+      "chickpea flour cookies",
+      "Persian chickpea cookies",
+      "ring-shaped cookies",
+      "traditional Iranian sweets",
+      "delicate crumb",
+      "dry pastry",
+      "Iranian bakery cookies"
+    ]
   },
   {
     "id": "pastry-ghotab-plate",
@@ -13489,11 +13541,28 @@
     "tags_fa": [
       "شیرینی",
       "قنادی",
-      "قطاب"
+      "قطاب",
+      "شیرینی یزدی",
+      "شیرینی مغزدار",
+      "خمیر سرخ‌شده",
+      "پودر قند",
+      "شیرینی هلالی",
+      "شیرینی سنتی ایرانی",
+      "بافت ترد"
     ],
     "file": "images/iranian-sweets-desserts/pastry-ghotab-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Qottab",
+      "Yazdi pastry",
+      "filled pastry",
+      "fried dough",
+      "powdered sugar",
+      "crescent pastries",
+      "traditional Iranian sweet",
+      "crisp pastry"
+    ]
   },
   {
     "id": "pastry-baklava-plate-tea",
@@ -13502,11 +13571,28 @@
     "tags_fa": [
       "شیرینی",
       "قنادی",
-      "باقلوا"
+      "باقلوا",
+      "باقلوا مغزدار",
+      "خمیر هزارلا",
+      "شربت شیرین",
+      "پسته خردشده",
+      "چای ایرانی",
+      "استکان چای",
+      "شیرینی لایه‌ای"
     ],
     "file": "images/iranian-sweets-desserts/pastry-baklava-plate-tea.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Baklava",
+      "nut-filled pastry",
+      "filo pastry layers",
+      "sweet syrup",
+      "chopped pistachios",
+      "Persian tea",
+      "glass of tea",
+      "layered pastry"
+    ]
   },
   {
     "id": "pastry-zoolbia-bamieh-bamieh",
@@ -13515,11 +13601,29 @@
     "tags_fa": [
       "شیرینی",
       "قنادی",
-      "زولبیا و بامیه"
+      "زولبیا و بامیه",
+      "زولبیا",
+      "بامیه",
+      "شیرینی ماه رمضان",
+      "شیرینی شربتی",
+      "خمیر سرخ‌شده",
+      "زولبیای حلقه‌ای",
+      "بامیه شیاردار",
+      "شیرینی ایرانی"
     ],
     "file": "images/iranian-sweets-desserts/pastry-zoolbia-bamieh-bamieh.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Zoolbia",
+      "bamieh",
+      "Ramadan sweets",
+      "syrup-soaked pastries",
+      "fried dough",
+      "spiral fritters",
+      "ridged dough fritters",
+      "Iranian sweets"
+    ]
   },
   {
     "id": "pastry-gaz-plate",
@@ -13528,11 +13632,29 @@
     "tags_fa": [
       "شیرینی",
       "قنادی",
-      "گز"
+      "گز",
+      "گز اصفهان",
+      "گز پسته‌ای",
+      "شیرینی گز",
+      "مغز پسته",
+      "مغز بادام",
+      "شیرینی نرم و کشسان",
+      "پودر قند",
+      "شیرینی سنتی ایرانی"
     ],
     "file": "images/iranian-sweets-desserts/pastry-gaz-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Gaz candy",
+      "Isfahan gaz",
+      "pistachio nougat",
+      "pistachios",
+      "almonds",
+      "soft chewy confection",
+      "powdered sugar",
+      "traditional Iranian sweet"
+    ]
   },
   {
     "id": "pastry-sohan-plate",
@@ -13541,11 +13663,28 @@
     "tags_fa": [
       "شیرینی",
       "قنادی",
-      "سوهان"
+      "سوهان",
+      "سوهان عسلی",
+      "شیرینی کره‌ای",
+      "پرک بادام",
+      "زعفران",
+      "بافت ترد",
+      "شیرینی سنتی قم",
+      "سوهان لقمه‌ای"
     ],
     "file": "images/iranian-sweets-desserts/pastry-sohan-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Sohan",
+      "Persian brittle",
+      "buttery confection",
+      "sliced almonds",
+      "saffron",
+      "crisp texture",
+      "Qom traditional sweet",
+      "Iranian saffron brittle"
+    ]
   },
   {
     "id": "pastry-shirini-keshmeshi-plate",
@@ -13554,11 +13693,28 @@
     "tags_fa": [
       "شیرینی",
       "قنادی",
-      "شیرینی کشمشی"
+      "شیرینی کشمشی",
+      "بیسکویت کشمشی",
+      "کشمش سیاه",
+      "شیرینی نرم",
+      "شیرینی خانگی",
+      "شیرینی خشک",
+      "شیرینی ایرانی",
+      "بافت لطیف"
     ],
     "file": "images/iranian-sweets-desserts/pastry-shirini-keshmeshi-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Raisin cookies",
+      "Persian raisin biscuits",
+      "dark raisins",
+      "soft cookies",
+      "homemade cookies",
+      "dry pastry",
+      "Iranian sweets",
+      "tender crumb"
+    ]
   },
   {
     "id": "pastry-shirini-gerdui-plate",
@@ -13567,11 +13723,28 @@
     "tags_fa": [
       "شیرینی",
       "قنادی",
-      "شیرینی گردویی"
+      "شیرینی گردویی",
+      "بیسکویت گردویی",
+      "مغز گردو",
+      "گردوی نصفه روی شیرینی",
+      "شیرینی گرد",
+      "بافت نرم",
+      "شیرینی خشک",
+      "شیرینی قنادی"
     ],
     "file": "images/iranian-sweets-desserts/pastry-shirini-gerdui-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Walnut cookies",
+      "walnut biscuits",
+      "walnut halves",
+      "walnut topping",
+      "round cookies",
+      "soft crumb",
+      "dry pastry",
+      "Iranian bakery sweets"
+    ]
   },
   {
     "id": "pastry-cake-birthday-slice",
@@ -13580,11 +13753,29 @@
     "tags_fa": [
       "شیرینی",
       "قنادی",
-      "کیک تولد"
+      "کیک تولد",
+      "برش کیک تولد",
+      "کیک وانیلی",
+      "کیک لایه‌ای",
+      "خامه صورتی",
+      "خامه سفید",
+      "ترافل رنگی",
+      "کیک اسفنجی",
+      "کیک جشن"
     ],
     "file": "images/iranian-sweets-desserts/pastry-cake-birthday-slice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "birthday cake slice",
+      "vanilla cake",
+      "layer cake",
+      "pink frosting",
+      "white whipped cream",
+      "rainbow sprinkles",
+      "sponge cake",
+      "celebration cake"
+    ]
   },
   {
     "id": "pdessert-sholeh-zard-cup",
@@ -13592,11 +13783,27 @@
     "category_fa": "شیرینی و دسر ایرانی",
     "tags_fa": [
       "دسر ایرانی",
-      "شله زرد"
+      "شله زرد",
+      "دسر برنجی زعفرانی",
+      "خلال بادام",
+      "پسته",
+      "دارچین",
+      "بافت غلیظ",
+      "دسر سنتی"
     ],
     "file": "images/iranian-sweets-desserts/pdessert-sholeh-zard-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Sholeh zard",
+      "Persian saffron rice pudding",
+      "Iranian dessert",
+      "slivered almonds",
+      "pistachios",
+      "cinnamon",
+      "thick pudding",
+      "traditional dessert"
+    ]
   },
   {
     "id": "pdessert-shir-berenj-bowl",
@@ -13604,11 +13811,28 @@
     "category_fa": "شیرینی و دسر ایرانی",
     "tags_fa": [
       "دسر ایرانی",
-      "شیربرنج"
+      "شیربرنج",
+      "فرنی برنجی",
+      "دسر شیری",
+      "برنج پخته",
+      "دارچین",
+      "بافت خامه‌ای",
+      "دسر سنتی ایرانی",
+      "پیاله شیربرنج"
     ],
     "file": "images/iranian-sweets-desserts/pdessert-shir-berenj-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Shir berenj",
+      "Persian rice pudding",
+      "milk dessert",
+      "cooked rice",
+      "cinnamon",
+      "creamy texture",
+      "traditional Iranian dessert",
+      "rice pudding bowl"
+    ]
   },
   {
     "id": "pdessert-ferni-bowl",
@@ -13616,11 +13840,28 @@
     "category_fa": "شیرینی و دسر ایرانی",
     "tags_fa": [
       "دسر ایرانی",
-      "فرنی"
+      "فرنی",
+      "دسر شیری",
+      "پودینگ ایرانی",
+      "گلاب",
+      "گلبرگ گل محمدی",
+      "خلال بادام",
+      "بافت لطیف",
+      "دسر سنتی"
     ],
     "file": "images/iranian-sweets-desserts/pdessert-ferni-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Ferni",
+      "Persian milk pudding",
+      "Iranian pudding",
+      "rosewater dessert",
+      "dried rose petals",
+      "almond slivers",
+      "silky texture",
+      "traditional dessert"
+    ]
   },
   {
     "id": "pdessert-sarshir-plate",
@@ -13628,11 +13869,29 @@
     "category_fa": "شیرینی و دسر ایرانی",
     "tags_fa": [
       "دسر ایرانی",
-      "سرشیر و عسل"
+      "سرشیر و عسل",
+      "سرشیر",
+      "عسل طبیعی",
+      "خامه غلیظ",
+      "صبحانه سنتی",
+      "لبنیات محلی",
+      "عسل روان",
+      "بافت خامه‌ای",
+      "سرو در بشقاب"
     ],
     "file": "images/iranian-sweets-desserts/pdessert-sarshir-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Sarshir",
+      "clotted cream",
+      "honey",
+      "traditional breakfast",
+      "local dairy",
+      "drizzled honey",
+      "creamy texture",
+      "plated breakfast"
+    ]
   },
   {
     "id": "bf-iranian-butter-jam",
@@ -13640,11 +13899,29 @@
     "category_fa": "صبحانه",
     "tags_fa": [
       "صبحانه",
-      "ایرانی"
+      "ایرانی",
+      "صبحانه ایرانی",
+      "نان سنتی",
+      "کره",
+      "مربا",
+      "مربای قرمز",
+      "نان تخت",
+      "صبحانه ساده",
+      "سرو در بشقاب"
     ],
     "file": "images/breakfast/bf-iranian-butter-jam.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian breakfast",
+      "traditional bread",
+      "butter",
+      "jam",
+      "red fruit jam",
+      "flatbread",
+      "simple breakfast",
+      "plated breakfast"
+    ]
   },
   {
     "id": "bf-iranian-family",
@@ -13652,11 +13929,29 @@
     "category_fa": "صبحانه",
     "tags_fa": [
       "صبحانه",
-      "ایرانی"
+      "ایرانی",
+      "صبحانه ایرانی",
+      "نان سنتی",
+      "پنیر سفید",
+      "گردو",
+      "خیار",
+      "گوجه‌فرنگی",
+      "مربا",
+      "چای ایرانی"
     ],
     "file": "images/breakfast/bf-iranian-family.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian breakfast",
+      "traditional flatbread",
+      "white cheese",
+      "walnuts",
+      "cucumber",
+      "tomatoes",
+      "jam",
+      "Persian tea"
+    ]
   },
   {
     "id": "bf-iranian-tahini",
@@ -13664,11 +13959,29 @@
     "category_fa": "صبحانه",
     "tags_fa": [
       "صبحانه",
-      "ایرانی"
+      "ایرانی",
+      "صبحانه ایرانی",
+      "ارده",
+      "شیره",
+      "نان سنتی",
+      "نان تخت",
+      "پنیر سفید",
+      "گردو",
+      "صبحانه سنتی"
     ],
     "file": "images/breakfast/bf-iranian-tahini.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian breakfast",
+      "tahini",
+      "grape molasses",
+      "traditional flatbread",
+      "Iranian bread",
+      "white cheese",
+      "walnuts",
+      "traditional breakfast"
+    ]
   },
   {
     "id": "bf-iranian-cream",
@@ -13676,11 +13989,29 @@
     "category_fa": "صبحانه",
     "tags_fa": [
       "صبحانه",
-      "ایرانی"
+      "ایرانی",
+      "صبحانه ایرانی",
+      "خامه",
+      "عسل",
+      "نان سنتی",
+      "نان تخت",
+      "عسل‌خوری",
+      "قاشق عسل",
+      "صبحانه محلی"
     ],
     "file": "images/breakfast/bf-iranian-cream.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian breakfast",
+      "cream",
+      "honey",
+      "traditional flatbread",
+      "Iranian bread",
+      "honey bowl",
+      "honey dipper",
+      "local breakfast"
+    ]
   },
   {
     "id": "bf-omelette-bread",
@@ -13689,11 +14020,28 @@
     "tags_fa": [
       "املت",
       "گوجه",
-      "تخم‌مرغ"
+      "تخم‌مرغ",
+      "املت گوجه‌فرنگی",
+      "گوجه‌فرنگی پخته",
+      "نان سنگک",
+      "نان ایرانی",
+      "صبحانه گرم",
+      "املت ایرانی",
+      "سبزی خردشده"
     ],
     "file": "images/breakfast/bf-omelette-bread.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian tomato omelette",
+      "eggs",
+      "cooked tomatoes",
+      "Sangak bread",
+      "Iranian flatbread",
+      "hot breakfast",
+      "Iranian omelet",
+      "chopped herbs"
+    ]
   },
   {
     "id": "bf-omelette-sausage",
@@ -13702,11 +14050,28 @@
     "tags_fa": [
       "املت",
       "گوجه",
-      "تخم‌مرغ"
+      "تخم‌مرغ",
+      "املت سوسیس",
+      "سوسیس حلقه‌ای",
+      "گوجه‌فرنگی",
+      "نان",
+      "جعفری خردشده",
+      "صبحانه گرم",
+      "املت ایرانی"
     ],
     "file": "images/breakfast/bf-omelette-sausage.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "sausage omelette",
+      "eggs",
+      "sliced sausage",
+      "tomatoes",
+      "bread",
+      "chopped parsley",
+      "hot breakfast",
+      "Persian omelet"
+    ]
   },
   {
     "id": "bf-egg-nimroo-tomato",
@@ -13714,11 +14079,29 @@
     "category_fa": "صبحانه",
     "tags_fa": [
       "تخم‌مرغ",
-      "صبحانه"
+      "صبحانه",
+      "نیمرو",
+      "تخم‌مرغ نیمرو",
+      "گوجه‌فرنگی",
+      "زرده عسلی",
+      "فلفل سیاه",
+      "صبحانه ایرانی",
+      "تخم‌مرغ سرخ‌شده",
+      "املت گوجه‌ای"
     ],
     "file": "images/breakfast/bf-egg-nimroo-tomato.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fried eggs",
+      "sunny side up eggs",
+      "tomatoes",
+      "runny egg yolks",
+      "black pepper",
+      "Persian breakfast",
+      "pan-fried eggs",
+      "eggs with tomato"
+    ]
   },
   {
     "id": "bf-egg-boiled",
@@ -13726,11 +14109,29 @@
     "category_fa": "صبحانه",
     "tags_fa": [
       "تخم‌مرغ",
-      "صبحانه"
+      "صبحانه",
+      "تخم‌مرغ آب‌پز",
+      "تخم‌مرغ پخته",
+      "تخم‌مرغ برش‌خورده",
+      "زرده سفت",
+      "نان تخت",
+      "فلفل سیاه",
+      "صبحانه ساده",
+      "صبحانه پروتئینی"
     ],
     "file": "images/breakfast/bf-egg-boiled.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "boiled eggs",
+      "hard-boiled eggs",
+      "sliced eggs",
+      "firm yolks",
+      "flatbread",
+      "black pepper",
+      "simple breakfast",
+      "protein breakfast"
+    ]
   },
   {
     "id": "bf-egg-scrambled",
@@ -13738,11 +14139,29 @@
     "category_fa": "صبحانه",
     "tags_fa": [
       "تخم‌مرغ",
-      "صبحانه"
+      "صبحانه",
+      "تخم‌مرغ هم‌زده",
+      "اسکرامبل اگ",
+      "تخم‌مرغ نرم",
+      "نان تست",
+      "نان برشته",
+      "صبحانه گرم",
+      "جعفری خردشده",
+      "بافت خامه‌ای"
     ],
     "file": "images/breakfast/bf-egg-scrambled.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "scrambled eggs",
+      "soft scrambled eggs",
+      "eggs",
+      "toast",
+      "toasted bread",
+      "hot breakfast",
+      "chopped parsley",
+      "creamy texture"
+    ]
   },
   {
     "id": "bf-western-light",
