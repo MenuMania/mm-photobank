@@ -2118,11 +2118,29 @@
     "tags_fa": [
       "نان سیر",
       "اسنک",
-      "نان"
+      "نان",
+      "برش‌های نان سیر",
+      "نان تست ضخیم",
+      "کره سیر",
+      "سیر خردشده",
+      "جعفری تازه",
+      "لبه برشته",
+      "نان برشته",
+      "سرو در بشقاب"
     ],
     "file": "images/snacks/snack-garlic-bread.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "garlic bread slices",
+      "thick bread slices",
+      "garlic butter",
+      "chopped garlic",
+      "fresh parsley",
+      "browned edges",
+      "toasted bread",
+      "plated appetizer"
+    ]
   },
   {
     "id": "snack-mexican-corn",
@@ -2131,11 +2149,31 @@
     "tags_fa": [
       "ذرت",
       "مکزیکی",
-      "اسنک"
+      "اسنک",
+      "ذرت مکزیکی",
+      "دانه‌های ذرت",
+      "ذرت پخته",
+      "پنیر سفید خردشده",
+      "پنیر کوتیخا",
+      "پودر فلفل قرمز",
+      "گشنیز خردشده",
+      "قاچ لیموترش",
+      "کاسه سرو"
     ],
     "file": "images/snacks/snack-mexican-corn.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Mexican street corn",
+      "corn kernels",
+      "cooked corn",
+      "crumbled white cheese",
+      "cotija cheese",
+      "chili powder",
+      "chopped cilantro",
+      "lime wedge",
+      "serving bowl"
+    ]
   },
   {
     "id": "snack-hummus-plate",
@@ -2144,11 +2182,30 @@
     "tags_fa": [
       "حمص",
       "مزه",
-      "اسنک"
+      "اسنک",
+      "دیپ نخود",
+      "نخود پوره‌شده",
+      "روغن زیتون",
+      "پاپریکا",
+      "نان پیتا",
+      "نان پیتای مثلثی",
+      "کاسه سرامیکی",
+      "مزه خاورمیانه‌ای"
     ],
     "file": "images/snacks/snack-hummus-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "hummus",
+      "chickpea dip",
+      "blended chickpeas",
+      "olive oil",
+      "paprika",
+      "pita bread",
+      "triangular pita wedges",
+      "ceramic bowl",
+      "Middle Eastern mezze"
+    ]
   },
   {
     "id": "snack-nachos",
@@ -2157,11 +2214,32 @@
     "tags_fa": [
       "ناچو",
       "پنیر",
-      "اسنک"
+      "اسنک",
+      "چیپس ترتیلا",
+      "پنیر ذوب‌شده",
+      "پنیر چدار",
+      "گوجه خردشده",
+      "هالوپینو حلقه‌ای",
+      "لوبیای سیاه",
+      "ذرت",
+      "گشنیز خردشده",
+      "بشقاب ناچو"
     ],
     "file": "images/snacks/snack-nachos.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "nachos",
+      "tortilla chips",
+      "melted cheese",
+      "cheddar cheese",
+      "diced tomato",
+      "sliced jalapenos",
+      "black beans",
+      "corn kernels",
+      "chopped cilantro",
+      "loaded nachos plate"
+    ]
   },
   {
     "id": "snack-spring-rolls",
@@ -2170,11 +2248,29 @@
     "tags_fa": [
       "اسپرینگ رول",
       "اسنک",
-      "سرخ‌کرده"
+      "سرخ‌کرده",
+      "اسپرینگ رول سرخ‌شده",
+      "رول بهاری",
+      "خمیر ترد",
+      "روکش طلایی",
+      "رول‌های لقمه‌ای",
+      "سس دیپ",
+      "سس قرمز",
+      "سرو در بشقاب"
     ],
     "file": "images/snacks/snack-spring-rolls.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fried spring rolls",
+      "spring rolls",
+      "crispy wrapper",
+      "golden-brown exterior",
+      "rolled finger food",
+      "dipping sauce",
+      "red dipping sauce",
+      "plated appetizer"
+    ]
   },
   {
     "id": "coffee-latte-art-tulip",
@@ -2183,11 +2279,28 @@
     "tags_fa": [
       "قهوه",
       "لاته",
-      "شیر"
+      "شیر",
+      "قهوه اسپرسو و شیر",
+      "فوم شیر",
+      "لاته آرت",
+      "طرح لاله",
+      "طرح برگ لاته آرت",
+      "فنجان سرامیکی دسته‌دار",
+      "فنجان کرم‌رنگ"
     ],
     "file": "images/hot-coffee/coffee-latte-art-tulip.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "latte",
+      "espresso and milk",
+      "milk foam",
+      "latte art",
+      "tulip latte art",
+      "rosetta leaf pattern",
+      "handled ceramic cup",
+      "cream-colored cup"
+    ]
   },
   {
     "id": "coffee-cappuccino-cocoa",
@@ -2196,11 +2309,28 @@
     "tags_fa": [
       "قهوه",
       "کاپوچینو",
-      "فوم"
+      "فوم",
+      "قهوه اسپرسو",
+      "فوم غلیظ شیر",
+      "کف شیر",
+      "پودر کاکائو روی فوم",
+      "فنجان سرامیکی",
+      "فنجان دسته‌دار",
+      "نوشیدنی گرم"
     ],
     "file": "images/hot-coffee/coffee-cappuccino-cocoa.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cappuccino",
+      "espresso coffee",
+      "thick milk foam",
+      "milk froth",
+      "cocoa powder dusting",
+      "ceramic cup",
+      "handled cup",
+      "hot coffee drink"
+    ]
   },
   {
     "id": "coffee-caramel-macchiato-glass",
@@ -2208,11 +2338,32 @@
     "category_fa": "قهوه گرم",
     "tags_fa": [
       "قهوه",
-      "کارامل"
+      "کارامل",
+      "کارامل ماکیاتو سرد",
+      "قهوه سرد",
+      "آیس کافی",
+      "یخ قالبی",
+      "لایه شیر و قهوه",
+      "فوم شیر",
+      "سس کارامل",
+      "رگه‌های کارامل",
+      "لیوان شیشه‌ای بدون دسته",
+      "نوشیدنی لایه‌ای"
     ],
     "file": "images/hot-coffee/coffee-caramel-macchiato-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "iced caramel macchiato",
+      "iced coffee",
+      "ice cubes",
+      "layered milk and coffee",
+      "milk foam",
+      "caramel sauce",
+      "caramel drizzle",
+      "stemless glass",
+      "layered coffee drink"
+    ]
   },
   {
     "id": "coffee-turkish-cezve",
