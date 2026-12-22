@@ -24605,7 +24605,15 @@
     ],
     "file": "images/iranian-sweets-desserts/pdessert-masghati-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian masghati",
+      "Iranian starch jelly sweets",
+      "colored jelly cubes",
+      "pistachio garnish",
+      "sesame seed topping",
+      "traditional Persian confection"
+    ]
   },
   {
     "id": "pdessert-yakh-dar-behesht-cup",
@@ -24617,7 +24625,15 @@
     ],
     "file": "images/iranian-sweets-desserts/pdessert-yakh-dar-behesht-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian chilled dessert",
+      "rice pudding dessert",
+      "creamy white dessert",
+      "chopped pistachio topping",
+      "glass dessert cup",
+      "cold sweet pudding"
+    ]
   },
   {
     "id": "pdessert-kachi-bowl",
@@ -24629,7 +24645,15 @@
     ],
     "file": "images/iranian-sweets-desserts/pdessert-kachi-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian kachi",
+      "traditional Iranian sweet porridge",
+      "golden flour pudding",
+      "chopped nuts topping",
+      "warm Persian dessert",
+      "bowl of sweet porridge"
+    ]
   },
   {
     "id": "pdessert-ranginak-plate",
@@ -24641,7 +24665,15 @@
     ],
     "file": "images/iranian-sweets-desserts/pdessert-ranginak-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian ranginak",
+      "date and walnut dessert",
+      "walnut topped date cake",
+      "traditional southern Iranian sweet",
+      "date paste dessert",
+      "round pressed dessert"
+    ]
   },
   {
     "id": "pdessert-cake-dates-walnut-plate",
@@ -24653,7 +24685,15 @@
     ],
     "file": "images/iranian-sweets-desserts/pdessert-cake-dates-walnut-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "stuffed dates",
+      "dates with walnut halves",
+      "walnut filled dates",
+      "Persian date sweets",
+      "date platter",
+      "traditional Iranian treat"
+    ]
   },
   {
     "id": "bf-egg-kookoo-sibzamini",
@@ -24665,7 +24705,15 @@
     ],
     "file": "images/breakfast/bf-egg-kookoo-sibzamini.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian potato kuku",
+      "potato and egg frittata",
+      "herb flecked potato omelet",
+      "golden pan fried kuku",
+      "flatbread accompaniment",
+      "Iranian breakfast"
+    ]
   },
   {
     "id": "bf-egg-benedict",
@@ -24677,7 +24725,15 @@
     ],
     "file": "images/breakfast/bf-egg-benedict.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "eggs Benedict",
+      "poached eggs",
+      "English muffin halves",
+      "hollandaise sauce",
+      "ham breakfast sandwich",
+      "microgreens garnish"
+    ]
   },
   {
     "id": "bf-adasi-lemon",
@@ -24689,7 +24745,15 @@
     ],
     "file": "images/breakfast/bf-adasi-lemon.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian adasi",
+      "Iranian lentil stew",
+      "cooked brown lentils",
+      "lemon wedges",
+      "sliced red onion garnish",
+      "lentil breakfast bowl"
+    ]
   },
   {
     "id": "bf-halim-bowl-salt",
@@ -24701,7 +24765,15 @@
     ],
     "file": "images/breakfast/bf-halim-bowl-salt.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian haleem",
+      "savory wheat and meat porridge",
+      "shredded meat topping",
+      "melted butter drizzle",
+      "traditional Iranian breakfast",
+      "bowl of haleem"
+    ]
   },
   {
     "id": "bf-halim-takeaway",
@@ -24713,7 +24785,15 @@
     ],
     "file": "images/breakfast/bf-halim-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian haleem takeaway",
+      "savory wheat porridge",
+      "disposable food bowl",
+      "shredded garnish",
+      "Iranian breakfast food",
+      "takeout haleem"
+    ]
   },
   {
     "id": "bf-kalepache-brain",
@@ -24725,7 +24805,15 @@
     ],
     "file": "images/breakfast/bf-kalepache-brain.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian kaleh pacheh",
+      "cooked lamb brain",
+      "traditional offal breakfast",
+      "lamb head and trotters",
+      "flatbread accompaniment",
+      "Iranian traditional dish"
+    ]
   },
   {
     "id": "bf-kalepache-broth",
@@ -24737,7 +24825,15 @@
     ],
     "file": "images/breakfast/bf-kalepache-broth.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "kaleh pacheh broth",
+      "Persian lamb offal soup",
+      "lamb head and trotters broth",
+      "traditional Iranian breakfast",
+      "flatbread on the side",
+      "savory broth bowl"
+    ]
   },
   {
     "id": "bf-toast-cheese",
@@ -24749,7 +24845,15 @@
     ],
     "file": "images/breakfast/bf-toast-cheese.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "grilled cheese toast",
+      "toasted sandwich",
+      "melted cheese filling",
+      "grill marks on bread",
+      "breakfast sandwich",
+      "cheese toastie"
+    ]
   },
   {
     "id": "bf-chaneh-tray",
@@ -24761,7 +24865,15 @@
     ],
     "file": "images/breakfast/bf-chaneh-tray.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian cream and bread",
+      "sarshir breakfast",
+      "clotted cream bowl",
+      "honey serving dish",
+      "flatbread pieces",
+      "traditional Iranian breakfast tray"
+    ]
   },
   {
     "id": "bf-breads-lavash",
@@ -24773,7 +24885,15 @@
     ],
     "file": "images/breakfast/bf-breads-lavash.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Lavash bread",
+      "Persian flatbread",
+      "thin soft flatbread",
+      "stacked Iranian bread",
+      "traditional bakery bread",
+      "folded flatbread"
+    ]
   },
   {
     "id": "bf-breads-taftoon",
@@ -24785,7 +24905,15 @@
     ],
     "file": "images/breakfast/bf-breads-taftoon.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Taftoon bread",
+      "Persian round flatbread",
+      "stacked Iranian breads",
+      "oven baked flatbread",
+      "traditional taftoon loaf",
+      "dimpled bread surface"
+    ]
   },
   {
     "id": "kebab-joojeh-lebanese",
@@ -24798,7 +24926,15 @@
     ],
     "file": "images/kebab-chelowkebab/kebab-joojeh-lebanese.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Lebanese style chicken kebab",
+      "grilled chicken skewers",
+      "chicken breast cubes",
+      "white rice bed",
+      "flatbread accompaniment",
+      "grilled tomato and onion"
+    ]
   },
   {
     "id": "kebab-joojeh-skewer",
@@ -24811,7 +24947,15 @@
     ],
     "file": "images/kebab-chelowkebab/kebab-joojeh-skewer.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "joojeh kebab skewers",
+      "Persian grilled chicken",
+      "chicken cubes on metal skewers",
+      "sliced onion garnish",
+      "chargrilled chicken pieces",
+      "Iranian kebab platter"
+    ]
   },
   {
     "id": "kebab-barg-veal",
@@ -24823,7 +24967,15 @@
     ],
     "file": "images/kebab-chelowkebab/kebab-barg-veal.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "grilled minced meat kebab",
+      "Persian grilled kebab",
+      "elongated grilled meat portions",
+      "charred tomato garnish",
+      "Iranian kebab plate",
+      "barbecue meat"
+    ]
   },
   {
     "id": "kebab-soltani-khorak",
@@ -24837,7 +24989,15 @@
     ],
     "file": "images/kebab-chelowkebab/kebab-soltani-khorak.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian soltani kebab",
+      "mixed grilled kebab platter",
+      "grilled flat meat kebab",
+      "ground meat koobideh",
+      "charred tomato garnish",
+      "fresh parsley"
+    ]
   },
   {
     "id": "kebab-bakhtiari-khorak",
@@ -24849,7 +25009,15 @@
     ],
     "file": "images/kebab-chelowkebab/kebab-bakhtiari-khorak.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Bakhtiari mixed kebab",
+      "chicken and meat kebab",
+      "grilled chicken cubes",
+      "grilled minced meat pieces",
+      "charred tomato garnish",
+      "Persian barbecue platter"
+    ]
   },
   {
     "id": "kebab-shishlik-plate",
@@ -24862,7 +25030,15 @@
     ],
     "file": "images/kebab-chelowkebab/kebab-shishlik-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian shishlik",
+      "grilled lamb rib chops",
+      "lamb chops on wooden board",
+      "charred tomato and onion",
+      "grilled green pepper",
+      "special kebab platter"
+    ]
   },
   {
     "id": "kebab-chenjeh-khorak",
@@ -24874,7 +25050,15 @@
     ],
     "file": "images/kebab-chelowkebab/kebab-chenjeh-khorak.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chenjeh kebab",
+      "grilled meat cubes",
+      "Persian cubed meat kebab",
+      "charred tomato garnish",
+      "fresh parsley",
+      "Iranian barbecue dish"
+    ]
   },
   {
     "id": "kebab-loghmeh-khorak",
@@ -24886,7 +25070,15 @@
     ],
     "file": "images/kebab-chelowkebab/kebab-loghmeh-khorak.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian koobideh kebab",
+      "grilled minced meat skewers",
+      "elongated ground meat kebab",
+      "charred tomato garnish",
+      "sliced raw onion",
+      "Iranian kebab plate"
+    ]
   },
   {
     "id": "kebab-tabeii-pan",
