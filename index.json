@@ -3138,11 +3138,31 @@
       "موکتل",
       "نوشیدنی سرد",
       "توت",
-      "نعنا"
+      "نعنا",
+      "رد موهیتو",
+      "موکتل توت قرمز",
+      "نوشیدنی قرمز یخی",
+      "یخ خردشده",
+      "توت‌فرنگی برش‌خورده",
+      "تمشک یا توت قرمز",
+      "برگ نعناع تازه",
+      "لیوان بلند شفاف",
+      "قطرات روی لیوان"
     ],
     "file": "images/mocktails-cold-drinks/mocktail-red-mojito-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "red mojito mocktail",
+      "red berry mocktail",
+      "red iced drink",
+      "crushed ice",
+      "sliced strawberry",
+      "red berries",
+      "fresh mint leaves",
+      "tall clear glass",
+      "glass condensation"
+    ]
   },
   {
     "id": "mocktail-blue-mojito-glass",
@@ -3151,11 +3171,31 @@
     "tags_fa": [
       "موکتل",
       "نوشیدنی سرد",
-      "آبی"
+      "آبی",
+      "بلو موهیتو",
+      "موکتل آبی",
+      "نوشیدنی آبی گازدار",
+      "یخ قالبی",
+      "برش لیموترش",
+      "برگ نعناع تازه",
+      "نعناع داخل لیوان",
+      "لیوان بلند شفاف",
+      "قطرات روی لیوان"
     ],
     "file": "images/mocktails-cold-drinks/mocktail-blue-mojito-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "blue mojito mocktail",
+      "blue mocktail",
+      "blue sparkling drink",
+      "ice cubes",
+      "lime wheel",
+      "fresh mint leaves",
+      "mint in glass",
+      "tall clear glass",
+      "glass condensation"
+    ]
   },
   {
     "id": "mocktail-strawberry-lemonade-glass",
@@ -3164,11 +3204,29 @@
     "tags_fa": [
       "موکتل",
       "نوشیدنی سرد",
-      "توت‌فرنگی"
+      "توت‌فرنگی",
+      "لیموناد توت‌فرنگی",
+      "نوشیدنی صورتی",
+      "توت‌فرنگی تازه",
+      "توت‌فرنگی برش‌خورده",
+      "یخ قالبی",
+      "لیوان بلند شیشه‌ای",
+      "تزیین توت‌فرنگی روی لبه",
+      "لایه رنگی نوشیدنی"
     ],
     "file": "images/mocktails-cold-drinks/mocktail-strawberry-lemonade-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "strawberry lemonade",
+      "pink lemonade",
+      "fresh strawberry",
+      "sliced strawberries",
+      "ice cubes",
+      "tall clear glass",
+      "strawberry rim garnish",
+      "layered colored drink"
+    ]
   },
   {
     "id": "mocktail-mint-lemonade-glass",
@@ -3177,11 +3235,29 @@
     "tags_fa": [
       "موکتل",
       "نوشیدنی سرد",
-      "لیموناد"
+      "لیموناد",
+      "لیموناد نعنا",
+      "موکتل لیمو و نعناع",
+      "نوشیدنی لیمویی",
+      "برش‌های لیمو",
+      "برگ نعناع تازه",
+      "یخ قالبی",
+      "لیوان بلند شفاف",
+      "نوشیدنی گازدار روشن"
     ],
     "file": "images/mocktails-cold-drinks/mocktail-mint-lemonade-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mint lemonade",
+      "lemon mint mocktail",
+      "lemon drink",
+      "lemon slices",
+      "fresh mint leaves",
+      "ice cubes",
+      "tall clear glass",
+      "light sparkling drink"
+    ]
   },
   {
     "id": "juice-carrot-glass",
@@ -3213,11 +3289,27 @@
     "category_fa": "آبمیوه، معجون و شربت سنتی",
     "tags_fa": [
       "آبمیوه",
-      "طبیعی"
+      "طبیعی",
+      "آب انار طبیعی",
+      "آب انار قرمز",
+      "دانه‌های انار",
+      "انار دون‌شده",
+      "لیوان بلند شیشه‌ای",
+      "تزیین دانه انار",
+      "رنگ قرمز یاقوتی"
     ],
     "file": "images/juices-traditional-syrups/juice-pomegranate-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fresh pomegranate juice",
+      "red pomegranate juice",
+      "pomegranate arils",
+      "pomegranate seeds",
+      "tall clear glass",
+      "pomegranate seed topping",
+      "ruby red drink"
+    ]
   },
   {
     "id": "juice-banana-milk-glass",
@@ -3225,11 +3317,27 @@
     "category_fa": "آبمیوه، معجون و شربت سنتی",
     "tags_fa": [
       "آبمیوه",
-      "طبیعی"
+      "طبیعی",
+      "شیر موز",
+      "نوشیدنی موز و شیر",
+      "موز تازه",
+      "برش موز روی لبه لیوان",
+      "نوشیدنی شیری غلیظ",
+      "لیوان بلند شیشه‌ای",
+      "فوم سطحی"
     ],
     "file": "images/juices-traditional-syrups/juice-banana-milk-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "banana milk",
+      "banana milk drink",
+      "fresh banana",
+      "banana slice on glass rim",
+      "thick milky drink",
+      "tall clear glass",
+      "light surface foam"
+    ]
   },
   {
     "id": "juice-cocktail-glass",
@@ -3237,11 +3345,31 @@
     "category_fa": "آبمیوه، معجون و شربت سنتی",
     "tags_fa": [
       "آبمیوه",
-      "طبیعی"
+      "طبیعی",
+      "آبمیوه مخلوط",
+      "کوکتل میوه",
+      "نوشیدنی میوه‌ای غلیظ",
+      "آناناس",
+      "برش آناناس",
+      "برش پرتقال",
+      "برگ نعناع",
+      "تزیین میوه روی لبه لیوان",
+      "لیوان بلند"
     ],
     "file": "images/juices-traditional-syrups/juice-cocktail-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mixed fruit juice",
+      "fruit cocktail",
+      "thick fruit drink",
+      "pineapple",
+      "pineapple wedge",
+      "orange slice",
+      "mint leaves",
+      "fruit rim garnish",
+      "tall glass"
+    ]
   },
   {
     "id": "juice-carrot-icecream-glass",
@@ -3249,11 +3377,29 @@
     "category_fa": "آبمیوه، معجون و شربت سنتی",
     "tags_fa": [
       "آب هویج",
-      "بستنی"
+      "بستنی",
+      "آب هویج بستنی",
+      "آب هویج تازه",
+      "بستنی اسکوپی",
+      "اسکوپ بستنی وانیلی",
+      "رشته زعفران روی بستنی",
+      "نوشیدنی نارنجی",
+      "لیوان بلند شیشه‌ای",
+      "ترکیب آبمیوه و بستنی"
     ],
     "file": "images/juices-traditional-syrups/juice-carrot-icecream-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "carrot juice with ice cream",
+      "fresh carrot juice",
+      "scoop of ice cream",
+      "vanilla ice cream scoop",
+      "saffron threads on ice cream",
+      "orange carrot drink",
+      "tall clear glass",
+      "juice and ice cream combination"
+    ]
   },
   {
     "id": "majoon-classic",
