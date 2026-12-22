@@ -9539,11 +9539,33 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "دمنوش",
-      "نعنا"
+      "نعنا",
+      "دمنوش نعنا",
+      "نعناع تازه",
+      "برگ نعنا",
+      "قوری شیشه‌ای",
+      "دمنوش سبزرنگ",
+      "قوری روی وارمر",
+      "وارمر شمعی",
+      "شمع وارمر روشن",
+      "دم‌آوری گیاهی",
+      "سرو دمنوش"
     ],
     "file": "images/tea-herbal-infusions/herbal-mint-teapot.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mint tea",
+      "fresh mint",
+      "mint leaves",
+      "glass teapot",
+      "green herbal infusion",
+      "teapot on warmer",
+      "candle tea warmer",
+      "lit tealight candle",
+      "herbal brewing",
+      "herbal tea service"
+    ]
   },
   {
     "id": "herbal-hibiscus-cup",
@@ -9551,11 +9573,32 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "دمنوش",
-      "چای ترش"
+      "چای ترش",
+      "دمنوش چای ترش",
+      "گل هیبیسکوس",
+      "گل خشک چای ترش",
+      "نوشیدنی قرمزرنگ",
+      "دمنوش قرمز",
+      "فنجان شیشه‌ای",
+      "نعلبکی سرامیکی",
+      "گل خشک کنار فنجان",
+      "نوشیدنی گرم"
     ],
     "file": "images/tea-herbal-infusions/herbal-hibiscus-cup.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "hibiscus tea",
+      "hibiscus infusion",
+      "hibiscus flowers",
+      "dried hibiscus",
+      "deep red herbal drink",
+      "red herbal tea",
+      "glass cup",
+      "ceramic saucer",
+      "dried flowers beside cup",
+      "hot beverage"
+    ]
   },
   {
     "id": "herbal-rose-teapot",
@@ -9563,11 +9606,32 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "دمنوش",
-      "گل محمدی"
+      "گل محمدی",
+      "دمنوش گل محمدی",
+      "گلبرگ گل رز",
+      "گلبرگ خشک",
+      "دمنوش صورتی",
+      "قوری شیشه‌ای",
+      "قوری روی وارمر",
+      "وارمر شمعی",
+      "شمع روشن",
+      "سرو دمنوش"
     ],
     "file": "images/tea-herbal-infusions/herbal-rose-teapot.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian rose tea",
+      "damask rose infusion",
+      "rose petals",
+      "dried rose petals",
+      "pink herbal tea",
+      "glass teapot",
+      "teapot on warmer",
+      "candle tea warmer",
+      "lit candle",
+      "herbal tea service"
+    ]
   },
   {
     "id": "herbal-ginger-lemon-teapot",
@@ -9575,11 +9639,34 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "دمنوش",
-      "زنجبیل"
+      "زنجبیل",
+      "دمنوش زنجبیل و لیمو",
+      "برش لیمو",
+      "لیمو تازه",
+      "قوری شیشه‌ای",
+      "دمنوش زردرنگ",
+      "تکه‌های گیاهی داخل قوری",
+      "قوری روی وارمر",
+      "وارمر چوبی",
+      "شمع وارمر",
+      "نوشیدنی گرم"
     ],
     "file": "images/tea-herbal-infusions/herbal-ginger-lemon-teapot.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "ginger lemon tea",
+      "ginger infusion",
+      "lemon slices",
+      "fresh lemon",
+      "glass teapot",
+      "golden herbal infusion",
+      "herbal pieces in teapot",
+      "teapot on warmer",
+      "wooden tea warmer",
+      "tealight candle",
+      "hot beverage"
+    ]
   },
   {
     "id": "herbal-thyme-teapot",
@@ -9587,11 +9674,34 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "دمنوش",
-      "آویشن"
+      "آویشن",
+      "دمنوش آویشن",
+      "شاخه آویشن",
+      "برگ آویشن",
+      "قوری شیشه‌ای",
+      "دمنوش گیاهی",
+      "نوشیدنی کهربایی",
+      "قوری روی وارمر",
+      "وارمر شیشه‌ای",
+      "شمع روشن",
+      "سرو دمنوش"
     ],
     "file": "images/tea-herbal-infusions/herbal-thyme-teapot.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "thyme tea",
+      "thyme infusion",
+      "thyme sprigs",
+      "thyme leaves",
+      "glass teapot",
+      "herbal tea",
+      "amber herbal drink",
+      "teapot on warmer",
+      "glass tea warmer",
+      "lit candle",
+      "herbal tea service"
+    ]
   },
   {
     "id": "herbal-cinnamon-apple-teapot",
@@ -9599,11 +9709,34 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "دمنوش",
-      "سیب"
+      "سیب",
+      "دمنوش سیب و دارچین",
+      "برش سیب",
+      "چوب دارچین",
+      "ادویه معطر",
+      "قوری شیشه‌ای",
+      "دمنوش کهربایی",
+      "قوری روی وارمر",
+      "وارمر چوبی",
+      "شمع وارمر",
+      "سرو دمنوش"
     ],
     "file": "images/tea-herbal-infusions/herbal-cinnamon-apple-teapot.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "apple cinnamon tea",
+      "apple slices",
+      "fresh apple",
+      "cinnamon sticks",
+      "aromatic spices",
+      "glass teapot",
+      "amber infusion",
+      "teapot on warmer",
+      "wooden tea warmer",
+      "tealight candle",
+      "herbal tea service"
+    ]
   },
   {
     "id": "herbal-nabat-herbal-teapot",
@@ -9611,11 +9744,35 @@
     "category_fa": "چای و دمنوش",
     "tags_fa": [
       "دمنوش",
-      "نبات"
+      "نبات",
+      "دمنوش گیاهی",
+      "دمنوش با نبات",
+      "نبات چوبی",
+      "شاخه نبات",
+      "قوری شیشه‌ای",
+      "گیاهان خشک",
+      "دمنوش کهربایی",
+      "قوری روی وارمر",
+      "وارمر چوبی",
+      "شمع وارمر روشن",
+      "سرو دمنوش"
     ],
     "file": "images/tea-herbal-infusions/herbal-nabat-herbal-teapot.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "herbal tea",
+      "herbal infusion with rock candy",
+      "Persian rock candy",
+      "rock candy stick",
+      "glass teapot",
+      "dried herbs",
+      "amber herbal drink",
+      "teapot on warmer",
+      "wooden tea warmer",
+      "lit tealight candle",
+      "herbal tea service"
+    ]
   },
   {
     "id": "tea-service-traditional-with-sweets",
@@ -9624,11 +9781,41 @@
     "tags_fa": [
       "چای",
       "سنتی",
-      "سینی"
+      "سینی",
+      "سرویس چای سنتی",
+      "چای سیاه",
+      "استکان چای",
+      "قوری فلزی قلم‌کاری",
+      "قوری سنتی",
+      "سینی برنجی",
+      "سینی فلزی",
+      "باقلوا",
+      "باقلوا پسته‌ای",
+      "پشمک",
+      "نبات چوبی",
+      "ظرف نبات",
+      "پذیرایی ایرانی",
+      "سرو چای و شیرینی"
     ],
     "file": "images/tea-herbal-infusions/tea-service-traditional-with-sweets.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "traditional tea service",
+      "black tea",
+      "Persian tea glass",
+      "engraved metal teapot",
+      "ornate traditional teapot",
+      "brass serving tray",
+      "metal tray",
+      "baklava",
+      "pistachio baklava",
+      "Persian cotton candy",
+      "rock candy sticks",
+      "rock candy holder",
+      "Iranian hospitality",
+      "tea and sweets serving"
+    ]
   },
   {
     "id": "tea-service-traditional-with-nuts",
