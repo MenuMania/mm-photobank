@@ -1,0 +1,1587 @@
+{
+  "schema_version": "1.0",
+  "project": "MenuMania PhotoBank",
+  "created_on": "2026-12-22",
+  "purpose": "Additive-only image generation backlog. No existing image or index record may be modified.",
+  "baseline": {
+    "existing_images": 1086,
+    "existing_category_folders": 33,
+    "source_branch": "main"
+  },
+  "scope": {
+    "included": [
+      "restaurant menus",
+      "cafes and coffee shops",
+      "traditional teahouses and qahveh-khaneh",
+      "non-alcoholic beverage programs",
+      "bakery and light cafe food",
+      "regional and international cuisines",
+      "service and sharing platters"
+    ],
+    "excluded": [
+      "alcoholic beverages",
+      "beer",
+      "wine",
+      "spirits",
+      "alcoholic cocktails",
+      "brewery or alcohol-bar scenes",
+      "alcohol branding or bottles"
+    ]
+  },
+  "generation_target_count": 63,
+  "folder_packs": [
+    {
+      "folder": "images/persian-regional",
+      "category_fa": "غذاهای محلی ایرانی",
+      "item_count": 12
+    },
+    {
+      "folder": "images/middle-eastern",
+      "category_fa": "غذاهای خاورمیانه",
+      "item_count": 10
+    },
+    {
+      "folder": "images/indian-food",
+      "category_fa": "غذاهای هندی و جنوب آسیا",
+      "item_count": 6
+    },
+    {
+      "folder": "images/italian-mediterranean",
+      "category_fa": "غذاهای ایتالیایی و مدیترانه ای",
+      "item_count": 8
+    },
+    {
+      "folder": "images/cafe-savory",
+      "category_fa": "غذاهای سبک کافه",
+      "item_count": 7
+    },
+    {
+      "folder": "images/tea-house",
+      "category_fa": "سرو سنتی چایخانه و قهوه خانه",
+      "item_count": 6
+    },
+    {
+      "folder": "images/nonalcoholic-specialty-drinks",
+      "category_fa": "نوشیدنی های ویژه بدون الکل",
+      "item_count": 8
+    },
+    {
+      "folder": "images/restaurant-service",
+      "category_fa": "سرو و تجربه رستوران",
+      "item_count": 6
+    }
+  ],
+  "items": [
+    {
+      "id": "regional-mirza-ghasemi-rice",
+      "title_fa": "میرزا قاسمی با کته",
+      "category_fa": "غذاهای محلی ایرانی",
+      "file": "images/persian-regional/regional-mirza-ghasemi-rice.webp",
+      "tags_fa": [
+        "میرزا قاسمی با کته",
+        "میرزا قاسمی",
+        "بادمجان دودی",
+        " گوجه",
+        " تخم مرغ",
+        " غذای گیلانی",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "mirza ghasemi",
+        "gilani",
+        "cuisine",
+        "میرزا",
+        "قاسمی"
+      ],
+      "visual_brief": "بادمجان دودی، گوجه، تخم مرغ، غذای گیلانی",
+      "priority": "P1"
+    },
+    {
+      "id": "regional-baghali-ghatogh",
+      "title_fa": "باقالی قاتق",
+      "category_fa": "غذاهای محلی ایرانی",
+      "file": "images/persian-regional/regional-baghali-ghatogh.webp",
+      "tags_fa": [
+        "باقالی قاتق",
+        "غذای گیلانی",
+        " پاچ باقلا",
+        " شوید",
+        " تخم مرغ",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "baghali ghatogh",
+        "gilani",
+        "cuisine",
+        "باقالی",
+        "قاتق"
+      ],
+      "visual_brief": "غذای گیلانی، پاچ باقلا، شوید، تخم مرغ",
+      "priority": "P1"
+    },
+    {
+      "id": "regional-anarbij",
+      "title_fa": "اناربیج گیلانی",
+      "category_fa": "غذاهای محلی ایرانی",
+      "file": "images/persian-regional/regional-anarbij.webp",
+      "tags_fa": [
+        "اناربیج گیلانی",
+        "اناربیج",
+        "خورش شمالی",
+        " گردو",
+        " سبزی محلی",
+        " رب انار",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "anarbij stew",
+        "northern",
+        "iranian",
+        "food",
+        "اناربیج"
+      ],
+      "visual_brief": "خورش شمالی، گردو، سبزی محلی، رب انار",
+      "priority": "P1"
+    },
+    {
+      "id": "regional-torshe-tareh",
+      "title_fa": "ترشه تره",
+      "category_fa": "غذاهای محلی ایرانی",
+      "file": "images/persian-regional/regional-torshe-tareh.webp",
+      "tags_fa": [
+        "ترشه تره",
+        "غذای محلی گیلان",
+        " سبزی",
+        " تخم مرغ",
+        " سیر",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "torshe tareh",
+        "gilani",
+        "cuisine",
+        "ترشه",
+        "تره"
+      ],
+      "visual_brief": "غذای محلی گیلان، سبزی، تخم مرغ، سیر",
+      "priority": "P1"
+    },
+    {
+      "id": "regional-kabab-torsh-gilani",
+      "title_fa": "کباب ترش گیلانی",
+      "category_fa": "غذاهای محلی ایرانی",
+      "file": "images/persian-regional/regional-kabab-torsh-gilani.webp",
+      "tags_fa": [
+        "کباب ترش گیلانی",
+        "کباب ترش",
+        "کباب شمالی",
+        " رب انار",
+        " گردو",
+        " گوشت کبابی",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "gilani torsh kebab",
+        "iranian",
+        "grilled",
+        "meat",
+        "کباب",
+        "ترش"
+      ],
+      "visual_brief": "کباب شمالی، رب انار، گردو، گوشت کبابی",
+      "priority": "P1"
+    },
+    {
+      "id": "regional-kalam-polo-shirazi",
+      "title_fa": "کلم پلو شیرازی",
+      "category_fa": "غذاهای محلی ایرانی",
+      "file": "images/persian-regional/regional-kalam-polo-shirazi.webp",
+      "tags_fa": [
+        "کلم پلو شیرازی",
+        "کلم پلو",
+        "غذای شیرازی",
+        " کوفته ریزه",
+        " سبزی",
+        " برنج",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "kalam polo shirazi",
+        "shirazi",
+        "cuisine",
+        "کلم",
+        "پلو"
+      ],
+      "visual_brief": "غذای شیرازی، کوفته ریزه، سبزی، برنج",
+      "priority": "P1"
+    },
+    {
+      "id": "regional-shirin-polo-morgh",
+      "title_fa": "شیرین پلو با مرغ",
+      "category_fa": "غذاهای محلی ایرانی",
+      "file": "images/persian-regional/regional-shirin-polo-morgh.webp",
+      "tags_fa": [
+        "شیرین پلو با مرغ",
+        "شیرین پلو",
+        "برنج زعفرانی",
+        " خلال پرتقال",
+        " خلال بادام",
+        " مرغ",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "shirin polo",
+        "persian",
+        "rice",
+        "dish",
+        "شیرین",
+        "پلو"
+      ],
+      "visual_brief": "برنج زعفرانی، خلال پرتقال، خلال بادام، مرغ",
+      "priority": "P1"
+    },
+    {
+      "id": "regional-gheimeh-nesar-qazvin",
+      "title_fa": "قیمه نثار قزوین",
+      "category_fa": "غذاهای محلی ایرانی",
+      "file": "images/persian-regional/regional-gheimeh-nesar-qazvin.webp",
+      "tags_fa": [
+        "قیمه نثار قزوین",
+        "قیمه نثار",
+        "غذای قزوینی",
+        " برنج مجلسی",
+        " خلال پسته",
+        " زرشک",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "gheimeh nesar",
+        "qazvini",
+        "cuisine",
+        "قیمه",
+        "نثار"
+      ],
+      "visual_brief": "غذای قزوینی، برنج مجلسی، خلال پسته، زرشک",
+      "priority": "P1"
+    },
+    {
+      "id": "regional-dampokhtak-bushehri",
+      "title_fa": "دمپختک بوشهری",
+      "category_fa": "غذاهای محلی ایرانی",
+      "file": "images/persian-regional/regional-dampokhtak-bushehri.webp",
+      "tags_fa": [
+        "دمپختک بوشهری",
+        "دمپختک",
+        "غذای جنوبی",
+        " برنج",
+        " لوبیا چشم بلبلی",
+        " سبزی",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "bushehri dampokhtak",
+        "southern",
+        "iranian",
+        "food",
+        "دمپختک"
+      ],
+      "visual_brief": "غذای جنوبی، برنج، لوبیا چشم بلبلی، سبزی",
+      "priority": "P1"
+    },
+    {
+      "id": "regional-ghalieh-mahi-bushehri",
+      "title_fa": "قلیه ماهی بوشهری",
+      "category_fa": "غذاهای محلی ایرانی",
+      "file": "images/persian-regional/regional-ghalieh-mahi-bushehri.webp",
+      "tags_fa": [
+        "قلیه ماهی بوشهری",
+        "قلیه ماهی",
+        "خورش جنوبی",
+        " ماهی",
+        " تمر هندی",
+        " سبزی",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "ghalieh mahi",
+        "persian",
+        "seafood",
+        "stew",
+        "قلیه",
+        "ماهی"
+      ],
+      "visual_brief": "خورش جنوبی، ماهی، تمر هندی، سبزی",
+      "priority": "P1"
+    },
+    {
+      "id": "regional-kufteh-hamedani",
+      "title_fa": "کوفته همدانی",
+      "category_fa": "غذاهای محلی ایرانی",
+      "file": "images/persian-regional/regional-kufteh-hamedani.webp",
+      "tags_fa": [
+        "کوفته همدانی",
+        "کوفته محلی",
+        " لپه",
+        " گوشت",
+        " آلو",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "hamedan koofteh",
+        "iranian",
+        "meatball",
+        "کوفته",
+        "همدانی"
+      ],
+      "visual_brief": "کوفته محلی، لپه، گوشت، آلو",
+      "priority": "P1"
+    },
+    {
+      "id": "regional-kashk-o-bademjan-smoked",
+      "title_fa": "کشک بادمجان دودی",
+      "category_fa": "غذاهای محلی ایرانی",
+      "file": "images/persian-regional/regional-kashk-o-bademjan-smoked.webp",
+      "tags_fa": [
+        "کشک بادمجان دودی",
+        "کشک بادمجان",
+        "پیش غذای ایرانی",
+        " بادمجان",
+        " کشک",
+        " نعنا داغ",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "kashk bademjan",
+        "persian",
+        "appetizer",
+        "کشک",
+        "بادمجان"
+      ],
+      "visual_brief": "پیش غذای ایرانی، بادمجان، کشک، نعنا داغ",
+      "priority": "P1"
+    },
+    {
+      "id": "meze-hummus-beiruti",
+      "title_fa": "حمص لبنانی",
+      "category_fa": "غذاهای خاورمیانه",
+      "file": "images/middle-eastern/meze-hummus-beiruti.webp",
+      "tags_fa": [
+        "حمص لبنانی",
+        "حمص",
+        "پیش غذای لبنانی",
+        " نخود",
+        " ارده",
+        " روغن زیتون",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "lebanese hummus",
+        "middle",
+        "eastern",
+        "dip",
+        "حمص"
+      ],
+      "visual_brief": "پیش غذای لبنانی، نخود، ارده، روغن زیتون",
+      "priority": "P1"
+    },
+    {
+      "id": "meze-mutabbal",
+      "title_fa": "متبل بادمجان",
+      "category_fa": "غذاهای خاورمیانه",
+      "file": "images/middle-eastern/meze-mutabbal.webp",
+      "tags_fa": [
+        "متبل بادمجان",
+        "متبل",
+        "دیپ بادمجان",
+        " ارده",
+        " لیمو",
+        " مزه لبنانی",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "moutabal",
+        "levantine",
+        "appetizer",
+        "متبل"
+      ],
+      "visual_brief": "دیپ بادمجان، ارده، لیمو، مزه لبنانی",
+      "priority": "P1"
+    },
+    {
+      "id": "meze-baba-ghanoush",
+      "title_fa": "باباغنوش",
+      "category_fa": "غذاهای خاورمیانه",
+      "file": "images/middle-eastern/meze-baba-ghanoush.webp",
+      "tags_fa": [
+        "باباغنوش",
+        "بادمجان کبابی",
+        " ارده",
+        " لیمو",
+        " مزه",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "baba ganoush",
+        "levantine",
+        "dip",
+        "باباغنوش"
+      ],
+      "visual_brief": "بادمجان کبابی، ارده، لیمو، مزه",
+      "priority": "P1"
+    },
+    {
+      "id": "meze-falafel-wrap",
+      "title_fa": "رپ فلافل لبنانی",
+      "category_fa": "غذاهای خاورمیانه",
+      "file": "images/middle-eastern/meze-falafel-wrap.webp",
+      "tags_fa": [
+        "رپ فلافل لبنانی",
+        "فلافل",
+        "ساندویچ خاورمیانه",
+        " نخود",
+        " سبزیجات",
+        " نان پیتا",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "falafel wrap",
+        "middle",
+        "eastern",
+        "sandwich",
+        "فلافل"
+      ],
+      "visual_brief": "ساندویچ خاورمیانه، نخود، سبزیجات، نان پیتا",
+      "priority": "P1"
+    },
+    {
+      "id": "meze-shawarma-chicken-plate",
+      "title_fa": "شاورما مرغ",
+      "category_fa": "غذاهای خاورمیانه",
+      "file": "images/middle-eastern/meze-shawarma-chicken-plate.webp",
+      "tags_fa": [
+        "شاورما مرغ",
+        "شاورما",
+        "غذای عربی",
+        " مرغ مزه دار",
+        " سس سیر",
+        " پیتا",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "chicken shawarma",
+        "arabic",
+        "street",
+        "food",
+        "شاورما"
+      ],
+      "visual_brief": "غذای عربی، مرغ مزه دار، سس سیر، پیتا",
+      "priority": "P1"
+    },
+    {
+      "id": "meze-shawarma-beef-wrap",
+      "title_fa": "رپ شاورما گوشت",
+      "category_fa": "غذاهای خاورمیانه",
+      "file": "images/middle-eastern/meze-shawarma-beef-wrap.webp",
+      "tags_fa": [
+        "رپ شاورما گوشت",
+        "شاورما گوشت",
+        "ساندویچ عربی",
+        " گوشت",
+        " ترشی",
+        " سس",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "beef shawarma wrap",
+        "middle",
+        "eastern",
+        "wrap",
+        "شاورما",
+        "گوشت"
+      ],
+      "visual_brief": "ساندویچ عربی، گوشت، ترشی، سس",
+      "priority": "P1"
+    },
+    {
+      "id": "meze-mansaf",
+      "title_fa": "منسف اردنی",
+      "category_fa": "غذاهای خاورمیانه",
+      "file": "images/middle-eastern/meze-mansaf.webp",
+      "tags_fa": [
+        "منسف اردنی",
+        "منسف",
+        "غذای اردنی",
+        " برنج",
+        " گوشت بره",
+        " ماست جمید",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "jordanian mansaf",
+        "levantine",
+        "rice",
+        "platter",
+        "منسف"
+      ],
+      "visual_brief": "غذای اردنی، برنج، گوشت بره، ماست جمید",
+      "priority": "P1"
+    },
+    {
+      "id": "meze-kibbeh",
+      "title_fa": "کبه سرخ شده",
+      "category_fa": "غذاهای خاورمیانه",
+      "file": "images/middle-eastern/meze-kibbeh.webp",
+      "tags_fa": [
+        "کبه سرخ شده",
+        "کبه",
+        "غذای لبنانی",
+        " بلغور",
+        " گوشت",
+        " مغز کاج",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "kibbeh",
+        "levantine",
+        "fried",
+        "snack",
+        "کبه"
+      ],
+      "visual_brief": "غذای لبنانی، بلغور، گوشت، مغز کاج",
+      "priority": "P1"
+    },
+    {
+      "id": "meze-fatteh-chickpea",
+      "title_fa": "فتّه نخود",
+      "category_fa": "غذاهای خاورمیانه",
+      "file": "images/middle-eastern/meze-fatteh-chickpea.webp",
+      "tags_fa": [
+        "فتّه نخود",
+        "فته",
+        "غذای شامی",
+        " نخود",
+        " نان برشته",
+        " ماست",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "chickpea fatteh",
+        "levantine",
+        "comfort",
+        "food",
+        "فته"
+      ],
+      "visual_brief": "غذای شامی، نخود، نان برشته، ماست",
+      "priority": "P1"
+    },
+    {
+      "id": "meze-manakish-zaatar",
+      "title_fa": "مناقیـش زعتر",
+      "category_fa": "غذاهای خاورمیانه",
+      "file": "images/middle-eastern/meze-manakish-zaatar.webp",
+      "tags_fa": [
+        "مناقیـش زعتر",
+        "مناقیـش",
+        "نان لبنانی",
+        " زعتر",
+        " روغن زیتون",
+        " صبحانه",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "zaatar manakish",
+        "levantine",
+        "flatbread",
+        "مناقیـش"
+      ],
+      "visual_brief": "نان لبنانی، زعتر، روغن زیتون، صبحانه",
+      "priority": "P1"
+    },
+    {
+      "id": "indian-butter-chicken",
+      "title_fa": "باتر چیکن",
+      "category_fa": "غذاهای هندی و جنوب آسیا",
+      "file": "images/indian-food/indian-butter-chicken.webp",
+      "tags_fa": [
+        "باتر چیکن",
+        "کاری هندی",
+        " مرغ",
+        " سس گوجه خامه ای",
+        " ادویه",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "butter chicken",
+        "indian",
+        "curry",
+        "باتر",
+        "چیکن"
+      ],
+      "visual_brief": "کاری هندی، مرغ، سس گوجه خامه ای، ادویه",
+      "priority": "P1"
+    },
+    {
+      "id": "indian-chicken-tikka-masala",
+      "title_fa": "چیکن تیکا ماسالا",
+      "category_fa": "غذاهای هندی و جنوب آسیا",
+      "file": "images/indian-food/indian-chicken-tikka-masala.webp",
+      "tags_fa": [
+        "چیکن تیکا ماسالا",
+        "تیکا ماسالا",
+        "مرغ تنوری",
+        " سس ماسالا",
+        " غذای هندی",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "chicken tikka masala",
+        "indian",
+        "cuisine",
+        "تیکا",
+        "ماسالا"
+      ],
+      "visual_brief": "مرغ تنوری، سس ماسالا، غذای هندی",
+      "priority": "P1"
+    },
+    {
+      "id": "indian-biryani-chicken",
+      "title_fa": "بریانی مرغ هندی",
+      "category_fa": "غذاهای هندی و جنوب آسیا",
+      "file": "images/indian-food/indian-biryani-chicken.webp",
+      "tags_fa": [
+        "بریانی مرغ هندی",
+        "بریانی",
+        "برنج ادویه ای",
+        " مرغ",
+        " زعفران",
+        " غذای هندی",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "chicken biryani",
+        "south",
+        "asian",
+        "rice",
+        "بریانی"
+      ],
+      "visual_brief": "برنج ادویه ای، مرغ، زعفران، غذای هندی",
+      "priority": "P1"
+    },
+    {
+      "id": "indian-palak-paneer",
+      "title_fa": "پالک پنیر",
+      "category_fa": "غذاهای هندی و جنوب آسیا",
+      "file": "images/indian-food/indian-palak-paneer.webp",
+      "tags_fa": [
+        "پالک پنیر",
+        "غذای گیاهی هندی",
+        " اسفناج",
+        " پنیر پنیر",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "palak paneer",
+        "vegetarian",
+        "indian",
+        "curry",
+        "پالک",
+        "پنیر"
+      ],
+      "visual_brief": "غذای گیاهی هندی، اسفناج، پنیر پنیر",
+      "priority": "P1"
+    },
+    {
+      "id": "indian-dal-makhani",
+      "title_fa": "دال ماخانی",
+      "category_fa": "غذاهای هندی و جنوب آسیا",
+      "file": "images/indian-food/indian-dal-makhani.webp",
+      "tags_fa": [
+        "دال ماخانی",
+        "عدس سیاه",
+        " لوبیا",
+        " سس کره ای",
+        " غذای هندی",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "dal makhani",
+        "indian",
+        "lentils",
+        "دال",
+        "ماخانی"
+      ],
+      "visual_brief": "عدس سیاه، لوبیا، سس کره ای، غذای هندی",
+      "priority": "P1"
+    },
+    {
+      "id": "indian-samosa-chaat",
+      "title_fa": "سمبوسه چات",
+      "category_fa": "غذاهای هندی و جنوب آسیا",
+      "file": "images/indian-food/indian-samosa-chaat.webp",
+      "tags_fa": [
+        "سمبوسه چات",
+        "چات",
+        "اسنک هندی",
+        " سمبوسه",
+        " نخود",
+        " ماست و چاشنی",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "samosa chaat",
+        "indian",
+        "street",
+        "food",
+        "چات"
+      ],
+      "visual_brief": "اسنک هندی، سمبوسه، نخود، ماست و چاشنی",
+      "priority": "P1"
+    },
+    {
+      "id": "italian-ravioli-ricotta",
+      "title_fa": "راویولی ریکوتا",
+      "category_fa": "غذاهای ایتالیایی و مدیترانه ای",
+      "file": "images/italian-mediterranean/italian-ravioli-ricotta.webp",
+      "tags_fa": [
+        "راویولی ریکوتا",
+        "راویولی",
+        "پاستای شکم پر",
+        " پنیر ریکوتا",
+        " سس کره",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "ricotta ravioli",
+        "italian",
+        "pasta",
+        "راویولی"
+      ],
+      "visual_brief": "پاستای شکم پر، پنیر ریکوتا، سس کره",
+      "priority": "P1"
+    },
+    {
+      "id": "italian-gnocchi-tomato",
+      "title_fa": "نیوکی با سس گوجه",
+      "category_fa": "غذاهای ایتالیایی و مدیترانه ای",
+      "file": "images/italian-mediterranean/italian-gnocchi-tomato.webp",
+      "tags_fa": [
+        "نیوکی با سس گوجه",
+        "نیوکی",
+        "نیوکی سیب زمینی",
+        " سس گوجه",
+        " ریحان",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "tomato gnocchi",
+        "italian",
+        "comfort",
+        "food",
+        "نیوکی"
+      ],
+      "visual_brief": "نیوکی سیب زمینی، سس گوجه، ریحان",
+      "priority": "P1"
+    },
+    {
+      "id": "italian-pesto-genovese",
+      "title_fa": "پاستا پستو جنووا",
+      "category_fa": "غذاهای ایتالیایی و مدیترانه ای",
+      "file": "images/italian-mediterranean/italian-pesto-genovese.webp",
+      "tags_fa": [
+        "پاستا پستو جنووا",
+        "پاستا پستو",
+        "ریحان",
+        " پارمزان",
+        " دانه کاج",
+        " پاستای ایتالیایی",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "pesto pasta",
+        "italian",
+        "pasta",
+        "پاستا",
+        "پستو"
+      ],
+      "visual_brief": "ریحان، پارمزان، دانه کاج، پاستای ایتالیایی",
+      "priority": "P1"
+    },
+    {
+      "id": "italian-bruschetta-tomato",
+      "title_fa": "بروسکتا گوجه و ریحان",
+      "category_fa": "غذاهای ایتالیایی و مدیترانه ای",
+      "file": "images/italian-mediterranean/italian-bruschetta-tomato.webp",
+      "tags_fa": [
+        "بروسکتا گوجه و ریحان",
+        "بروسکتا",
+        "نان تست",
+        " گوجه تازه",
+        " ریحان",
+        " پیش غذای ایتالیایی",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "tomato bruschetta",
+        "italian",
+        "starter",
+        "بروسکتا"
+      ],
+      "visual_brief": "نان تست، گوجه تازه، ریحان، پیش غذای ایتالیایی",
+      "priority": "P1"
+    },
+    {
+      "id": "italian-caprese-salad",
+      "title_fa": "سالاد کاپریزه",
+      "category_fa": "غذاهای ایتالیایی و مدیترانه ای",
+      "file": "images/italian-mediterranean/italian-caprese-salad.webp",
+      "tags_fa": [
+        "سالاد کاپریزه",
+        "موزارلا",
+        " گوجه",
+        " ریحان",
+        " سالاد ایتالیایی",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "caprese salad",
+        "mediterranean",
+        "salad",
+        "سالاد",
+        "کاپریزه"
+      ],
+      "visual_brief": "موزارلا، گوجه، ریحان، سالاد ایتالیایی",
+      "priority": "P1"
+    },
+    {
+      "id": "italian-eggplant-parmigiana",
+      "title_fa": "بادمجان پارمزان",
+      "category_fa": "غذاهای ایتالیایی و مدیترانه ای",
+      "file": "images/italian-mediterranean/italian-eggplant-parmigiana.webp",
+      "tags_fa": [
+        "بادمجان پارمزان",
+        "پارمیجیانا",
+        "بادمجان لایه ای",
+        " پنیر",
+        " سس گوجه",
+        " غذای ایتالیایی",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "eggplant parmigiana",
+        "italian",
+        "baked",
+        "dish",
+        "پارمیجیانا"
+      ],
+      "visual_brief": "بادمجان لایه ای، پنیر، سس گوجه، غذای ایتالیایی",
+      "priority": "P1"
+    },
+    {
+      "id": "med-greek-moussaka",
+      "title_fa": "موساکا یونانی",
+      "category_fa": "غذاهای ایتالیایی و مدیترانه ای",
+      "file": "images/italian-mediterranean/med-greek-moussaka.webp",
+      "tags_fa": [
+        "موساکا یونانی",
+        "موساکا",
+        "بادمجان",
+        " گوشت",
+        " بشامل",
+        " غذای یونانی",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "greek moussaka",
+        "greek",
+        "cuisine",
+        "موساکا"
+      ],
+      "visual_brief": "بادمجان، گوشت، بشامل، غذای یونانی",
+      "priority": "P1"
+    },
+    {
+      "id": "med-greek-souvlaki-chicken",
+      "title_fa": "سوولاکی مرغ",
+      "category_fa": "غذاهای ایتالیایی و مدیترانه ای",
+      "file": "images/italian-mediterranean/med-greek-souvlaki-chicken.webp",
+      "tags_fa": [
+        "سوولاکی مرغ",
+        "سوولاکی",
+        "سیخ مرغ یونانی",
+        " پیتا",
+        " تزاتزیکی",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "chicken souvlaki",
+        "greek",
+        "grilled",
+        "food",
+        "سوولاکی"
+      ],
+      "visual_brief": "سیخ مرغ یونانی، پیتا، تزاتزیکی",
+      "priority": "P1"
+    },
+    {
+      "id": "cafe-quiche-spinach",
+      "title_fa": "کیش اسفناج و پنیر",
+      "category_fa": "غذاهای سبک کافه",
+      "file": "images/cafe-savory/cafe-quiche-spinach.webp",
+      "tags_fa": [
+        "کیش اسفناج و پنیر",
+        "کیش",
+        "تارت شور",
+        " تخم مرغ",
+        " اسفناج",
+        " پنیر",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "spinach quiche",
+        "cafe",
+        "savory",
+        "pastry",
+        "کیش"
+      ],
+      "visual_brief": "تارت شور، تخم مرغ، اسفناج، پنیر",
+      "priority": "P1"
+    },
+    {
+      "id": "cafe-eggs-florentine",
+      "title_fa": "اگ فلورنتین",
+      "category_fa": "غذاهای سبک کافه",
+      "file": "images/cafe-savory/cafe-eggs-florentine.webp",
+      "tags_fa": [
+        "اگ فلورنتین",
+        "صبحانه کافه",
+        " تخم مرغ",
+        " اسفناج",
+        " نان تست",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "eggs florentine",
+        "cafe",
+        "brunch",
+        "اگ",
+        "فلورنتین"
+      ],
+      "visual_brief": "صبحانه کافه، تخم مرغ، اسفناج، نان تست",
+      "priority": "P1"
+    },
+    {
+      "id": "cafe-shakshuka-green",
+      "title_fa": "شکشوکه سبز",
+      "category_fa": "غذاهای سبک کافه",
+      "file": "images/cafe-savory/cafe-shakshuka-green.webp",
+      "tags_fa": [
+        "شکشوکه سبز",
+        "صبحانه",
+        " تخم مرغ",
+        " اسفناج",
+        " سبزیجات",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "green shakshuka",
+        "brunch",
+        "dish",
+        "شکشوکه",
+        "سبز"
+      ],
+      "visual_brief": "صبحانه، تخم مرغ، اسفناج، سبزیجات",
+      "priority": "P1"
+    },
+    {
+      "id": "cafe-avocado-egg-toast",
+      "title_fa": "تست آووکادو و تخم مرغ",
+      "category_fa": "غذاهای سبک کافه",
+      "file": "images/cafe-savory/cafe-avocado-egg-toast.webp",
+      "tags_fa": [
+        "تست آووکادو و تخم مرغ",
+        "تست آووکادو",
+        "صبحانه سالم",
+        " نان تست",
+        " آووکادو",
+        " تخم مرغ",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "avocado egg toast",
+        "cafe",
+        "breakfast",
+        "تست",
+        "آووکادو"
+      ],
+      "visual_brief": "صبحانه سالم، نان تست، آووکادو، تخم مرغ",
+      "priority": "P1"
+    },
+    {
+      "id": "cafe-tuna-melt-sandwich",
+      "title_fa": "ساندویچ تن ماهی گریل",
+      "category_fa": "غذاهای سبک کافه",
+      "file": "images/cafe-savory/cafe-tuna-melt-sandwich.webp",
+      "tags_fa": [
+        "ساندویچ تن ماهی گریل",
+        "تن ملت",
+        "ساندویچ کافه",
+        " تن ماهی",
+        " پنیر",
+        " نان تست",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "tuna melt",
+        "cafe",
+        "sandwich",
+        "تن",
+        "ملت"
+      ],
+      "visual_brief": "ساندویچ کافه، تن ماهی، پنیر، نان تست",
+      "priority": "P1"
+    },
+    {
+      "id": "cafe-turkey-cranberry-sandwich",
+      "title_fa": "ساندویچ بوقلمون و کرنبری",
+      "category_fa": "غذاهای سبک کافه",
+      "file": "images/cafe-savory/cafe-turkey-cranberry-sandwich.webp",
+      "tags_fa": [
+        "ساندویچ بوقلمون و کرنبری",
+        "ساندویچ بوقلمون",
+        "ساندویچ سرد",
+        " بوقلمون",
+        " پنیر",
+        " کرنبری",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "turkey cranberry sandwich",
+        "cafe",
+        "lunch",
+        "ساندویچ",
+        "بوقلمون"
+      ],
+      "visual_brief": "ساندویچ سرد، بوقلمون، پنیر، کرنبری",
+      "priority": "P1"
+    },
+    {
+      "id": "cafe-granola-parfait",
+      "title_fa": "پارفه ماست و گرانولا",
+      "category_fa": "غذاهای سبک کافه",
+      "file": "images/cafe-savory/cafe-granola-parfait.webp",
+      "tags_fa": [
+        "پارفه ماست و گرانولا",
+        "پارفه",
+        "ماست",
+        " گرانولا",
+        " میوه تازه",
+        " صبحانه سبک",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "yogurt granola parfait",
+        "healthy",
+        "cafe",
+        "breakfast",
+        "پارفه"
+      ],
+      "visual_brief": "ماست، گرانولا، میوه تازه، صبحانه سبک",
+      "priority": "P1"
+    },
+    {
+      "id": "teahouse-samovar-brass-service",
+      "title_fa": "سماور برنجی و سرو چای",
+      "category_fa": "سرو سنتی چایخانه و قهوه خانه",
+      "file": "images/tea-house/teahouse-samovar-brass-service.webp",
+      "tags_fa": [
+        "سماور برنجی و سرو چای",
+        "سماور",
+        "چایخانه سنتی",
+        " سماور",
+        " استکان",
+        " سینی",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "traditional samovar tea service",
+        "iranian",
+        "teahouse",
+        "سماور"
+      ],
+      "visual_brief": "چایخانه سنتی، سماور، استکان، سینی",
+      "priority": "P1"
+    },
+    {
+      "id": "teahouse-tea-glass-lump-sugar",
+      "title_fa": "چای ایرانی با قند",
+      "category_fa": "سرو سنتی چایخانه و قهوه خانه",
+      "file": "images/tea-house/teahouse-tea-glass-lump-sugar.webp",
+      "tags_fa": [
+        "چای ایرانی با قند",
+        "چای قند پهلو",
+        "چای سیاه ایرانی",
+        " استکان کمر باریک",
+        " قند",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "iranian tea with sugar cubes",
+        "traditional",
+        "tea",
+        "service",
+        "چای",
+        "قند",
+        "پهلو"
+      ],
+      "visual_brief": "چای سیاه ایرانی، استکان کمر باریک، قند",
+      "priority": "P1"
+    },
+    {
+      "id": "teahouse-herbal-teapot-service",
+      "title_fa": "قوری دمنوش گیاهی",
+      "category_fa": "سرو سنتی چایخانه و قهوه خانه",
+      "file": "images/tea-house/teahouse-herbal-teapot-service.webp",
+      "tags_fa": [
+        "قوری دمنوش گیاهی",
+        "دمنوش",
+        "چایخانه",
+        " قوری شیشه ای",
+        " دمنوش",
+        " گیاهان معطر",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "herbal tea pot",
+        "tea",
+        "house",
+        "beverage",
+        "دمنوش"
+      ],
+      "visual_brief": "چایخانه، قوری شیشه ای، دمنوش، گیاهان معطر",
+      "priority": "P1"
+    },
+    {
+      "id": "teahouse-nabat-saffron-tea",
+      "title_fa": "چای زعفرانی با نبات",
+      "category_fa": "سرو سنتی چایخانه و قهوه خانه",
+      "file": "images/tea-house/teahouse-nabat-saffron-tea.webp",
+      "tags_fa": [
+        "چای زعفرانی با نبات",
+        "چای زعفرانی",
+        "چای ایرانی",
+        " زعفران",
+        " نبات",
+        " پذیرایی",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "saffron tea with rock candy",
+        "persian",
+        "tea",
+        "چای",
+        "زعفرانی"
+      ],
+      "visual_brief": "چای ایرانی، زعفران، نبات، پذیرایی",
+      "priority": "P1"
+    },
+    {
+      "id": "teahouse-persian-breakfast-tray",
+      "title_fa": "سینی صبحانه سنتی",
+      "category_fa": "سرو سنتی چایخانه و قهوه خانه",
+      "file": "images/tea-house/teahouse-persian-breakfast-tray.webp",
+      "tags_fa": [
+        "سینی صبحانه سنتی",
+        "صبحانه سنتی",
+        "نان سنگک",
+        " پنیر",
+        " سبزی",
+        " گردو",
+        " چای",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "persian traditional breakfast tray",
+        "iranian",
+        "teahouse",
+        "food",
+        "صبحانه",
+        "سنتی"
+      ],
+      "visual_brief": "نان سنگک، پنیر، سبزی، گردو، چای",
+      "priority": "P1"
+    },
+    {
+      "id": "teahouse-dizi-stone-service",
+      "title_fa": "سرو دیزی سنگی کامل",
+      "category_fa": "سرو سنتی چایخانه و قهوه خانه",
+      "file": "images/tea-house/teahouse-dizi-stone-service.webp",
+      "tags_fa": [
+        "سرو دیزی سنگی کامل",
+        "دیزی سنگی",
+        "آبگوشت",
+        " ظرف سنگی",
+        " نان",
+        " سبزی خوردن",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "traditional dizi service",
+        "iranian",
+        "teahouse",
+        "meal",
+        "دیزی",
+        "سنگی"
+      ],
+      "visual_brief": "آبگوشت، ظرف سنگی، نان، سبزی خوردن",
+      "priority": "P1"
+    },
+    {
+      "id": "na-sparkling-yuzu-citrus",
+      "title_fa": "اسپارکلینگ یوزو و مرکبات",
+      "category_fa": "نوشیدنی های ویژه بدون الکل",
+      "file": "images/nonalcoholic-specialty-drinks/na-sparkling-yuzu-citrus.webp",
+      "tags_fa": [
+        "اسپارکلینگ یوزو و مرکبات",
+        "نوشیدنی یوزو",
+        "نوشیدنی گازدار",
+        " مرکبات",
+        " یوزو",
+        " یخ",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "sparkling yuzu citrus",
+        "non",
+        "alcoholic",
+        "specialty",
+        "drink",
+        "نوشیدنی",
+        "یوزو"
+      ],
+      "visual_brief": "نوشیدنی گازدار، مرکبات، یوزو، یخ",
+      "priority": "P1"
+    },
+    {
+      "id": "na-pomegranate-rosemary-spritz",
+      "title_fa": "اسپرایت انار و رزماری",
+      "category_fa": "نوشیدنی های ویژه بدون الکل",
+      "file": "images/nonalcoholic-specialty-drinks/na-pomegranate-rosemary-spritz.webp",
+      "tags_fa": [
+        "اسپرایت انار و رزماری",
+        "اسپرایت انار",
+        "انار",
+        " رزماری",
+        " آب گازدار",
+        " نوشیدنی بدون الکل",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "pomegranate rosemary spritz",
+        "zero",
+        "proof",
+        "refresher",
+        "اسپرایت",
+        "انار"
+      ],
+      "visual_brief": "انار، رزماری، آب گازدار، نوشیدنی بدون الکل",
+      "priority": "P1"
+    },
+    {
+      "id": "na-cucumber-elderflower-cooler",
+      "title_fa": "کولر خیار و الدرفلاور",
+      "category_fa": "نوشیدنی های ویژه بدون الکل",
+      "file": "images/nonalcoholic-specialty-drinks/na-cucumber-elderflower-cooler.webp",
+      "tags_fa": [
+        "کولر خیار و الدرفلاور",
+        "کولر خیار",
+        "خیار",
+        " الدرفلاور",
+        " لیمو",
+        " نوشیدنی خنک",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "cucumber elderflower cooler",
+        "non",
+        "alcoholic",
+        "cooler",
+        "کولر",
+        "خیار"
+      ],
+      "visual_brief": "خیار، الدرفلاور، لیمو، نوشیدنی خنک",
+      "priority": "P1"
+    },
+    {
+      "id": "na-passionfruit-soda",
+      "title_fa": "سودای پشن فروت",
+      "category_fa": "نوشیدنی های ویژه بدون الکل",
+      "file": "images/nonalcoholic-specialty-drinks/na-passionfruit-soda.webp",
+      "tags_fa": [
+        "سودای پشن فروت",
+        "پشن فروت",
+        " آب گازدار",
+        " یخ",
+        " نوشیدنی میوه ای",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "passion fruit soda",
+        "fruit",
+        "soda",
+        "سودای",
+        "پشن",
+        "فروت"
+      ],
+      "visual_brief": "پشن فروت، آب گازدار، یخ، نوشیدنی میوه ای",
+      "priority": "P1"
+    },
+    {
+      "id": "na-ginger-soda",
+      "title_fa": "نوشیدنی زنجبیلی گازدار بدون الکل",
+      "category_fa": "نوشیدنی های ویژه بدون الکل",
+      "file": "images/nonalcoholic-specialty-drinks/na-ginger-soda.webp",
+      "tags_fa": [
+        "نوشیدنی زنجبیلی گازدار بدون الکل",
+        "نوشیدنی زنجبیلی",
+        "زنجبیل",
+        " لیمو",
+        " آب گازدار",
+        " بدون الکل",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "non alcoholic ginger soda",
+        "ginger",
+        "soda",
+        "نوشیدنی",
+        "زنجبیلی"
+      ],
+      "visual_brief": "زنجبیل، لیمو، آب گازدار، بدون الکل",
+      "priority": "P1"
+    },
+    {
+      "id": "na-aqua-fresca-watermelon",
+      "title_fa": "آگوا فرسکا هندوانه",
+      "category_fa": "نوشیدنی های ویژه بدون الکل",
+      "file": "images/nonalcoholic-specialty-drinks/na-aqua-fresca-watermelon.webp",
+      "tags_fa": [
+        "آگوا فرسکا هندوانه",
+        "آگوا فرسکا",
+        "نوشیدنی مکزیکی",
+        " هندوانه",
+        " لیمو",
+        " آب",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "watermelon agua fresca",
+        "mexican",
+        "fruit",
+        "drink",
+        "آگوا",
+        "فرسکا"
+      ],
+      "visual_brief": "نوشیدنی مکزیکی، هندوانه، لیمو، آب",
+      "priority": "P1"
+    },
+    {
+      "id": "na-lassi-mango",
+      "title_fa": "لسی انبه",
+      "category_fa": "نوشیدنی های ویژه بدون الکل",
+      "file": "images/nonalcoholic-specialty-drinks/na-lassi-mango.webp",
+      "tags_fa": [
+        "لسی انبه",
+        "نوشیدنی هندی",
+        " ماست",
+        " انبه",
+        " هل",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "mango lassi",
+        "indian",
+        "yogurt",
+        "drink",
+        "لسی",
+        "انبه"
+      ],
+      "visual_brief": "نوشیدنی هندی، ماست، انبه، هل",
+      "priority": "P1"
+    },
+    {
+      "id": "na-lassi-salted",
+      "title_fa": "لسی نمکی",
+      "category_fa": "نوشیدنی های ویژه بدون الکل",
+      "file": "images/nonalcoholic-specialty-drinks/na-lassi-salted.webp",
+      "tags_fa": [
+        "لسی نمکی",
+        "نوشیدنی ماستی هندی",
+        " زیره",
+        " نمک",
+        " نعنا",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "salted lassi",
+        "savory",
+        "yogurt",
+        "drink",
+        "لسی",
+        "نمکی"
+      ],
+      "visual_brief": "نوشیدنی ماستی هندی، زیره، نمک، نعنا",
+      "priority": "P1"
+    },
+    {
+      "id": "service-family-mixed-grill-table",
+      "title_fa": "میز خانوادگی کباب مخلوط",
+      "category_fa": "سرو و تجربه رستوران",
+      "file": "images/restaurant-service/service-family-mixed-grill-table.webp",
+      "tags_fa": [
+        "میز خانوادگی کباب مخلوط",
+        "سینی کباب خانوادگی",
+        "سینی بزرگ",
+        " کباب",
+        " برنج",
+        " مخلفات",
+        " سرو اشتراکی",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "family mixed grill table",
+        "restaurant",
+        "sharing",
+        "platter",
+        "سینی",
+        "کباب",
+        "خانوادگی"
+      ],
+      "visual_brief": "سینی بزرگ، کباب، برنج، مخلفات، سرو اشتراکی",
+      "priority": "P1"
+    },
+    {
+      "id": "service-seafood-feast-table",
+      "title_fa": "میز ضیافت غذاهای دریایی",
+      "category_fa": "سرو و تجربه رستوران",
+      "file": "images/restaurant-service/service-seafood-feast-table.webp",
+      "tags_fa": [
+        "میز ضیافت غذاهای دریایی",
+        "سینی دریایی",
+        "ماهی",
+        " میگو",
+        " صدف خوراکی",
+        " لیمو",
+        " سرو گروهی",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "seafood feast platter",
+        "seafood",
+        "restaurant",
+        "spread",
+        "سینی",
+        "دریایی"
+      ],
+      "visual_brief": "ماهی، میگو، صدف خوراکی، لیمو، سرو گروهی",
+      "priority": "P1"
+    },
+    {
+      "id": "service-mezze-sharing-board",
+      "title_fa": "تخته مزه خاورمیانه",
+      "category_fa": "سرو و تجربه رستوران",
+      "file": "images/restaurant-service/service-mezze-sharing-board.webp",
+      "tags_fa": [
+        "تخته مزه خاورمیانه",
+        "تخته مزه",
+        "حمص",
+        " متبل",
+        " زیتون",
+        " نان پیتا",
+        " پیش غذای اشتراکی",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "middle eastern mezze board",
+        "sharing",
+        "appetizers",
+        "تخته",
+        "مزه"
+      ],
+      "visual_brief": "حمص، متبل، زیتون، نان پیتا، پیش غذای اشتراکی",
+      "priority": "P1"
+    },
+    {
+      "id": "service-cafe-dessert-coffee-pairing",
+      "title_fa": "ست قهوه و دسر کافه",
+      "category_fa": "سرو و تجربه رستوران",
+      "file": "images/restaurant-service/service-cafe-dessert-coffee-pairing.webp",
+      "tags_fa": [
+        "ست قهوه و دسر کافه",
+        "قهوه و دسر",
+        "قهوه تخصصی",
+        " کیک",
+        " سرو دونفره",
+        " کافه",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "coffee and dessert pairing",
+        "cafe",
+        "dessert",
+        "set",
+        "قهوه",
+        "و",
+        "دسر"
+      ],
+      "visual_brief": "قهوه تخصصی، کیک، سرو دونفره، کافه",
+      "priority": "P1"
+    },
+    {
+      "id": "service-takeaway-bento-meal",
+      "title_fa": "باکس غذای بیرون بر",
+      "category_fa": "سرو و تجربه رستوران",
+      "file": "images/restaurant-service/service-takeaway-bento-meal.webp",
+      "tags_fa": [
+        "باکس غذای بیرون بر",
+        "باکس غذا",
+        "ظرف بیرون بر",
+        " غذای کامل",
+        " مخلفات",
+        " بسته بندی",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "takeaway meal box",
+        "restaurant",
+        "takeaway",
+        "باکس",
+        "غذا"
+      ],
+      "visual_brief": "ظرف بیرون بر، غذای کامل، مخلفات، بسته بندی",
+      "priority": "P1"
+    },
+    {
+      "id": "service-catering-canape-tray",
+      "title_fa": "سینی کاناپه پذیرایی",
+      "category_fa": "سرو و تجربه رستوران",
+      "file": "images/restaurant-service/service-catering-canape-tray.webp",
+      "tags_fa": [
+        "سینی کاناپه پذیرایی",
+        "کاناپه",
+        "فینگرفود",
+        " پذیرایی مراسم",
+        " سینی مهمانی",
+        "عکس منو"
+      ],
+      "tags_en": [
+        "catering canape tray",
+        "event",
+        "catering",
+        "food",
+        "کاناپه"
+      ],
+      "visual_brief": "فینگرفود، پذیرایی مراسم، سینی مهمانی",
+      "priority": "P1"
+    }
+  ]
+}
