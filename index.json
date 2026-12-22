@@ -10924,11 +10924,33 @@
     "tags_fa": [
       "شیک",
       "میلک‌شیک",
-      "شاه‌توت"
+      "شاه‌توت",
+      "شیک شاه‌توت",
+      "میلک‌شیک شاه‌توت",
+      "شیک توت سیاه",
+      "شاه‌توت تازه",
+      "توت سیاه روی خامه",
+      "خامه زده‌شده",
+      "نوشیدنی بنفش",
+      "بافت غلیظ میوه‌ای",
+      "جام شیشه‌ای بلند",
+      "شیک میوه‌ای"
     ],
     "file": "images/shakes-smoothies-frappe/shake-mulberry-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mulberry shake",
+      "mulberry milkshake",
+      "black mulberry shake",
+      "fresh mulberries",
+      "mulberries on whipped cream",
+      "whipped cream",
+      "purple drink",
+      "thick fruity texture",
+      "tall glass",
+      "fruit milkshake"
+    ]
   },
   {
     "id": "shake-date-glass",
@@ -10937,11 +10959,33 @@
     "tags_fa": [
       "شیک",
       "میلک‌شیک",
-      "خرما"
+      "خرما",
+      "شیک خرما",
+      "میلک‌شیک خرما",
+      "خرمای تازه یا خشک",
+      "خرمای نیم‌شده",
+      "خرما روی خامه",
+      "خامه زده‌شده",
+      "سس کارامل",
+      "رگه کارامل",
+      "نوشیدنی شیری غلیظ",
+      "جام شیشه‌ای"
     ],
     "file": "images/shakes-smoothies-frappe/shake-date-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "date shake",
+      "date milkshake",
+      "dates",
+      "halved date",
+      "date garnish",
+      "whipped cream",
+      "caramel sauce",
+      "caramel drizzle",
+      "thick milkshake",
+      "glass serving"
+    ]
   },
   {
     "id": "shake-saffron-glass",
@@ -10950,11 +10994,31 @@
     "tags_fa": [
       "شیک",
       "میلک‌شیک",
-      "زعفران"
+      "زعفران",
+      "شیک زعفران",
+      "میلک‌شیک زعفرانی",
+      "نوشیدنی زرد زعفرانی",
+      "زعفران رشته‌ای",
+      "خامه زده‌شده",
+      "تاپینگ خامه",
+      "رشته زعفران روی خامه",
+      "جام شیشه‌ای پایه‌دار",
+      "شیک طعم‌دار"
     ],
     "file": "images/shakes-smoothies-frappe/shake-saffron-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "saffron shake",
+      "saffron milkshake",
+      "golden saffron drink",
+      "saffron threads",
+      "whipped cream",
+      "cream topping",
+      "saffron garnish",
+      "stemmed milkshake glass",
+      "flavored milkshake"
+    ]
   },
   {
     "id": "shake-freakshake-jar",
@@ -10962,11 +11026,36 @@
     "category_fa": "شیک، اسموتی و فراپه",
     "tags_fa": [
       "شیک",
-      "فریک‌شیک"
+      "فریک‌شیک",
+      "شیک ویژه",
+      "میلک‌شیک تزئین‌شده",
+      "شیک شکلاتی",
+      "خامه زده‌شده",
+      "سس شکلات",
+      "رگه‌های شکلات",
+      "براونی شکلاتی",
+      "تکه کیک یا براونی",
+      "تکه کیک روشن",
+      "جار شیشه‌ای",
+      "دسر نوشیدنی پرتاپینگ"
     ],
     "file": "images/shakes-smoothies-frappe/shake-freakshake-jar.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "freakshake",
+      "loaded milkshake",
+      "decorated milkshake",
+      "chocolate milkshake",
+      "whipped cream",
+      "chocolate sauce",
+      "chocolate drizzle",
+      "chocolate brownie",
+      "brownie chunks",
+      "cake pieces",
+      "glass mason jar",
+      "over-the-top dessert drink"
+    ]
   },
   {
     "id": "smoothie-berry-glass",
@@ -10974,11 +11063,33 @@
     "category_fa": "شیک، اسموتی و فراپه",
     "tags_fa": [
       "اسموتی",
-      "بری"
+      "بری",
+      "اسموتی بری",
+      "اسموتی توت‌ها",
+      "اسموتی میوه‌های جنگلی",
+      "توت‌فرنگی",
+      "تمشک",
+      "بلوبری",
+      "میوه‌های تازه روی نوشیدنی",
+      "اسموتی بنفش",
+      "بافت غلیظ میوه‌ای",
+      "لیوان شیشه‌ای"
     ],
     "file": "images/shakes-smoothies-frappe/smoothie-berry-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "berry smoothie",
+      "mixed berry smoothie",
+      "forest fruit smoothie",
+      "strawberry",
+      "raspberry",
+      "blueberry",
+      "fresh fruit topping",
+      "purple smoothie",
+      "thick fruit texture",
+      "glass tumbler"
+    ]
   },
   {
     "id": "smoothie-green-glass",
@@ -10986,11 +11097,33 @@
     "category_fa": "شیک، اسموتی و فراپه",
     "tags_fa": [
       "اسموتی",
-      "سبز"
+      "سبز",
+      "اسموتی سبز",
+      "اسموتی میوه سبز",
+      "اسموتی کیوی",
+      "کیوی برش‌خورده",
+      "توت‌فرنگی نصف‌شده",
+      "انگور سبز",
+      "میوه تازه روی نوشیدنی",
+      "نوشیدنی سبزرنگ",
+      "بافت غلیظ اسموتی",
+      "لیوان شیشه‌ای"
     ],
     "file": "images/shakes-smoothies-frappe/smoothie-green-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "green smoothie",
+      "green fruit smoothie",
+      "kiwi smoothie",
+      "sliced kiwi",
+      "halved strawberry",
+      "green grapes",
+      "fresh fruit garnish",
+      "green drink",
+      "thick smoothie texture",
+      "glass tumbler"
+    ]
   },
   {
     "id": "smoothie-mango-pineapple-glass",
@@ -10998,11 +11131,33 @@
     "category_fa": "شیک، اسموتی و فراپه",
     "tags_fa": [
       "اسموتی",
-      "انبه آناناس"
+      "انبه آناناس",
+      "اسموتی انبه آناناس",
+      "اسموتی انبه",
+      "اسموتی آناناس",
+      "انبه تازه",
+      "آناناس تازه",
+      "برش انبه",
+      "برش آناناس",
+      "نوشیدنی زرد استوایی",
+      "بافت یکدست میوه‌ای",
+      "لیوان شیشه‌ای"
     ],
     "file": "images/shakes-smoothies-frappe/smoothie-mango-pineapple-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mango pineapple smoothie",
+      "mango smoothie",
+      "pineapple smoothie",
+      "fresh mango",
+      "fresh pineapple",
+      "mango slice",
+      "pineapple wedge",
+      "yellow tropical drink",
+      "smooth fruit texture",
+      "glass tumbler"
+    ]
   },
   {
     "id": "smoothie-banana-date-glass",
@@ -11010,11 +11165,33 @@
     "category_fa": "شیک، اسموتی و فراپه",
     "tags_fa": [
       "اسموتی",
-      "موز خرما"
+      "موز خرما",
+      "اسموتی موز خرما",
+      "اسموتی موز",
+      "اسموتی خرما",
+      "موز تازه",
+      "خرمای بدون هسته",
+      "برش موز",
+      "خرما روی نوشیدنی",
+      "نوشیدنی کرمی",
+      "بافت غلیظ اسموتی",
+      "لیوان شیشه‌ای بلند"
     ],
     "file": "images/shakes-smoothies-frappe/smoothie-banana-date-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "banana date smoothie",
+      "banana smoothie",
+      "date smoothie",
+      "fresh banana",
+      "pitted dates",
+      "banana slice",
+      "date garnish",
+      "creamy beverage",
+      "thick smoothie texture",
+      "tall glass"
+    ]
   },
   {
     "id": "smoothie-bowl-berry",
