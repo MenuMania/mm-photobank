@@ -7647,11 +7647,35 @@
     "category_fa": "جگرکی و کباب سیخی",
     "tags_fa": [
       "جگرکی",
-      "میکس"
+      "میکس",
+      "سینی مخلوط جگرکی",
+      "خوراک مخلوط دل و جگر و قلوه",
+      "تکه‌های جگر گریل‌شده",
+      "تکه‌های دل کبابی",
+      "حلقه‌های قلوه",
+      "کباب مخلوط احشاء",
+      "نان تخت ایرانی",
+      "پیاز قرمز خلالی",
+      "ریحان تازه",
+      "سبزی خوردن",
+      "سینی فلزی گرد"
     ],
     "file": "images/jigar-kebab-skewers/jegar-mix-tray.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mixed Persian offal platter",
+      "mixed liver heart and kidney",
+      "grilled liver chunks",
+      "grilled heart pieces",
+      "kidney rings",
+      "mixed organ meat kebab",
+      "Persian flatbread",
+      "sliced red onion",
+      "fresh basil",
+      "fresh herbs",
+      "round metal serving tray"
+    ]
   },
   {
     "id": "pasta-chicken-alfredo-plate",
@@ -7659,22 +7683,66 @@
     "category_fa": "پاستا، استیک و غذای فرنگی",
     "tags_fa": [
       "پاستا",
-      "ایتالیایی"
+      "ایتالیایی",
+      "پاستا چیکن آلفردو",
+      "فتوچینی",
+      "پاستای نواری",
+      "سس آلفردو خامه‌ای",
+      "سس سفید کرمی",
+      "تکه‌های مرغ گریل‌شده",
+      "پنیر پارمزان رنده‌شده",
+      "برگ ریحان تازه",
+      "فلفل سیاه",
+      "کاسه سفید پاستا"
     ],
     "file": "images/pasta-steak-western/pasta-chicken-alfredo-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken Alfredo pasta",
+      "fettuccine",
+      "ribbon pasta",
+      "creamy Alfredo sauce",
+      "white cream sauce",
+      "grilled chicken pieces",
+      "grated Parmesan cheese",
+      "fresh basil leaves",
+      "black pepper",
+      "white pasta bowl"
+    ]
   },
   {
     "id": "lasagna-beef",
     "title_fa": "لازانیا گوشت",
     "category_fa": "پاستا، استیک و غذای فرنگی",
     "tags_fa": [
-      "لازانیا"
+      "لازانیا",
+      "لازانیا گوشت",
+      "برش لازانیا",
+      "لایه‌های ورق لازانیا",
+      "گوشت چرخ‌کرده",
+      "سس گوجه‌فرنگی",
+      "سس بشامل سفید",
+      "پنیر ذوب‌شده",
+      "لایه پنیر طلایی برشته",
+      "بافت چندلایه",
+      "سرو در بشقاب"
     ],
     "file": "images/pasta-steak-western/lasagna-beef.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "beef lasagna",
+      "lasagna slice",
+      "layered lasagna sheets",
+      "ground beef",
+      "tomato sauce",
+      "white bechamel sauce",
+      "melted cheese",
+      "golden browned cheese topping",
+      "layered pasta texture",
+      "plated lasagna"
+    ]
   },
   {
     "id": "steak-fillet",
@@ -7682,11 +7750,37 @@
     "category_fa": "پاستا، استیک و غذای فرنگی",
     "tags_fa": [
       "استیک",
-      "گوشت"
+      "گوشت",
+      "استیک فیله مینیون",
+      "استیک فیله گوساله",
+      "مدالیون ضخیم گوشت",
+      "سطح گوشت گریل‌شده",
+      "رد گریل و برشتگی",
+      "پوره سیب‌زمینی",
+      "سبزیجات بخارپز",
+      "بروکلی",
+      "هویج",
+      "فلفل دلمه‌ای قرمز",
+      "شاخه آویشن",
+      "بشقاب استیک"
     ],
     "file": "images/pasta-steak-western/steak-fillet.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "filet mignon steak",
+      "beef tenderloin steak",
+      "thick beef medallion",
+      "grilled steak surface",
+      "seared crust and grill marks",
+      "mashed potatoes",
+      "steamed vegetables",
+      "broccoli",
+      "carrots",
+      "red bell pepper",
+      "thyme sprig",
+      "steak dinner plate"
+    ]
   },
   {
     "id": "steak-chicken",
@@ -7694,22 +7788,64 @@
     "category_fa": "پاستا، استیک و غذای فرنگی",
     "tags_fa": [
       "استیک",
-      "گوشت"
+      "گوشت",
+      "استیک مرغ",
+      "سینه مرغ گریل‌شده",
+      "فیله مرغ تخت",
+      "سس قارچ خامه‌ای",
+      "قارچ ورقه‌ای",
+      "سس سفید قارچ",
+      "رد گریل روی مرغ",
+      "بشقاب مرغ با سس"
     ],
     "file": "images/pasta-steak-western/steak-chicken.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken steak",
+      "grilled chicken breast",
+      "flattened chicken fillet",
+      "creamy mushroom sauce",
+      "sliced mushrooms",
+      "white mushroom cream sauce",
+      "grill marks on chicken",
+      "chicken in sauce plate"
+    ]
   },
   {
     "id": "chicken-plate-grilled",
     "title_fa": "خوراک مرغ فرنگی گریل",
     "category_fa": "پاستا، استیک و غذای فرنگی",
     "tags_fa": [
-      "مرغ"
+      "مرغ",
+      "خوراک مرغ گریل",
+      "دو تکه سینه مرغ گریل‌شده",
+      "فیله مرغ مزه‌دارشده",
+      "رد گریل روی مرغ",
+      "بروکلی",
+      "کدو سبز حلقه‌ای",
+      "فلفل دلمه‌ای زرد و قرمز",
+      "پیاز قرمز گریل‌شده",
+      "گوجه‌فرنگی گریل‌شده",
+      "سبزیجات گریل‌شده",
+      "بشقاب غذای رژیمی"
     ],
     "file": "images/pasta-steak-western/chicken-plate-grilled.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "grilled chicken plate",
+      "two grilled chicken breast pieces",
+      "marinated chicken fillet",
+      "grill marks on chicken",
+      "broccoli",
+      "zucchini rounds",
+      "yellow and red bell peppers",
+      "grilled red onion",
+      "grilled tomato",
+      "grilled vegetables",
+      "grilled chicken dinner plate"
+    ]
   },
   {
     "id": "asian-noodle-chicken-bowl",
@@ -7717,11 +7853,36 @@
     "category_fa": "غذای آسیایی",
     "tags_fa": [
       "آسیایی",
-      "نودل مرغ"
+      "نودل مرغ",
+      "نودل آسیایی",
+      "نودل تفت‌داده‌شده",
+      "تکه‌های مرغ",
+      "مرغ ورقه‌ای",
+      "هویج خلالی",
+      "فلفل دلمه‌ای قرمز",
+      "لوبیا سبز یا پیازچه",
+      "سبزیجات تفت‌داده",
+      "بادام‌زمینی خردشده",
+      "سس نودل",
+      "کاسه سرامیکی"
     ],
     "file": "images/asian-food/asian-noodle-chicken-bowl.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken noodles",
+      "Asian stir-fried noodles",
+      "stir-fried noodle bowl",
+      "chicken pieces",
+      "sliced chicken",
+      "julienned carrots",
+      "red bell pepper",
+      "green beans or scallions",
+      "stir-fried vegetables",
+      "chopped peanuts",
+      "noodle sauce",
+      "ceramic bowl"
+    ]
   },
   {
     "id": "asian-teriyaki-rice",
@@ -7729,11 +7890,31 @@
     "category_fa": "غذای آسیایی",
     "tags_fa": [
       "آسیایی",
-      "چیکن ترریاکی"
+      "چیکن ترریاکی",
+      "چیکن تریاکی",
+      "مرغ تریاکی",
+      "تکه‌های مرغ ورقه‌شده",
+      "سس تریاکی براق",
+      "لعاب قهوه‌ای سویا",
+      "دانه کنجد سفید",
+      "برنج سفید بخارپز",
+      "چلو ساده",
+      "بشقاب غذای آسیایی"
     ],
     "file": "images/asian-food/asian-teriyaki-rice.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken teriyaki",
+      "teriyaki chicken",
+      "sliced chicken pieces",
+      "glossy teriyaki glaze",
+      "brown soy-based glaze",
+      "white sesame seeds",
+      "steamed white rice",
+      "plain rice portion",
+      "Asian chicken rice plate"
+    ]
   },
   {
     "id": "snack-fries-cheese",
