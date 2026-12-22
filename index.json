@@ -14169,11 +14169,29 @@
     "category_fa": "صبحانه",
     "tags_fa": [
       "صبحانه",
-      "فرنگی"
+      "فرنگی",
+      "صبحانه انگلیسی",
+      "دو عدد تخم‌مرغ نیمرو",
+      "نان تست برشته",
+      "خیار تازه",
+      "گوجه گیلاسی",
+      "کاهو",
+      "پیاز قرمز",
+      "بشقاب صبحانه"
     ],
     "file": "images/breakfast/bf-western-light.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "English breakfast",
+      "two fried eggs",
+      "toasted bread",
+      "fresh cucumber",
+      "cherry tomatoes",
+      "lettuce",
+      "red onion",
+      "breakfast plate"
+    ]
   },
   {
     "id": "bf-kalepache-tongue",
@@ -14181,11 +14199,28 @@
     "category_fa": "صبحانه",
     "tags_fa": [
       "کله‌پاچه",
-      "صبحانه"
+      "صبحانه",
+      "زبان گوسفندی",
+      "پاچه",
+      "آبگوشت کله‌پاچه",
+      "زبان پخته برش‌خورده",
+      "غذای سنتی ایرانی",
+      "صبحانه کله‌پاچه",
+      "سرو در کاسه"
     ],
     "file": "images/breakfast/bf-kalepache-tongue.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Kaleh pacheh",
+      "lamb tongue",
+      "lamb trotters",
+      "traditional lamb broth",
+      "sliced cooked tongue",
+      "Persian traditional dish",
+      "Iranian breakfast",
+      "served in a bowl"
+    ]
   },
   {
     "id": "bf-bowl-oatmeal",
@@ -14193,11 +14228,29 @@
     "category_fa": "صبحانه",
     "tags_fa": [
       "رژیمی",
-      "صبحانه"
+      "صبحانه",
+      "اوتمیل",
+      "فرنی جو دوسر",
+      "حلقه موز",
+      "دارچین",
+      "صبحانه سالم",
+      "کاسه جو دوسر",
+      "بافت خامه‌ای",
+      "صبحانه میوه‌ای"
     ],
     "file": "images/breakfast/bf-bowl-oatmeal.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "oatmeal",
+      "porridge",
+      "banana slices",
+      "cinnamon",
+      "healthy breakfast",
+      "oat bowl",
+      "creamy texture",
+      "fruit breakfast"
+    ]
   },
   {
     "id": "bf-shakshuka-pan",
@@ -14205,11 +14258,28 @@
     "category_fa": "صبحانه",
     "tags_fa": [
       "شکشوکا",
-      "تخم‌مرغ"
+      "تخم‌مرغ",
+      "تخم‌مرغ در سس گوجه",
+      "گوجه‌فرنگی پخته",
+      "سس قرمز",
+      "نان روستایی",
+      "تابه چدنی",
+      "جعفری تازه",
+      "صبحانه گرم"
     ],
     "file": "images/breakfast/bf-shakshuka-pan.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Shakshuka",
+      "eggs in tomato sauce",
+      "cooked tomatoes",
+      "red tomato sauce",
+      "rustic bread",
+      "cast iron skillet",
+      "fresh parsley",
+      "hot breakfast"
+    ]
   },
   {
     "id": "bf-breads-sangak",
@@ -14217,11 +14287,29 @@
     "category_fa": "صبحانه",
     "tags_fa": [
       "نان",
-      "صبحانه"
+      "صبحانه",
+      "نان سنگک",
+      "نان سنتی ایرانی",
+      "نان تخت",
+      "نان کنجدی",
+      "بافت حفره‌دار",
+      "نان تنوری",
+      "نان گندم",
+      "نان صبحانه"
     ],
     "file": "images/breakfast/bf-breads-sangak.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Sangak bread",
+      "Persian flatbread",
+      "traditional Iranian bread",
+      "sesame flatbread",
+      "dimpled surface",
+      "oven-baked bread",
+      "wheat bread",
+      "breakfast bread"
+    ]
   },
   {
     "id": "bf-breads-barbari",
@@ -14229,11 +14317,29 @@
     "category_fa": "صبحانه",
     "tags_fa": [
       "نان",
-      "صبحانه"
+      "صبحانه",
+      "نان بربری",
+      "نان سنتی ایرانی",
+      "نان تخت ضخیم",
+      "کنجد",
+      "خطوط شیار روی نان",
+      "پوسته طلایی",
+      "نان تنوری",
+      "نان صبحانه"
     ],
     "file": "images/breakfast/bf-breads-barbari.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Barbari bread",
+      "Persian flatbread",
+      "thick flatbread",
+      "sesame seeds",
+      "ridged bread surface",
+      "golden crust",
+      "oven-baked bread",
+      "breakfast bread"
+    ]
   },
   {
     "id": "bf-cheese-plate-plate",
@@ -14241,11 +14347,29 @@
     "category_fa": "صبحانه",
     "tags_fa": [
       "پنیر",
-      "سبزی"
+      "سبزی",
+      "سینی پنیر و سبزی",
+      "پنیر سفید",
+      "سبزی خوردن",
+      "گردو",
+      "گوجه‌فرنگی",
+      "ریحان و سبزی تازه",
+      "صبحانه ایرانی",
+      "پیش‌غذای سرد"
     ],
     "file": "images/breakfast/bf-cheese-plate-plate.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Persian cheese platter",
+      "white cheese",
+      "fresh herbs",
+      "walnuts",
+      "tomatoes",
+      "fresh basil and greens",
+      "Iranian breakfast",
+      "cold appetizer"
+    ]
   },
   {
     "id": "kebab-koobideh-bread",
@@ -14253,11 +14377,29 @@
     "category_fa": "کباب و چلوکباب",
     "tags_fa": [
       "کباب",
-      "کوبیده"
+      "کوبیده",
+      "کباب کوبیده",
+      "کباب گوشت چرخ‌کرده",
+      "نان لواش",
+      "کباب روی نان",
+      "سماق",
+      "کباب زغالی",
+      "غذای ایرانی",
+      "سرو ساده"
     ],
     "file": "images/kebab-chelowkebab/kebab-koobideh-bread.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Koobideh kebab",
+      "minced meat kebab",
+      "lavash bread",
+      "kebab on flatbread",
+      "sumac",
+      "charcoal grilled kebab",
+      "Persian food",
+      "simple serving"
+    ]
   },
   {
     "id": "kebab-koobideh-negini",
@@ -14265,11 +14407,29 @@
     "category_fa": "کباب و چلوکباب",
     "tags_fa": [
       "کباب",
-      "کوبیده"
+      "کوبیده",
+      "کباب کوبیده",
+      "دو سیخ کباب",
+      "گوشت چرخ‌کرده کبابی",
+      "گوجه کبابی",
+      "فلفل کبابی",
+      "پیاز خلالی",
+      "کباب زغالی",
+      "خوراک کباب"
     ],
     "file": "images/kebab-chelowkebab/kebab-koobideh-negini.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Koobideh kebab",
+      "two kebab skewers",
+      "grilled minced meat",
+      "grilled tomato",
+      "grilled peppers",
+      "sliced onion",
+      "charcoal grilled kebab",
+      "kebab platter"
+    ]
   },
   {
     "id": "kebab-koobideh-skewer",
@@ -14277,11 +14437,29 @@
     "category_fa": "کباب و چلوکباب",
     "tags_fa": [
       "کباب",
-      "کوبیده"
+      "کوبیده",
+      "کباب کوبیده سیخی",
+      "سیخ فلزی",
+      "گوشت چرخ‌کرده",
+      "کباب روی منقل",
+      "زغال سرخ",
+      "کباب زغالی",
+      "رد گریل",
+      "کباب ایرانی"
     ],
     "file": "images/kebab-chelowkebab/kebab-koobideh-skewer.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Koobideh kebab skewers",
+      "metal skewers",
+      "minced meat",
+      "kebab over charcoal grill",
+      "glowing coals",
+      "charcoal grilled kebab",
+      "grill marks",
+      "Persian kebab"
+    ]
   },
   {
     "id": "kebab-joojeh-chelo-thigh",
@@ -14290,11 +14468,29 @@
     "tags_fa": [
       "کباب",
       "جوجه",
-      "مرغ"
+      "مرغ",
+      "جوجه کباب ران",
+      "تکه‌های مرغ مزه‌دار",
+      "سیخ جوجه",
+      "چلو زعفرانی",
+      "برنج سفید",
+      "زرشک یا زعفران روی برنج",
+      "مرغ گریل‌شده",
+      "غذای ایرانی"
     ],
     "file": "images/kebab-chelowkebab/kebab-joojeh-chelo-thigh.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "chicken thigh kebab",
+      "marinated chicken pieces",
+      "chicken skewer",
+      "saffron rice",
+      "steamed white rice",
+      "saffron rice topping",
+      "grilled chicken",
+      "Persian meal"
+    ]
   },
   {
     "id": "kebab-joojeh-saffron",
@@ -14303,11 +14499,29 @@
     "tags_fa": [
       "کباب",
       "جوجه",
-      "مرغ"
+      "مرغ",
+      "جوجه کباب زعفرانی",
+      "تکه‌های مرغ",
+      "سیخ چوبی",
+      "زعفران",
+      "مرغ گریل‌شده",
+      "لیموترش",
+      "کباب مرغ",
+      "خوراک کباب"
     ],
     "file": "images/kebab-chelowkebab/kebab-joojeh-saffron.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "saffron chicken kebab",
+      "chicken pieces",
+      "wooden skewer",
+      "saffron marinade",
+      "grilled chicken",
+      "lemon wedges",
+      "chicken kebab",
+      "kebab platter"
+    ]
   },
   {
     "id": "kebab-barg-khorak",
@@ -14315,11 +14529,29 @@
     "category_fa": "کباب و چلوکباب",
     "tags_fa": [
       "کباب",
-      "برگ"
+      "برگ",
+      "کباب برگ",
+      "گوشت ورقه‌ای گریل‌شده",
+      "گوجه کبابی",
+      "برنج",
+      "کباب گوشت",
+      "کباب ایرانی",
+      "خوراک کباب",
+      "سرو در بشقاب"
     ],
     "file": "images/kebab-chelowkebab/kebab-barg-khorak.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Barg kebab",
+      "grilled sliced beef",
+      "grilled tomato",
+      "rice",
+      "beef kebab",
+      "Persian kebab",
+      "kebab platter",
+      "plated meal"
+    ]
   },
   {
     "id": "kebab-shishlik-khorak",
@@ -14328,11 +14560,28 @@
     "tags_fa": [
       "کباب",
       "شیشلیک",
-      "بره"
+      "بره",
+      "دنده گوسفندی",
+      "دنده کبابی",
+      "سیب‌زمینی تنوری",
+      "نان تخت",
+      "گوشت استخوان‌دار",
+      "کباب گریل‌شده",
+      "خوراک شیشلیک"
     ],
     "file": "images/kebab-chelowkebab/kebab-shishlik-khorak.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Shishlik",
+      "lamb chops",
+      "grilled lamb ribs",
+      "roasted potatoes",
+      "flatbread",
+      "bone-in meat",
+      "grilled kebab",
+      "lamb chop platter"
+    ]
   },
   {
     "id": "kebab-chenjeh-chelo",
@@ -14340,11 +14589,29 @@
     "category_fa": "کباب و چلوکباب",
     "tags_fa": [
       "کباب",
-      "چنجه"
+      "چنجه",
+      "کباب چنجه",
+      "تکه‌های گوشت گریل‌شده",
+      "چلو زعفرانی",
+      "برنج سفید",
+      "زعفران روی برنج",
+      "جعفری تازه",
+      "کباب گوشت",
+      "غذای ایرانی"
     ],
     "file": "images/kebab-chelowkebab/kebab-chenjeh-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Chenjeh kebab",
+      "grilled meat chunks",
+      "saffron rice",
+      "steamed white rice",
+      "saffron rice topping",
+      "fresh parsley",
+      "meat kebab",
+      "Persian meal"
+    ]
   },
   {
     "id": "kebab-torsh-khorak",
@@ -14353,11 +14620,28 @@
     "tags_fa": [
       "کباب",
       "کباب ترش",
-      "گیلانی"
+      "گیلانی",
+      "کباب گوشت با سس ترش",
+      "گردوی خردشده",
+      "دانه انار",
+      "پیاز قرمز",
+      "سبزی تازه",
+      "سس غلیظ",
+      "کباب گیلانی"
     ],
     "file": "images/kebab-chelowkebab/kebab-torsh-khorak.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Torsh kebab",
+      "Persian sour marinated kebab",
+      "chopped walnuts",
+      "pomegranate seeds",
+      "red onion",
+      "fresh herbs",
+      "rich sauce",
+      "Gilani kebab"
+    ]
   },
   {
     "id": "kebab-joojeh-torsh-chelo",
@@ -14366,11 +14650,29 @@
     "tags_fa": [
       "کباب",
       "جوجه",
-      "ترش"
+      "ترش",
+      "جوجه کباب ترش",
+      "تکه‌های مرغ گریل‌شده",
+      "چلو زعفرانی",
+      "برنج سفید",
+      "پیاز قرمز",
+      "لیموترش",
+      "مرغ مزه‌دار",
+      "غذای ایرانی"
     ],
     "file": "images/kebab-chelowkebab/kebab-joojeh-torsh-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Torsh chicken kebab",
+      "grilled chicken pieces",
+      "saffron rice",
+      "steamed white rice",
+      "red onion",
+      "lemon wedge",
+      "marinated chicken",
+      "Persian meal"
+    ]
   },
   {
     "id": "kebab-shirazi-chelo",
@@ -14378,11 +14680,29 @@
     "category_fa": "کباب و چلوکباب",
     "tags_fa": [
       "کباب",
-      "شیرازی"
+      "شیرازی",
+      "کباب شیرازی",
+      "کباب گوشت چرخ‌کرده",
+      "چلو زعفرانی",
+      "سالاد شیرازی",
+      "خیار و گوجه خردشده",
+      "لیموترش",
+      "کباب گریل‌شده",
+      "غذای ایرانی"
     ],
     "file": "images/kebab-chelowkebab/kebab-shirazi-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Shirazi kebab",
+      "minced meat kebab",
+      "saffron rice",
+      "Shirazi salad",
+      "diced cucumber and tomato",
+      "lemon wedge",
+      "grilled kebab",
+      "Persian meal"
+    ]
   },
   {
     "id": "kebab-vaziri-chelo",
@@ -14390,11 +14710,29 @@
     "category_fa": "کباب و چلوکباب",
     "tags_fa": [
       "کباب",
-      "وزیری"
+      "وزیری",
+      "کباب وزیری",
+      "کباب کوبیده",
+      "جوجه کباب",
+      "چلو زعفرانی",
+      "گوجه کبابی",
+      "فلفل کبابی",
+      "ترکیب دو نوع کباب",
+      "غذای ایرانی"
     ],
     "file": "images/kebab-chelowkebab/kebab-vaziri-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Vaziri kebab",
+      "Koobideh kebab",
+      "chicken kebab",
+      "saffron rice",
+      "grilled tomato",
+      "grilled pepper",
+      "two-kebab combination",
+      "Persian meal"
+    ]
   },
   {
     "id": "kebab-tabeii-chelo",
@@ -14402,11 +14740,29 @@
     "category_fa": "کباب و چلوکباب",
     "tags_fa": [
       "کباب",
-      "تابه‌ای"
+      "تابه‌ای",
+      "کباب تابه‌ای",
+      "گوشت چرخ‌کرده",
+      "پیاز خلالی",
+      "گوجه کبابی",
+      "چلو زعفرانی",
+      "کباب تابه‌ای با سس",
+      "برنج سفید",
+      "غذای خانگی ایرانی"
     ],
     "file": "images/kebab-chelowkebab/kebab-tabeii-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Pan kebab",
+      "Persian pan-fried kebab",
+      "minced meat",
+      "sliced onions",
+      "grilled tomato",
+      "pan kebab with sauce",
+      "steamed rice",
+      "Persian home-style meal"
+    ]
   },
   {
     "id": "kebab-fileh-chelo",
@@ -14414,11 +14770,29 @@
     "category_fa": "کباب و چلوکباب",
     "tags_fa": [
       "کباب",
-      "فیله"
+      "فیله",
+      "کباب گوشت لقمه‌ای",
+      "تکه‌های گوشت گریل‌شده",
+      "چلو زعفرانی",
+      "برنج سفید",
+      "کباب لقمه‌ای",
+      "جعفری خردشده",
+      "گوشت کبابی",
+      "غذای ایرانی"
     ],
     "file": "images/kebab-chelowkebab/kebab-fileh-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "grilled meat bites",
+      "grilled beef chunks",
+      "saffron rice",
+      "steamed white rice",
+      "bite-sized kebab",
+      "chopped parsley",
+      "grilled meat",
+      "Persian meal"
+    ]
   },
   {
     "id": "kebab-adana-khorak",
@@ -14427,11 +14801,29 @@
     "tags_fa": [
       "کباب",
       "آدانا",
-      "تند"
+      "تند",
+      "کباب آدانا",
+      "کباب گوشت چرخ‌کرده ادویه‌دار",
+      "نان تخت",
+      "فلفل سبز کبابی",
+      "گوجه کبابی",
+      "کباب بلند",
+      "کباب ترکی",
+      "خوراک کباب"
     ],
     "file": "images/kebab-chelowkebab/kebab-adana-khorak.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Adana kebab",
+      "spiced minced meat kebab",
+      "flatbread",
+      "grilled green peppers",
+      "grilled tomato",
+      "long kebab",
+      "Turkish kebab",
+      "kebab platter"
+    ]
   },
   {
     "id": "kebab-lamb-neck-chelo",
@@ -14440,11 +14832,29 @@
     "tags_fa": [
       "کباب",
       "گردن",
-      "مجلسی"
+      "مجلسی",
+      "گردن گوسفندی",
+      "گوشت گردن پخته",
+      "استخوان گردن",
+      "چلو شوید",
+      "برنج با شوید",
+      "سس گوشت",
+      "گوشت نرم و آبدار",
+      "غذای ایرانی"
     ],
     "file": "images/kebab-chelowkebab/kebab-lamb-neck-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "lamb neck",
+      "braised lamb neck",
+      "bone-in lamb neck",
+      "dill rice",
+      "rice with fresh dill",
+      "meat gravy",
+      "tender lamb",
+      "Persian meal"
+    ]
   },
   {
     "id": "kebab-mahicheh-chelo",
@@ -14453,11 +14863,29 @@
     "tags_fa": [
       "کباب",
       "ماهیچه",
-      "مجلسی"
+      "مجلسی",
+      "ماهیچه گوسفندی",
+      "ماهیچه پخته",
+      "گوشت استخوان‌دار",
+      "چلو زعفرانی",
+      "برنج سفید",
+      "سس ماهیچه",
+      "گوشت نرم و آرام‌پز",
+      "غذای ایرانی"
     ],
     "file": "images/kebab-chelowkebab/kebab-mahicheh-chelo.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "lamb shank",
+      "braised lamb shank",
+      "bone-in lamb",
+      "saffron rice",
+      "steamed white rice",
+      "lamb gravy",
+      "slow-cooked tender meat",
+      "Persian meal"
+    ]
   },
   {
     "id": "kebab-chicken-fried-chelo",
