@@ -21979,7 +21979,22 @@
     ],
     "file": "images/platters-group-service/group-catering.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "catering meal set",
+      "group meal service",
+      "aluminum food trays",
+      "Persian rice",
+      "saffron rice",
+      "meat stew",
+      "chickpea stew",
+      "green stew",
+      "fresh salad",
+      "cucumber tomato salad",
+      "lemon wedge",
+      "bulk food service",
+      "takeaway catering"
+    ]
   },
   {
     "id": "mocktail-galaxy-glass",
@@ -21992,7 +22007,18 @@
     ],
     "file": "images/mocktails-cold-drinks/mocktail-galaxy-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "galaxy mojito",
+      "purple blue drink",
+      "layered mocktail",
+      "crushed ice",
+      "mint garnish",
+      "mint leaves",
+      "colorful nonalcoholic drink",
+      "clear glass",
+      "sparkling beverage"
+    ]
   },
   {
     "id": "mocktail-galaxy-jar",
@@ -22005,7 +22031,18 @@
     ],
     "file": "images/mocktails-cold-drinks/mocktail-galaxy-jar.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "galaxy mojito",
+      "purple blue drink",
+      "mason jar drink",
+      "layered mocktail",
+      "crushed ice",
+      "mint leaves",
+      "mint garnish",
+      "straw",
+      "colorful nonalcoholic beverage"
+    ]
   },
   {
     "id": "mocktail-coco-mango-glass",
@@ -22019,7 +22056,17 @@
     ],
     "file": "images/mocktails-cold-drinks/mocktail-coco-mango-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "coconut mango mocktail",
+      "mango drink",
+      "coconut flakes",
+      "mango garnish",
+      "yellow tropical drink",
+      "iced beverage",
+      "clear glass",
+      "tropical mocktail"
+    ]
   },
   {
     "id": "mocktail-coco-mango-jar",
@@ -22033,7 +22080,18 @@
     ],
     "file": "images/mocktails-cold-drinks/mocktail-coco-mango-jar.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "coconut mango mocktail",
+      "mango drink",
+      "coconut garnish",
+      "fresh mango slices",
+      "coconut wedge",
+      "mason jar drink",
+      "iced tropical beverage",
+      "mint flecks",
+      "straw"
+    ]
   },
   {
     "id": "mocktail-ginger-ale-glass",
@@ -22046,7 +22104,17 @@
     ],
     "file": "images/mocktails-cold-drinks/mocktail-ginger-ale-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "ginger lemonade",
+      "ginger ale mocktail",
+      "lemon slices",
+      "fresh ginger slices",
+      "ice cubes",
+      "clear glass",
+      "sparkling lemon drink",
+      "citrus beverage"
+    ]
   },
   {
     "id": "mocktail-ginger-ale-jar",
@@ -22059,7 +22127,17 @@
     ],
     "file": "images/mocktails-cold-drinks/mocktail-ginger-ale-jar.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "ginger lemonade",
+      "ginger ale mocktail",
+      "mason jar drink",
+      "lemon slices",
+      "fresh ginger slices",
+      "ice cubes",
+      "straw",
+      "sparkling citrus drink"
+    ]
   },
   {
     "id": "mocktail-cucumber-mint-jar",
@@ -22072,7 +22150,18 @@
     ],
     "file": "images/mocktails-cold-drinks/mocktail-cucumber-mint-jar.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cucumber mint cooler",
+      "cucumber drink",
+      "mint leaves",
+      "cucumber slices",
+      "mason jar drink",
+      "ice cubes",
+      "fresh green mocktail",
+      "straw",
+      "herbal refreshment"
+    ]
   },
   {
     "id": "soda-italian-glass",
@@ -22084,7 +22173,18 @@
     ],
     "file": "images/mocktails-cold-drinks/soda-italian-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "Italian soda",
+      "fruit soda",
+      "layered sparkling drink",
+      "mixed berries",
+      "red fruit syrup",
+      "ice cubes",
+      "carbonated beverage",
+      "clear glass",
+      "colorful soda"
+    ]
   },
   {
     "id": "energy-mix-glass",
@@ -22095,7 +22195,18 @@
     ],
     "file": "images/mocktails-cold-drinks/energy-mix-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "mixed energy drink",
+      "citrus energy mocktail",
+      "orange slice",
+      "lime slice",
+      "strawberry slice",
+      "mint leaves",
+      "ice cubes",
+      "orange colored drink",
+      "clear glass"
+    ]
   },
   {
     "id": "juice-orange-takeaway",
@@ -22108,7 +22219,17 @@
     ],
     "file": "images/juices-traditional-syrups/juice-orange-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fresh orange juice",
+      "orange juice bottle",
+      "orange beverage",
+      "takeaway juice",
+      "plastic bottle",
+      "orange drink",
+      "chilled juice",
+      "single serve bottle"
+    ]
   },
   {
     "id": "juice-carrot-takeaway",
@@ -22121,7 +22242,17 @@
     ],
     "file": "images/juices-traditional-syrups/juice-carrot-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "carrot juice",
+      "fresh carrot juice",
+      "orange vegetable juice",
+      "takeaway juice",
+      "plastic bottle",
+      "carrot drink",
+      "single serve bottle",
+      "smooth juice"
+    ]
   },
   {
     "id": "juice-pomegranate-takeaway",
@@ -22134,7 +22265,17 @@
     ],
     "file": "images/juices-traditional-syrups/juice-pomegranate-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pomegranate juice",
+      "fresh pomegranate juice",
+      "ruby red juice",
+      "pomegranate seeds",
+      "whole pomegranate",
+      "takeaway juice",
+      "plastic bottle",
+      "single serve bottle"
+    ]
   },
   {
     "id": "juice-watermelon-takeaway",
@@ -22147,7 +22288,17 @@
     ],
     "file": "images/juices-traditional-syrups/juice-watermelon-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "watermelon juice",
+      "fresh watermelon juice",
+      "pink red fruit drink",
+      "watermelon wedge",
+      "takeaway juice",
+      "plastic bottle",
+      "chilled fruit juice",
+      "single serve bottle"
+    ]
   },
   {
     "id": "juice-melon-takeaway",
@@ -22160,7 +22311,17 @@
     ],
     "file": "images/juices-traditional-syrups/juice-melon-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "melon juice",
+      "cantaloupe juice",
+      "pale yellow fruit juice",
+      "takeaway juice",
+      "plastic bottle",
+      "melon drink",
+      "single serve bottle",
+      "chilled juice"
+    ]
   },
   {
     "id": "juice-apple-takeaway",
@@ -22173,7 +22334,17 @@
     ],
     "file": "images/juices-traditional-syrups/juice-apple-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "apple juice",
+      "fresh apple juice",
+      "golden yellow juice",
+      "red apples",
+      "green apples",
+      "takeaway juice",
+      "plastic bottle",
+      "single serve bottle"
+    ]
   },
   {
     "id": "juice-grape-glass",
@@ -22185,7 +22356,17 @@
     ],
     "file": "images/juices-traditional-syrups/juice-grape-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "grape juice",
+      "fresh grape juice",
+      "green grapes",
+      "red grapes",
+      "grape bunch",
+      "golden grape drink",
+      "clear drinking glass",
+      "fruit juice"
+    ]
   },
   {
     "id": "juice-grape-takeaway",
@@ -22198,7 +22379,17 @@
     ],
     "file": "images/juices-traditional-syrups/juice-grape-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "grape juice",
+      "purple grape juice",
+      "fresh grape drink",
+      "green grapes",
+      "takeaway juice",
+      "plastic bottle",
+      "single serve bottle",
+      "chilled fruit juice"
+    ]
   },
   {
     "id": "juice-pineapple-takeaway",
@@ -22211,7 +22402,17 @@
     ],
     "file": "images/juices-traditional-syrups/juice-pineapple-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "pineapple juice",
+      "fresh pineapple juice",
+      "yellow tropical juice",
+      "pineapple fruit",
+      "takeaway juice",
+      "plastic bottle",
+      "single serve bottle",
+      "tropical fruit drink"
+    ]
   },
   {
     "id": "juice-lemon-fresh-glass",
@@ -22223,7 +22424,16 @@
     ],
     "file": "images/juices-traditional-syrups/juice-lemon-fresh-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fresh lemon juice",
+      "lemon juice",
+      "pale yellow citrus drink",
+      "fresh lemons",
+      "lemon halves",
+      "clear drinking glass",
+      "citrus juice"
+    ]
   },
   {
     "id": "juice-lemon-fresh-takeaway",
@@ -22236,7 +22446,16 @@
     ],
     "file": "images/juices-traditional-syrups/juice-lemon-fresh-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "fresh lemon juice",
+      "lemon juice bottle",
+      "yellow citrus drink",
+      "takeaway juice",
+      "plastic bottle",
+      "single serve bottle",
+      "chilled lemon juice"
+    ]
   },
   {
     "id": "juice-beet-glass",
@@ -22248,7 +22467,17 @@
     ],
     "file": "images/juices-traditional-syrups/juice-beet-glass.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "beetroot carrot juice",
+      "beet juice",
+      "carrot juice",
+      "red beetroot",
+      "carrot garnish",
+      "layered red orange juice",
+      "clear drinking glass",
+      "vegetable juice"
+    ]
   },
   {
     "id": "juice-beet-takeaway",
@@ -22261,7 +22490,17 @@
     ],
     "file": "images/juices-traditional-syrups/juice-beet-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "beetroot carrot juice",
+      "beet juice bottle",
+      "carrot juice",
+      "red and orange juice",
+      "takeaway juice",
+      "plastic bottle",
+      "single serve bottle",
+      "vegetable juice"
+    ]
   },
   {
     "id": "juice-cantaloupe-milk-takeaway",
@@ -22274,7 +22513,17 @@
     ],
     "file": "images/juices-traditional-syrups/juice-cantaloupe-milk-takeaway.webp",
     "w": 1024,
-    "h": 1024
+    "h": 1024,
+    "tags_en": [
+      "cantaloupe milk",
+      "melon milk drink",
+      "cantaloupe smoothie",
+      "creamy melon beverage",
+      "pale orange drink",
+      "takeaway drink",
+      "plastic bottle",
+      "single serve bottle"
+    ]
   },
   {
     "id": "juice-banana-milk-takeaway",
